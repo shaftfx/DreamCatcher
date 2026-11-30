@@ -4,18 +4,17 @@ Dated entries. Premarket appends new research; other routines append rejected id
 
 ## Active Watchlist
 
-_Last refresh: 2026-11-27 premarket (**Fri, half day, 13:00 ET close**). Technicals are unchanged from the 11/26 refresh because there has been no session since the **Wed 11/25 close**. **C1 3/3 and C2 8/8 → no entry capacity today; nothing queued.** C1 resets Mon 11/30, but C2 stays full until a position exits. **Regime ⚠️ (11/25 close):** SPY −5.4% under its 50d, RSI 39.7, 4EMA stack inverted; QQQ −10.3%; IWM −3.0%. Still no index-regime gate (issue #13)._
+_Last refresh: 2026-11-30 premarket (**Mon**). Technicals recomputed from Alpaca IEX daily bars through the **Fri 11/27 close**; A5 checked against Alpaca **SIP** (consolidated) 20-day median volume. **C1 0/3 but C2 8/8 → no entry capacity; nothing queued.** **Regime ⚠️ (11/27 close):** SPY 728.86, −3.7% under its 50d (757.26), RSI 45.2, 4EMA stack inverted; QQQ −7.8% under, RSI 43.8; IWM −1.1% under. Improving from 11/25 but still below. No index-regime gate (issue #13)._
 
-| Ticker | Added | Thesis (1 line) | Catalyst | Catalyst Date | Status (11/25 close · SMA50 · RSI14 · 20-bar swing low · 4EMA stack) |
+| Ticker | Added | Thesis (1 line) | Catalyst | Catalyst Date | Status (11/27 close · SMA50 · RSI14 · 20-bar swing low · 4EMA stack · SIP med vol) |
 |---|---|---|---|---|---|
-| MCK | 2026-11-25 | FQ2 adj EPS $11.68 (+18%), rev +8%; FY27 adj EPS guide **raised** to $45.60–46.40 ([8-K](https://www.sec.gov/Archives/edgar/data/927653/000092765326000279/mck_exhibit991x9302026.htm)) | none dated; next ER ~early Feb | — | watch (F ✅, T ✅, **A5 unverified**): 1,077.52 · 984.73 (+9.4%) · 59.9 · 965.73 · stack ✅. IEX median 43k/day; verify consolidated ADV ≥ 1M before queueing |
-| TJX | 2026-11-19 | Q3 FY27 adj EPS $1.34 (+5%), comps +4%; FY27 adj EPS guide **raised** to $5.17–5.20 ([8-K](https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm)) | Black Friday 11/27 read (passes today; re-check stack Mon) | 2026-11-27 | watch (F ✅, T ❌): 146.07 · 138.05 (+5.8%) · 61.0 · 129.47 · stack ❌ (140.62/139.76/**139.26/139.50**): 21 still just under 55. Closest to restacking |
-| ICE | 2026-11-09 | Record Q3: rev +15%, adj EPS $2.02 +18% ([8-K](https://www.sec.gov/Archives/edgar/data/0001571949/000110465926119880/tm2628301d1_ex99-1.htm)); no FY raise found | CEO at GS Financials conf (Dec); MarketAxess close Q1 2027 | Dec | watch-only (F ⚠️ raise unconfirmed): 177.85 · 162.93 (+9.2%) · 63.0 · 160.48 · stack ✅ |
-| MA | 2026-11-09 | Q3 adj EPS $5.31 vs $5.17; outlook reaffirmed, not raised ([8-K](https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm)) | swipe-fee settlement approval (no date) | — | watch-only (F ⚠️ no raise): 660.29 · 611.64 (+8.0%) · 60.7 · 619.97 · stack ✅ (restacked 11/25). Tigress raised PT 11/25 |
-| SPGI | 2026-11-09 | Q3 adj EPS $4.58 vs ~$4.42; FY26 adj EPS guide **raised** ([8-K](https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm)) | GS Financials conf + UBS tech conf (Dec) | — | watch-only: 460.84 · 433.97 (+6.2%) · 55.3 · 438.42 · stack ❌ (8 < 12). A5 marginal |
-| LOW | 2026-11-19 | Q3 adj EPS $3.10 incl. $0.34 tariff refund (≈ $2.76 ex-refund, down y/y); FY26 sales guide raised to ~$92.5B ([8-K](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm)) | Analyst & investor conference **Wed 12/9** (FOMC day) | 2026-12-09 | watch-only (F ⚠️ refund-driven beat): 235.69 · 204.21 (+15.4%) · 68.1 · 200.68 · stack ✅; extended, RSI near 70 |
+| TJX | 2026-11-19 | Q3 FY27 adj EPS $1.34 (+5%), comps +4%; FY27 adj EPS guide **raised** to $5.17–5.20 ([8-K](https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm)) | holiday-season read; Alpaca headline 11/27 "TJX Expects Sales Momentum to Accelerate" (body not retrieved) | — | **next in line (F ✅, T ✅ restacked)**: 143.69 · 138.01 (+4.1%) · 57.1 · 129.47 · stack ✅ (141.27/140.28/139.49/139.43) · 7.2M ✅. Draft plan below; not queued (C2 full) |
+| ICE | 2026-11-09 | Record Q3: rev +15%, adj EPS $2.02 +18% ([8-K](https://www.sec.gov/Archives/edgar/data/0001571949/000110465926119880/tm2628301d1_ex99-1.htm)); no FY raise found | CEO at GS Financials conf (Dec); MarketAxess close Q1 2027 | Dec | watch-only (F ⚠️ raise unconfirmed): 178.30 · 163.43 (+9.1%) · 63.6 · 166.24 · stack ✅ |
+| MA | 2026-11-09 | Q3 adj EPS $5.31 vs $5.17; outlook reaffirmed, not raised ([8-K](https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm)) | swipe-fee settlement approval (no date) | — | watch-only (F ⚠️ no raise): 667.22 · 613.41 (+8.8%) · 63.1 · 624.22 · stack ✅ |
+| SPGI | 2026-11-09 | Q3 adj EPS $4.58 vs ~$4.42; FY26 adj EPS guide **raised** ([8-K](https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm)) | GS Financials conf + UBS tech conf (Dec) | — | watch-only (T ❌): 461.04 · 434.22 (+6.2%) · 55.9 · 437.49 · stack ❌ (8 456.06 < 12 456.48, just) · 1.42M ✅ (A5 now verified) |
+| LOW | 2026-11-19 | Q3 adj EPS $3.10 incl. $0.34 tariff refund (≈ $2.76 ex-refund, down y/y); FY26 sales guide raised to ~$92.5B ([8-K](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm)) | Analyst & investor conference **Wed 12/9** (FOMC day) | 2026-12-09 | watch-only (F ⚠️ refund-driven beat): 236.53 · 204.51 (+15.7%) · 68.9 · 207.86 · stack ✅; extended, RSI near 70 |
 
-_Changes 11/26: **CL moved to portfolio** (filled 11/25, 25 @ 99.30). No adds or removals; no research leads worked on a closed day with zero capacity. **Still unresearched:** RSG, BRK.B. 6 names._
+_Changes 11/30: **MCK removed — fails A5** (SIP 20-day median 707k shares/day, mean 712k < 1M). SPGI A5 verified (1.42M). TJX restacked → promoted to next-in-line. **Still unresearched:** RSG, BRK.B. 5 names (below the 8–15 target; no capacity to use more, so no forced adds)._
 
 ---
 
@@ -639,6 +638,40 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 **Next:** C1 3/3 for week of 11/2 — no entries Thu 11/5; Fri 11/6 NFP D3 blackout. Re-validate CTAS and UNP from fresh bars for Mon 11/9. Midday Thu: S2/S3 sweep, watch NOC for defense headlines.
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
+
+### 2026-11-30 11:08 UTC — PREMARKET — WATCHLIST REFRESH (Mon, not D3; C1 0/3, C2 8/8, nothing queued)
+
+**Clock:** fired 06:08 ET (Alpaca clock `is_open: false`, opens 09:30, closes 16:00). Timing correct. **Account (`paper-api`, O5 ✅):** ACTIVE. Pre-open equity $100,109.02 (last_equity $100,137.91). Cash = BP $81,166.83, multiplier 1 (A4 ✅). LMV $18,942.19. Flags all NO. Drawdown −0.36% from the $100,475.28 peak (D5 clear). All 8 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). No fills since EOD 11/27. Perplexity not used (no key in env). Sources: Alpaca account/positions/orders/news, Alpaca IEX + SIP daily bars, WebSearch. WebSearch again had no 11/30 futures, earnings-week or macro-calendar coverage (index lag), so **futures direction and this week's earnings slate are unknown**. Standard first-week data (ISM mfg, JOLTS, ADP, ISM services, claims) is expected Tue–Thu but dates were not confirmed from here.
+
+**Day status:** Mon 11/30 is **not** D3. D3 this week: **Fri 12/4 (NFP)**. Then Wed 12/9 FOMC and Thu 12/10 CPI. C1 reset to 0/3, but **C2 8/8 → no entry unless a position exits.**
+
+**Holdings (pre-open Alpaca marks; news since Fri 18:00 UTC):** only one holding headline (WMT exec visiting India amid Flipkart leadership transition, not thesis-relevant). Technicals (11/27 close): KO, NOC, CTAS, LIN, WMT, TGT, CL all above 50d with 4EMA stacks intact; WMT RSI 71.8 (extended, not an exit). DHR 228.68 close, +1.1% over its 50d (226.28), RSI 50.7, stack still inverted (8 < 12 < 21). Nothing at S2/S3. No thesis-breaking news.
+
+**⚠️ Exit #5 (flat ±3% for 30+ days) — for midday / the user:**
+- **DHR** is at its 31st calendar day. Pre-open mark 228.89 = **−3.02%**, i.e. $0.04 *outside* the band (band 228.93–243.09). If it trades inside that band, STRATEGY exit #5 calls for a close. No routine prompt owns exit #5 (weekly W48 proposal 1); premarket does not trade. Midday should check it and log either way.
+- **KO** hits 30 calendar days **Wed 12/2** and is currently **inside** the band (+2.36% at 97.00; band 91.92–97.61). Same question will arise Wednesday.
+- Freeing a slot is the only way TJX gets bought this week; but don't exit to make room — exit only if the rule actually fires.
+
+**Step 5 (watchlist):** MCK removed (A5 fails on consolidated volume). TJX restacked (8 > 12 > 21 > 55, price above 8 EMA) → F + T both pass. SPGI still just inverted. ICE/MA still lack a raise; LOW still refund-driven. 5 names.
+
+**Step 6 (draft plan), TJX — `decision: watch` (not queued: C2 8/8). Use only if a slot opens before Thu 12/3 and a later premarket re-queues it:**
+
+| Item | Value |
+|---|---|
+| Reference price | 143.69 (11/27 close) |
+| Chase limit | ≤ 145.85 (+1.5%) |
+| Initial stop (sizing) | 129.47 (20-bar swing low; lower than the 8% floor 132.19) |
+| Live stop | GTC 10% trail at fill (≈ 129.32 at ref) |
+| Target | fill × 1.20 (≈ 172.43) |
+| R/R | 2:1 off the 10% trail (P4 ✅) |
+| Size | half (F+T, no dated catalyst): **17 sh ≈ $2,443 (2.4% of equity, P1 ✅)**; risk at trail ≈ $244 (0.24%, P3 ✅) |
+| Gates for open | above 50d, RSI 40–70, stack intact, volume ≥ 1.0× 20-session same-window median, no adverse news |
+
+Risks: regime (SPY still under its 50d), concentration (would add a 5th consumer staples/retail name to KO/WMT/TGT/CL).
+
+**Notes for the open routine:** nothing queued — place no orders. Commit to `main`.
+
+**Decision:** no names `queued`. No orders placed by premarket.
 
 ### 2026-11-27 21:16 UTC — EOD — RECAP (Fri half day; no trades; −1.58% excess on the day, −4.87% on the week)
 
