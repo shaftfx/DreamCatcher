@@ -1428,3 +1428,7 @@ No `decision: queued` entries from the 11/24 premarket, so there was nothing to 
 
 ### 2026-11-26 21:16 UTC — EOD — HOLIDAY (Thu, Thanksgiving, market closed)
 No session. Alpaca equity $100,040.64 (= last_equity), no orders or fills since EOD 11/25. All 8 GTC 10% trails live, stops/hwm unchanged. D1/D4/D5 clear; `halt_today` reset to NO. Recap posted as issue #38. Nothing queued for Fri 11/27 (C1 3/3, C2 8/8; 13:00 ET early close). For Monday premarket: re-check TJX after the Black Friday read (EMA stack is close to re-aligning) and MCK A5 (consolidated ADV), but entries still need C2 room.
+
+### 2026-11-30 14:36 UTC — OPEN (Mon, 09:36 ET)
+
+No `decision: queued` entries from the 11/30 premarket (C2 8/8), so nothing to re-validate and no orders placed. Halt flags clear, not D3, C1 0/3. Equity $100,026.74 (−0.11% on the day). All 8 trails live; LIN hwm → 533.94. TJX stays next-in-line if a trail fires before Thu 12/3.
