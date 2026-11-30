@@ -1428,3 +1428,11 @@ No `decision: queued` entries from the 11/24 premarket, so there was nothing to 
 
 ### 2026-11-26 21:16 UTC — EOD — HOLIDAY (Thu, Thanksgiving, market closed)
 No session. Alpaca equity $100,040.64 (= last_equity), no orders or fills since EOD 11/25. All 8 GTC 10% trails live, stops/hwm unchanged. D1/D4/D5 clear; `halt_today` reset to NO. Recap posted as issue #38. Nothing queued for Fri 11/27 (C1 3/3, C2 8/8; 13:00 ET early close). For Monday premarket: re-check TJX after the Black Friday read (EMA stack is close to re-aligning) and MCK A5 (consolidated ADV), but entries still need C2 room.
+
+### 2026-11-30 17:42 UTC — MIDDAY — POSITION MANAGEMENT (Mon)
+
+- D1: day −0.21% (−$209.17), clear. D5: −0.54% from peak, clear.
+- S2/S3: none. Worst DHR −3.38%, best TGT +3.84%. No stops changed by the routine; Alpaca ratcheted LIN hwm to 533.94 (stop 480.55).
+- S4: 8/8 GTC 10% trails live, qty = position.
+- **Exit #5 (flat ±3% for 30+ days), per premarket's request:** DHR is at day 31 and 228.03 = −3.38%, outside the band (228.93–243.09), so it is **not triggered**. It has also left the band within the window (−4.38% on 11/24), so "flat for 30 days" doesn't hold on a strict reading either. No close. KO (+1.31%, day 28) is inside the band; its day 30 is Wed 12/2, and that midday should check it. Exit #5 still has no owning routine (W48 proposal 1), so this is a courtesy check.
+

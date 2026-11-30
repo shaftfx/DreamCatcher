@@ -6,6 +6,7 @@
 
 - **Mode:** paper
 - **Last refresh (UTC):** 2026-11-27 21:16 (EOD routine, 16:16 ET **Fri, post-Thanksgiving half day, 13:00 close**; Alpaca clock confirms closed, next open Mon 11/30 09:30). Close equity $100,155.20 (day +$114.56 / +0.11% vs last_equity $100,040.64) vs SPY +1.69% (716.735 → 728.86 IEX) / QQQ +2.66% (633.92 → 650.805) → **−1.58% excess**. Cash $81,166.83 = BP, multiplier 1 ✅; LMV $18,988.37 (19.0% deployed). Drawdown −0.32% from the $100,475.28 peak (no new peak; 15-min range $100,027.20–$100,149.25; D5 clear, trigger ≤ $90,427.75). D1 clear. No orders placed or filled today. 8/8 (C2 full), C1 3/3 (resets Mon 11/30). All 8 GTC 10% trails live (status `new`, qty = position); LIN hwm 531.92→532.78 (stop 479.50). Book +0.61% on the day (+$114.56 on ~$18.9k) vs SPY +1.69%; 7 of 8 green, TGT the only red (−$3.25). **DHR closed 228.89 (−3.02%), 4.3% above S2.** Unrealized +$451.99. Week (since Fri 11/20 close $99,499.14) **+0.66% vs SPY +5.53%** (D4 clear). Since inception +0.16% vs SPY −4.08%
+- **Midday refresh (UTC):** 2026-11-30 17:42 (midday routine, 12:42 ET **Mon**; Alpaca clock open, closes 16:00). Equity $99,928.74 (day −$209.17 / −0.21% vs last_equity $100,137.91; D1 clear, cap −$2,002.76). Cash $81,166.83 = BP, multiplier 1 ✅; LMV $18,761.91 (18.8% deployed). Drawdown −0.54% from the $100,475.28 peak (D5 clear, trigger ≤ $90,427.75). 8/8; all 8 GTC 10% trails live (status `new`, qty = position); LIN hwm 532.78→533.94 (stop 480.55), others unchanged. No fills since EOD 11/27. Nothing at S2/S3, no actions. All 8 names red on the day (WMT −2.97%, KO −1.43% the largest). **DHR 228.03 (−3.38%), 3.9% above S2; outside the ±3% band, so exit #5 not triggered.** KO +1.31% (inside band; day 30 is Wed 12/2). Unrealized +$225.83. SPY 732.86 (+0.55% IEX vs 728.86), QQQ +1.23% → ≈ −0.76% excess on the day
 - **Premarket refresh (UTC):** 2026-11-30 11:08 (premarket routine, 06:08 ET **Mon**; Alpaca clock `is_open: false`, opens 09:30, closes 16:00). Pre-open equity $100,109.02 (last_equity $100,137.91; EOD logged $100,155.20). Cash $81,166.83 = BP, multiplier 1 ✅; LMV $18,942.19 (18.9% deployed). Peak unchanged $100,475.28; drawdown −0.36% (D5 clear, trigger ≤ $90,427.75). No fills since EOD 11/27. 8/8 (C2 full), C1 resets 0/3 → nothing queued (no slot). All 8 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Pre-open marks: DHR 228.89 (−3.02%, 4.3% above S2), KO 97.00 (+2.36%), NOC 560.00, CTAS 229.57, LIN 531.91, WMT 132.96, TGT 171.78, CL 99.16 (−0.14%); unrealized +$405.81. Not D3. Next D3: Fri 12/4 NFP, Wed 12/9 FOMC, Thu 12/10 CPI
 - **Prior EOD (UTC):** 2026-11-26 21:16 (EOD routine, 16:16 ET **Thu, Thanksgiving, market closed**; Alpaca clock: next open Fri 11/27 09:30, early close 13:00). No session today. Equity $100,040.64 (= last_equity; day $0.00 / 0.00%) vs SPY 0.00% (no session) → 0.00% excess. Cash $81,166.83 = BP, multiplier 1 ✅; LMV $18,873.81 (18.9% deployed). Peak unchanged $100,475.28; drawdown −0.43% (D5 clear, trigger ≤ $90,427.75). D1 clear. No orders placed or filled since EOD 11/25. 8/8 (C2 full), C1 3/3. All 8 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Marks = 11/25 close (Alpaca re-mark: KO 97.59, CTAS 227.65, TGT 172.22, WMT 131.94); unrealized +$337.43. Week (since Fri 11/20 close $99,499.14) +0.54% vs SPY +3.77% (D4 clear). Since inception +0.04% vs SPY −5.68%
 - **Premarket refresh (UTC):** 2026-11-27 11:08 (premarket routine, 06:08 ET **Fri, post-Thanksgiving half day**; Alpaca clock: opens 09:30, **early close 13:00**). Pre-open equity $100,030.36 (last_equity $100,040.64). Cash $81,166.83 = BP, multiplier 1 ✅; LMV $18,863.53 (18.9% deployed). Peak unchanged $100,475.28; drawdown −0.44% (D5 clear, trigger ≤ $90,427.75). 8/8 (C2 full), C1 3/3 → nothing queued. All 8 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged); no fills since EOD 11/25. Pre-open marks: DHR 227.95 (−3.42%, 3.9% above S2 219.49), KO 97.04, NOC 555.79, CTAS 227.87, LIN 526.26, WMT 131.64, TGT 172.68 (+4.73%), CL 99.21 (−0.09%); unrealized +$327.66. Not D3. Next D3: Fri 12/4 NFP, Wed 12/9 FOMC, Thu 12/10 CPI
@@ -47,12 +48,27 @@
 | KO | 26 | 94.76 | 2026-11-02 | 2,463.83 | 90.50 (hwm 100.56) | 113.72 | 140 | Q3 beat, comparable EPS growth guide raised ≥11% (half size, F+T) |
 | NOC | 4 | 540.06 | 2026-11-04 | 2,160.24 | 506.60 (hwm 562.89) | 648.07 | 134 | Q3 beat, uptrend above 50d; non-health-care diversifier (half size, F+T) |
 | CTAS | 11 | 222.48 | 2026-11-09 | 2,447.28 | 207.42 (hwm 230.47) | 266.98 | 195 | Q1 FY27 beat, FY27 guide raised; FTC/UniFirst decision is a binary risk (half size, F+T) |
-| LIN | 4 | 514.29 | 2026-11-09 | 2,057.16 | 479.50 (hwm 532.78) | 617.15 | 139 | Q3 adj EPS +9%, FY26 guide raised to $17.82–17.92; materials diversifier (half size, F+T) |
+| LIN | 4 | 514.29 | 2026-11-09 | 2,057.16 | 480.55 (hwm 533.94) | 617.15 | 135 | Q3 adj EPS +9%, FY26 guide raised to $17.82–17.92; materials diversifier (half size, F+T) |
 | WMT | 19 | 127.46 | 2026-11-23 | 2,421.73 | 119.87 (hwm 133.19) | 152.95 | 157 | Q3 FY27 beat, FY27 guide raised again; lowest-beta retail (half size, F+T) |
 | TGT | 13 | 164.89 | 2026-11-23 | 2,143.54 | 159.06 (hwm 176.73) | 197.87 | 76 | Q3 comps +5.6% on traffic, FY26 sales guide raised; EPS refund-heavy (half size, F+T; 13/15 partial fill) |
 | CL | 25 | 99.30 | 2026-11-25 | 2,482.50 | 90.45 (hwm 100.50) | 119.16 | 221 | Q3 Base Business EPS +7%, FY26 EPS guide raised to +5–7%, GM guide raised; NA organic −1.6% the weak spot (half size, F+T) |
 
-Open positions: **8/8 (C2 full)**. **New entries this week (C1): 3/3** (WMT, TGT on Mon 11/23 open; CL on Wed 11/25 open). All 8 GTC 10% trailing stops verified live on Alpaca at 21:16 UTC 11/27 (EOD; status `new`, stops/hwm match the table) (S1/S4 ✅). MMM (14 @ 177.08, −$12.19) stopped out on its 10% trail at 17:06 UTC 11/19. ELV and MRK stopped out 11/18. "Risk $ at stop" = (entry − current trail) × qty.
+Open positions: **8/8 (C2 full)**. **New entries this week (C1): 3/3** (WMT, TGT on Mon 11/23 open; CL on Wed 11/25 open). All 8 GTC 10% trailing stops verified live on Alpaca at 17:42 UTC 11/30 (midday; status `new`, qty = position, stops/hwm match the table) (S1/S4 ✅). MMM (14 @ 177.08, −$12.19) stopped out on its 10% trail at 17:06 UTC 11/19. ELV and MRK stopped out 11/18. "Risk $ at stop" = (entry − current trail) × qty.
+
+### Midday snapshot (2026-11-30 17:42 UTC)
+
+| Ticker | Price | Unrealized P&L | % from entry | Day chg | S2 (−7%) | Alpaca trail stop (hwm) |
+|---|---|---|---|---|---|---|
+| DHR | 228.03 | −$79.80 | −3.38% | −0.38% | 219.49 | 214.61 (238.45) |
+| KO | 96.01 | +$32.30 | +1.31% | −1.43% | 88.13 | 90.50 (100.56) |
+| NOC | 556.07 | +$64.04 | +2.96% | −0.96% | 502.26 | 506.60 (562.89) |
+| CTAS | 226.91 | +$48.73 | +1.99% | −0.73% | 206.91 | 207.42 (230.47) |
+| LIN | 530.29 | +$64.00 | +3.11% | −0.44% | 478.29 | 480.55 (533.94) |
+| WMT | 129.18 | +$32.69 | +1.35% | −2.97% | 118.54 | 119.87 (133.19) |
+| TGT | 171.22 | +$82.32 | +3.84% | −0.44% | 153.35 | 159.06 (176.73) |
+| CL | 98.55 | −$18.75 | −0.76% | −1.21% | 92.35 | 90.45 (100.50) |
+
+Total unrealized +$225.83. Nothing at S2 (−7%) or S3 (+15%); no orders placed. **Exit #5 check:** DHR day 31, −3.38% → outside the ±3% band, not triggered (and it has not been inside the band continuously: it was −4.38% on 11/24). KO is inside the band at day 28; re-check Wed 12/2.
 
 ### Premarket snapshot (2026-11-30 11:08 UTC, Alpaca pre-open marks)
 
