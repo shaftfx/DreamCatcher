@@ -4,17 +4,17 @@ Dated entries. Premarket appends new research; other routines append rejected id
 
 ## Active Watchlist
 
-_Last refresh: 2026-11-30 premarket (**Mon**). Technicals recomputed from Alpaca IEX daily bars through the **Fri 11/27 close**; A5 checked against Alpaca **SIP** (consolidated) 20-day median volume. **C1 0/3 but C2 8/8 → no entry capacity; nothing queued.** **Regime ⚠️ (11/27 close):** SPY 728.86, −3.7% under its 50d (757.26), RSI 45.2, 4EMA stack inverted; QQQ −7.8% under, RSI 43.8; IWM −1.1% under. Improving from 11/25 but still below. No index-regime gate (issue #13)._
+_Last refresh: 2026-12-01 premarket (**Tue**). Technicals recomputed from Alpaca IEX daily bars through the **Mon 11/30 close**; A5 against Alpaca **SIP** 20-day median volume. **C1 0/3 but C2 8/8 → no entry capacity; nothing queued.** **Regime ⚠️ (11/30 close):** SPY 732.13, −3.2% under its 50d (756.67), RSI 46.6, 4EMA stack inverted; QQQ −6.6% under, RSI 46.0; IWM −1.1% under. Slowly improving, still below. No index-regime gate (issue #13)._
 
-| Ticker | Added | Thesis (1 line) | Catalyst | Catalyst Date | Status (11/27 close · SMA50 · RSI14 · 20-bar swing low · 4EMA stack · SIP med vol) |
+| Ticker | Added | Thesis (1 line) | Catalyst | Catalyst Date | Status (11/30 close · SMA50 · RSI14 · 20-bar swing low · 4EMA stack · SIP med vol) |
 |---|---|---|---|---|---|
-| TJX | 2026-11-19 | Q3 FY27 adj EPS $1.34 (+5%), comps +4%; FY27 adj EPS guide **raised** to $5.17–5.20 ([8-K](https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm)) | holiday-season read; Alpaca headline 11/27 "TJX Expects Sales Momentum to Accelerate" (body not retrieved) | — | **next in line (F ✅, T ✅ restacked)**: 143.69 · 138.01 (+4.1%) · 57.1 · 129.47 · stack ✅ (141.27/140.28/139.49/139.43) · 7.2M ✅. Draft plan below; not queued (C2 full) |
-| ICE | 2026-11-09 | Record Q3: rev +15%, adj EPS $2.02 +18% ([8-K](https://www.sec.gov/Archives/edgar/data/0001571949/000110465926119880/tm2628301d1_ex99-1.htm)); no FY raise found | CEO at GS Financials conf (Dec); MarketAxess close Q1 2027 | Dec | watch-only (F ⚠️ raise unconfirmed): 178.30 · 163.43 (+9.1%) · 63.6 · 166.24 · stack ✅ |
-| MA | 2026-11-09 | Q3 adj EPS $5.31 vs $5.17; outlook reaffirmed, not raised ([8-K](https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm)) | swipe-fee settlement approval (no date) | — | watch-only (F ⚠️ no raise): 667.22 · 613.41 (+8.8%) · 63.1 · 624.22 · stack ✅ |
-| SPGI | 2026-11-09 | Q3 adj EPS $4.58 vs ~$4.42; FY26 adj EPS guide **raised** ([8-K](https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm)) | GS Financials conf + UBS tech conf (Dec) | — | watch-only (T ❌): 461.04 · 434.22 (+6.2%) · 55.9 · 437.49 · stack ❌ (8 456.06 < 12 456.48, just) · 1.42M ✅ (A5 now verified) |
-| LOW | 2026-11-19 | Q3 adj EPS $3.10 incl. $0.34 tariff refund (≈ $2.76 ex-refund, down y/y); FY26 sales guide raised to ~$92.5B ([8-K](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm)) | Analyst & investor conference **Wed 12/9** (FOMC day) | 2026-12-09 | watch-only (F ⚠️ refund-driven beat): 236.53 · 204.51 (+15.7%) · 68.9 · 207.86 · stack ✅; extended, RSI near 70 |
+| TJX | 2026-11-19 | Q3 FY27 adj EPS $1.34 (+5%), comps +4%; FY27 adj EPS guide **raised** to $5.17–5.20 ([8-K](https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm)) | holiday-season read | — | **demoted to watch (T ❌)**: 138.76 (−3.4% on 11/30, no company news found) · 138.63 (+0.1%, sitting on it) · 49.0 · 129.47 · stack ❌ (8 140.74 > 12 140.12 > 21 139.58 < 55 139.74; price under 8/12/21) · 7.7M ✅. Re-check stack before any re-queue |
+| ICE | 2026-11-09 | Record Q3: rev +15%, adj EPS $2.02 +18% ([8-K](https://www.sec.gov/Archives/edgar/data/0001571949/000110465926119880/tm2628301d1_ex99-1.htm)); no FY raise found | CEO at GS Financials conf (Dec); MarketAxess close Q1 2027 | Dec | watch-only (F ⚠️ raise unconfirmed): 178.09 · 163.89 (+8.7%) · 63.1 · 168.03 · stack ✅ · 3.0M ✅ |
+| MA | 2026-11-09 | Q3 adj EPS $5.31 vs $5.17; outlook reaffirmed, not raised ([8-K](https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm)) | swipe-fee settlement approval (no date) | — | watch-only (F ⚠️ no raise): 664.65 · 615.66 (+8.0%) · 61.6 · 624.22 · stack ✅ · 3.2M ✅ |
+| SPGI | 2026-11-09 | Q3 adj EPS $4.58 vs ~$4.42; FY26 adj EPS guide **raised** ([8-K](https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm)) | GS Financials conf + UBS tech conf (Dec) | — | watch-only (T ❌, barely): 462.22 · 436.25 (+6.0%) · 56.1 · 438.42 · stack ❌ (8 457.88 < 12 457.95 by $0.07) · 1.42M ✅. **Closest to F+T now**; one more up day likely restacks it |
+| LOW | 2026-11-19 | Q3 adj EPS $3.10 incl. $0.34 tariff refund (≈ $2.76 ex-refund, down y/y); FY26 sales guide raised to ~$92.5B ([8-K](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm)) | Analyst & investor conference **Wed 12/9** (FOMC day) | 2026-12-09 | watch-only (F ⚠️ refund-driven beat): 236.80 · 205.94 (+15.0%) · 68.8 · 211.40 · stack ✅ · 3.4M ✅; extended, RSI near 70 |
 
-_Changes 11/30: **MCK removed — fails A5** (SIP 20-day median 707k shares/day, mean 712k < 1M). SPGI A5 verified (1.42M). TJX restacked → promoted to next-in-line. **Still unresearched:** RSG, BRK.B. 5 names (below the 8–15 target; no capacity to use more, so no forced adds)._
+_Changes 12/1: **TJX demoted** (fell 3.4% on 11/30, stack broke, price back on its 50d); no clean F+T name is next in line. SPGI is the nearest to qualifying (stack inverted by $0.07). No names removed: no catalyst passed, no thesis broken. **Still unresearched:** RSG, BRK.B. 5 names (below the 8–15 target; no capacity to use more, so no forced adds). Side note: NOC (held) SIP 20-day median 787k < 1M; A5 applies to entries only, no action._
 
 ---
 
@@ -638,6 +638,29 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 **Next:** C1 3/3 for week of 11/2 — no entries Thu 11/5; Fri 11/6 NFP D3 blackout. Re-validate CTAS and UNP from fresh bars for Mon 11/9. Midday Thu: S2/S3 sweep, watch NOC for defense headlines.
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
+
+### 2026-12-01 11:08 UTC — PREMARKET — WATCHLIST REFRESH (Tue, not D3; C1 0/3, C2 8/8, nothing queued)
+
+**Clock:** fired 06:08 ET (Alpaca clock `is_open: false`, opens 09:30, closes 16:00). **Account (`paper-api`, O5 ✅):** ACTIVE. Pre-open equity $99,877.49 (last_equity $99,951.53, Alpaca re-mark of the 11/30 close). Cash = BP $81,166.83, multiplier 1 (A4 ✅). LMV $18,710.66. Flags all NO. Drawdown −0.59% from the $100,475.28 peak (D5 clear). All 8 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). No fills since EOD 11/30. Perplexity not used (no key in env). Sources: Alpaca account/positions/orders/news, Alpaca IEX + SIP daily bars, WebSearch.
+
+**Research (Step 4):** WebSearch again returned nothing dated 11/30–12/1: no futures direction, no earnings slate for the week, no upgrade/downgrade list, and no 2026 dates for ISM mfg/JOLTS/ADP/ISM services (index lag; 4th straight premarket with this gap). Only confirmed macro: **NFP Fri 12/4 (BLS)**. Alpaca overnight news: nothing market-moving for US large caps; holdings headlines only (CL sustainability update, NOC exec appointment, SPGI GICS 2028 revision + Hungary outlook). None touch a thesis. **Futures direction and this week's earnings slate are unknown; open routine should not assume either.**
+
+**Day status:** Tue 12/1 is **not** D3. D3 this week: Fri 12/4 (NFP). Then Wed 12/9 FOMC and Thu 12/10 CPI. C2 8/8 → no entry unless a position exits.
+
+**Holdings (11/30 close technicals):** KO, NOC, CTAS, LIN, WMT, TGT, CL all above 50d with 4EMA stacks intact; RSIs 51–62 (WMT cooled from 71.8 to 60.9). DHR 229.04, +1.0% over its 50d (226.69), RSI 51.1, stack still inverted. Nothing at S2/S3. No thesis-breaking news.
+
+**⚠️ Exit #5 (flat ±3% for 30+ days), for midday / the user:**
+- **DHR**, calendar day 32, pre-open 228.65 = **−3.12%**, $0.28 outside the band (228.93–243.09). It has crossed the band edge three sessions running (−3.02% 11/27 close, −3.38% midday 11/30, −2.98% 11/30 close). The rule is effectively a coin flip on the print midday happens to see. It still has no owning routine (W48 proposal 1). Premarket does not trade; midday should log its reading.
+- **KO**, calendar day 29, pre-open 94.94 = **+0.19%**, well inside the band (91.92–97.61). Day 30 is **Wed 12/2**. Unless it rallies >3% today, it will meet the strict reading tomorrow (it has stayed inside the band? — not verified for all 30 days; it peaked at hwm 100.56 = +6.1%, so it was **outside** the band at some point and the strict "continuously flat" reading does **not** hold for KO either).
+- Don't exit to make room for anything: no clean candidate is waiting (TJX demoted).
+
+**Step 5 (watchlist):** TJX demoted to watch (T ❌). Others unchanged in status; SPGI nearest to F+T. 5 names.
+
+**Step 6 (draft plans):** no watchlist name has a catalyst inside 5 trading days except LOW (investor day 12/9 = FOMC D3, and F ⚠️). No draft plan; TJX's 11/30 plan is withdrawn.
+
+**Notes for the open routine:** nothing queued, so place no orders. Commit to `main`.
+
+**Decision:** no names `queued`. No orders placed by premarket.
 
 ### 2026-11-30 11:08 UTC — PREMARKET — WATCHLIST REFRESH (Mon, not D3; C1 0/3, C2 8/8, nothing queued)
 
