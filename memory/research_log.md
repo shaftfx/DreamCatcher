@@ -1470,3 +1470,6 @@ Close equity $99,923.82, day −0.21% vs SPY +0.45% (−0.66% excess). No orders
 - S4: 8/8 GTC 10% trails live, qty = position.
 - Book ≈ −0.9% on the day vs SPY +0.91% / QQQ +1.53% (≈ −1.08% excess): staples sold off again (WMT −2.25%, CL −1.52%, KO −1.49%) while tech led.
 - **Exit #5 courtesy check:** DHR day 32 at 228.51 (−3.18%), outside the band (228.93–243.09), not triggered. KO day 29 at −0.26%, inside the band; day 30 is Wed 12/2 and that midday should check it. Exit #5 still has no owning routine (W48 proposal 1).
+
+### 2026-12-01 21:16 UTC — EOD (Tue)
+Close equity $99,719.67, day −0.23% vs SPY +0.96% / QQQ +1.84% (−1.19% excess: ≈ −0.78 pts cash, ≈ −0.41 pts selection). No orders or fills; all 8 GTC 10% trails live, stops/hwm unchanged since midday. D1/D4/D5 clear (week −0.43%, DD −0.75%); `halt_today` reset to NO. Recap posted as issue #44. **Third straight up-tape session with the book red** (−1.23% today, 7 of 8 down). The ~50% staples/retail weight (KO/CL/WMT/TGT) is acting as one short-the-rebound factor bet. **DHR −4.75% (224.79), 2.4% above S2 219.49.** **KO hits calendar day 30 Wed 12/2 at −0.64% (inside the ±3% band)**, so midday should apply exit #5 if it's still inside. That frees a slot; SPGI is nearest to F+T (stack was inverted by $0.07 at 11/30). Premarket: recompute SPGI and don't queue a fifth staple. Next D3: Fri 12/4 NFP.
