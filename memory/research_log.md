@@ -651,7 +651,7 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **⚠️ Exit #5 (flat ±3% for 30+ days), for midday / the user:**
 - **DHR**, calendar day 32, pre-open 228.65 = **−3.12%**, $0.28 outside the band (228.93–243.09). It has crossed the band edge three sessions running (−3.02% 11/27 close, −3.38% midday 11/30, −2.98% 11/30 close). The rule is effectively a coin flip on the print midday happens to see. It still has no owning routine (W48 proposal 1). Premarket does not trade; midday should log its reading.
-- **KO**, calendar day 29, pre-open 94.94 = **+0.19%**, well inside the band (91.92–97.61). Day 30 is **Wed 12/2**. Unless it rallies >3% today, it will meet the strict reading tomorrow (it has stayed inside the band? — not verified for all 30 days; it peaked at hwm 100.56 = +6.1%, so it was **outside** the band at some point and the strict "continuously flat" reading does **not** hold for KO either).
+- **KO**, calendar day 29, pre-open 94.94 = **+0.19%**, well inside the band (91.92–97.61). Day 30 is **Wed 12/2**. It will be inside the band at day 30 unless it moves >3% today. But its hwm 100.56 (+6.1%) means it left the band during the window, so the strict "continuously flat" reading does **not** hold for KO, the same as DHR..
 - Don't exit to make room for anything: no clean candidate is waiting (TJX demoted).
 
 **Step 5 (watchlist):** TJX demoted to watch (T ❌). Others unchanged in status; SPGI nearest to F+T. 5 names.
