@@ -1462,3 +1462,11 @@ No session. Alpaca equity $100,040.64 (= last_equity), no orders or fills since 
 
 ### 2026-11-30 21:16 UTC — EOD (Mon)
 Close equity $99,923.82, day −0.21% vs SPY +0.45% (−0.66% excess). No orders or fills; all 8 GTC 10% trails live, stops/hwm unchanged since midday. D1/D4/D5 clear (week −0.23%, DD −0.55%); `halt_today` reset to NO. Recap posted as issue #43. Staples/retail sold off while QQQ led (+1.11%): book −1.13%. **DHR closed −2.98%, back inside the ±3% band on calendar day 31.** Not continuously flat (−4.38% on 11/24), so the strict reading of exit #5 still doesn't trigger, and no routine owns that exit. Flagging it for tomorrow's premarket/midday and for the user. KO reaches calendar day 30 on Wed 12/2. Nothing queued for Tue 12/1 (C2 8/8; TJX next in line). Next D3: Fri 12/4 NFP.
+
+### 2026-12-01 17:43 UTC — MIDDAY POSITION MANAGEMENT (Tue)
+
+- D1: day −0.17% (−$170.48), clear. D5: −0.69% from peak, clear.
+- S2/S3: none. Worst DHR −3.18%, best TGT +3.85%. No stops changed by the routine; Alpaca ratcheted NOC hwm to 565.19 (stop 508.67).
+- S4: 8/8 GTC 10% trails live, qty = position.
+- Book ≈ −0.9% on the day vs SPY +0.91% / QQQ +1.53% (≈ −1.08% excess): staples sold off again (WMT −2.25%, CL −1.52%, KO −1.49%) while tech led.
+- **Exit #5 courtesy check:** DHR day 32 at 228.51 (−3.18%), outside the band (228.93–243.09), not triggered. KO day 29 at −0.26%, inside the band; day 30 is Wed 12/2 and that midday should check it. Exit #5 still has no owning routine (W48 proposal 1).
