@@ -1510,3 +1510,6 @@ Close equity $99,923.82, day −0.21% vs SPY +0.45% (−0.66% excess). No orders
 
 ### 2026-12-01 21:16 UTC — EOD (Tue)
 Close equity $99,719.67, day −0.23% vs SPY +0.96% / QQQ +1.84% (−1.19% excess: ≈ −0.78 pts cash, ≈ −0.41 pts selection). No orders or fills; all 8 GTC 10% trails live, stops/hwm unchanged since midday. D1/D4/D5 clear (week −0.43%, DD −0.75%); `halt_today` reset to NO. Recap posted as issue #44. **Third straight up-tape session with the book red** (−1.23% today, 7 of 8 down). The ~50% staples/retail weight (KO/CL/WMT/TGT) is acting as one short-the-rebound factor bet. **DHR −4.75% (224.79), 2.4% above S2 219.49.** **KO hits calendar day 30 Wed 12/2 at −0.64% (inside the ±3% band)**, so midday should apply exit #5 if it's still inside. That frees a slot; SPGI is nearest to F+T (stack was inverted by $0.07 at 11/30). Premarket: recompute SPGI and don't queue a fifth staple. Next D3: Fri 12/4 NFP.
+
+### 2026-12-02 14:36 UTC — OPEN (Wed)
+No `decision: queued` entries from the 12/2 premarket (C2 8/8), so nothing to re-validate and no orders placed. Halt flags clear, not D3. Equity $99,775.59 (+0.06% on the day). All 8 trails live. KO day 30 at +0.38% (inside ±3% band) — exit #5 belongs to midday.
