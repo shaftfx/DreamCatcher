@@ -1510,3 +1510,12 @@ Close equity $99,923.82, day −0.21% vs SPY +0.45% (−0.66% excess). No orders
 
 ### 2026-12-01 21:16 UTC — EOD (Tue)
 Close equity $99,719.67, day −0.23% vs SPY +0.96% / QQQ +1.84% (−1.19% excess: ≈ −0.78 pts cash, ≈ −0.41 pts selection). No orders or fills; all 8 GTC 10% trails live, stops/hwm unchanged since midday. D1/D4/D5 clear (week −0.43%, DD −0.75%); `halt_today` reset to NO. Recap posted as issue #44. **Third straight up-tape session with the book red** (−1.23% today, 7 of 8 down). The ~50% staples/retail weight (KO/CL/WMT/TGT) is acting as one short-the-rebound factor bet. **DHR −4.75% (224.79), 2.4% above S2 219.49.** **KO hits calendar day 30 Wed 12/2 at −0.64% (inside the ±3% band)**, so midday should apply exit #5 if it's still inside. That frees a slot; SPGI is nearest to F+T (stack was inverted by $0.07 at 11/30). Premarket: recompute SPGI and don't queue a fifth staple. Next D3: Fri 12/4 NFP.
+
+### 2026-12-02 17:42 UTC — MIDDAY POSITION MANAGEMENT (Wed)
+
+- D1: day +0.22% (+$216.74), clear. D5: −0.54% from peak, clear.
+- S2/S3: none. Worst DHR −3.01% (228.91), best NOC +4.98% / TGT +4.97%. No stops changed by the routine; Alpaca ratcheted NOC hwm to 567.18 (stop 510.46).
+- S4: 8/8 GTC 10% trails live, qty = position. No fills since EOD 12/1.
+- Book bounced with staples (KO +1.63%, CL +1.21%, DHR +1.83%) while QQQ slipped (−0.29%); SPY +0.17% → ≈ +0.05% excess on the day.
+- **Exit #5 ruling on KO (calendar day 30, 95.51 = +0.79%, inside band 91.92–97.61): not applied.** Reasons: (1) the strict "flat ±3% for 30+ days" reading fails, since KO ran to a +6.1% hwm (100.56) inside the window. That is the reading midday used on DHR 11/30, and applying a looser one to KO would be inconsistent. (2) Exit #5 still has no owning routine; the midday prompt covers S2/S3/S4 only (W48 proposal 1 not adopted), and learnings say not to act on an unowned rule. (3) Nothing is forced: KO has a live trail at 90.50, is on thesis, and 18.8% deployment means the slot isn't costing much. The trade-off: holding keeps C2 at 8/8 and blocks SPGI. **User decision needed:** adopt W48 proposal 1 and state the reading (at-day-30 vs continuously flat). If at-day-30 is adopted, KO and DHR (if back above 228.93) close at the next midday.
+- DHR day 33 at −3.01%, $0.02 below the band edge 228.93 → not triggered under either reading.
