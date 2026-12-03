@@ -1563,3 +1563,14 @@ Close equity $99,719.67, day −0.23% vs SPY +0.96% / QQQ +1.84% (−1.19% exces
 
 ### 2026-12-02 21:16 UTC — EOD (Wed)
 Close equity $99,905.67, day +0.19% vs SPY −0.04% / QQQ −0.59% → **+0.24% excess** (≈ +0.19 pts selection: sleeve +1.00%, 6 of 8 green; ≈ +0.03 pts cash). No orders or fills; all 8 GTC 10% trails live (NOC hwm 567.38, stop 510.64). D1/D4/D5 clear (week −0.25%, DD −0.57%); `halt_today` reset to NO. Recap posted as issue #46. Staples/defense rallied as tech slipped, the mirror image of the three prior sessions, which confirms the book trades as one defensive-factor bet. **KO closed 94.72 (−0.04%) on calendar day 30. Exit #5 was not applied at midday; the user decision is flagged in issue #46.** DHR 228.68 (−3.11%), $0.25 under the band edge, 4.2% above S2. Thu 12/3 is the last entry day this week (Fri NFP = D3). SPGI is queueable only if a slot opens.
+
+### 2026-12-03 17:43 UTC — MIDDAY POSITION MANAGEMENT (Thu)
+
+- D1: day −0.03% (−$31.13), clear. D5: −0.61% from peak, clear.
+- S2/S3: none. Worst DHR −3.49% (227.77, 3.6% above S2), best NOC +8.15%. No stops changed by the routine; Alpaca ratcheted NOC hwm to 584.63 (stop 526.17) and TGT hwm to 178.41 (stop 160.57).
+- S4: 8/8 GTC 10% trails live, qty = position. No fills since EOD 12/2.
+- SPY +0.12%, QQQ +1.14% (tech rebounded from the red pre-open); book ≈ −0.17% on the day → ≈ −0.15% excess. CTAS the main drag.
+- **CTAS thesis review (FTC + 7 states + DC suit to block UniFirst, filed 12/2 AMC): HOLD.** Session reaction: open 218.31, low 214.63, now 216.57 (−3.17% vs 223.655; −2.66% from entry 222.48). That's under the 21 EMA (223.13) and just under the 20-bar low (216.87), so the T leg has weakened. Exit #4 requires new info that *invalidates* the thesis (downgrade, missed guidance, product failure). The thesis was the organic Q1 FY27 beat + FY27 guide raise; the deal was a named binary risk at entry, not the thesis, and a suit is not yet a block (Cintas says it will fight). No guidance change, no downgrade found. Per the 11/18 learning (no discretionary "sell on headwind"), the rules govern: trail 207.42 (−4.2% from here), S2 206.91. Re-check at premarket 12/4 for any downgrade/guide change; if it closes below 214.63 (today's low) the T leg is broken but that still isn't an exit trigger by itself.
+- **KO exit #5 (calendar day 32, 94.49 = −0.29%, inside band): not applied**, same reasoning as midday 12/2 (strict reading; no owning routine). Still awaiting the user.
+- TGT +7.08% despite the Roth Sell call; no action. No orders placed.
+
