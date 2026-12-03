@@ -1574,3 +1574,5 @@ Close equity $99,905.67, day +0.19% vs SPY −0.04% / QQQ −0.59% → **+0.24% 
 - **KO exit #5 (calendar day 32, 94.49 = −0.29%, inside band): not applied**, same reasoning as midday 12/2 (strict reading; no owning routine). Still awaiting the user.
 - TGT +7.08% despite the Roth Sell call; no action. No orders placed.
 
+### 2026-12-03 21:16 UTC — EOD (Thu)
+Close equity $99,940.34, day +0.05% vs SPY +0.03% / QQQ +0.88% → **+0.03% excess** (sleeve +0.27%, almost all NOC +3.54%; CTAS −1.86% on the FTC suit). No orders or fills; all 8 GTC 10% trails live (NOC hwm 588.00, stop 529.20). D1/D4/D5 clear (week −0.21%, DD −0.53%); `halt_today` reset to NO. Recap posted as issue #48. **CTAS closed 219.50 (−1.34% from entry), well off the 214.63 low; trail 207.42 is 5.8% below. Re-check premarket 12/4 for downgrades/guide changes.** **KO 94.99 (+0.24%) on calendar day 31 (midday's "day 32" was a miscount), inside band; exit #5 not applied, user decision flagged again in #48.** DHR 228.38 (−3.23%), just outside band, 4.1% above S2. Fri 12/4 NFP = D3, no entries; next entry days Mon 12/7–Tue 12/8 (FOMC 12/9, CPI 12/10 D3). SPGI then RSG if a slot opens.
