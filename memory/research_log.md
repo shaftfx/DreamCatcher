@@ -4,18 +4,17 @@ Dated entries. Premarket appends new research; other routines append rejected id
 
 ## Active Watchlist
 
-_Last refresh: 2026-12-02 premarket (**Wed**). Technicals recomputed from Alpaca IEX daily bars through the **Tue 12/1 close**; A5 against Alpaca **SIP** 20-day median volume (SIP query needs `end` ≥ 15 min old; `end=<today>` returned 403). **C1 0/3 but C2 8/8 → no entry capacity; nothing queued.** **Regime ⚠️ (12/1 close):** SPY 739.16, −2.2% under its 50d (755.98), RSI 49.6, 4EMA stack inverted; QQQ −4.7% under, RSI 49.6; IWM −0.4% under. Still improving, still below. No index-regime gate (issue #13)._
+_Last refresh: 2026-12-03 premarket (**Thu**). Technicals recomputed from Alpaca IEX daily bars through the **Wed 12/2 close**; A5 against Alpaca **SIP** 20-day median volume (`end` = 05:00 UTC today). **C1 0/3 but C2 8/8 → no entry capacity; nothing queued.** **Regime ⚠️ (12/2 close):** SPY 738.85, −2.2% under its 50d (755.29), RSI 49.5, 4EMA stack inverted; QQQ −5.0% under, RSI 48.5; IWM +0.2% over (stack mixed). Futures −0.4% to −0.65% pre-open 12/3 (CNBC/Benzinga). No index-regime gate (issue #13)._
 
-| Ticker | Added | Thesis (1 line) | Catalyst | Catalyst Date | Status (12/1 close · SMA50 · RSI14 · 20-bar swing low · 4EMA stack · SIP med vol) |
+| Ticker | Added | Thesis (1 line) | Catalyst | Catalyst Date | Status (12/2 close · SMA50 · RSI14 · 20-bar swing low · 4EMA stack · SIP med vol) |
 |---|---|---|---|---|---|
-| SPGI | 2026-11-09 | Q3 adj EPS $4.58 vs ~$4.42; FY26 adj EPS guide **raised** ([8-K](https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm)) | GS Financials conf + UBS tech conf (Dec, dates unconfirmed) | — | **F + T ✅ (first in line if a slot opens)**: 460.60 · 437.37 (+5.3%) · 54.8 · 438.42 · stack ✅ (8 458.49 > 12 458.36 > 21 456.57 > 55 444.34; price above 8) · 1.42M ✅. Headline 12/2: Florida AG ESG probe of rating agencies (continuation of the April 2026 23-state letter; low-impact) |
-| RSG | 2026-12-02 | Q3 rev +8.2% (4.8% organic), FY26 revenue/EBITDA/FCF guide **raised** ([finviz release](https://finviz.com/news/412071/republic-services-inc-reports-third-quarter-2026-results), [Waste360](https://www.waste360.com/industry-insights/republic-services-raises-2026-financial-guidance-following-q3-results)); adj EPS $1.94 ≈ in line; margin −100 bps | 2027 guide (Feb) | Feb 2027 | watch-only (T ⚠️ pullback): 247.32 · 234.21 (+5.6%) · 52.9 · 241.17 · stack ✅ but price under 8/12/21 EMA · 1.46M ✅. New add |
-| ICE | 2026-11-09 | Record Q3: rev +15%, adj EPS $2.02 +18% ([8-K](https://www.sec.gov/Archives/edgar/data/0001571949/000110465926119880/tm2628301d1_ex99-1.htm)); no FY raise found | CEO at GS Financials conf (Dec); MarketAxess close Q1 2027 | Dec | watch-only (F ⚠️ raise unconfirmed): 178.72 · 164.35 (+8.7%) · 64.0 · 168.88 · stack ✅ · 2.9M ✅ |
-| MA | 2026-11-09 | Q3 adj EPS $5.31 vs $5.17; outlook reaffirmed, not raised ([8-K](https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm)). **12/1: $16B buyback + dividend +15%** (Alpaca news) | swipe-fee settlement approval (no date) | — | watch-only (F ⚠️ no guide raise; capital return is not one): 661.99 · 617.55 (+7.2%) · 60.1 · 624.22 · stack ✅ · 3.1M ✅ |
-| LOW | 2026-11-19 | Q3 adj EPS $3.10 incl. $0.34 tariff refund (≈ $2.76 ex-refund, down y/y); FY26 sales guide raised to ~$92.5B ([8-K](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm)) | Analyst & investor conference **Wed 12/9** (FOMC day) | 2026-12-09 | watch-only (F ⚠️ refund-driven beat): 236.70 · 206.86 (+14.4%) · 68.6 · 211.40 · stack ✅ · 3.2M ✅; extended, RSI near 70 |
-| TJX | 2026-11-19 | Q3 FY27 adj EPS $1.34 (+5%), comps +4%; FY27 adj EPS guide **raised** to $5.17–5.20 ([8-K](https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm)) | holiday-season read | — | watch (T ❌): 136.33 · 138.73 (**−1.7%, under 50d**) · 45.7 · 129.47 · stack ❌ · 7.7M ✅. Remove if still under the 50d at next refresh |
+| SPGI | 2026-11-09 | Q3 adj EPS $4.58 vs ~$4.42; FY26 adj EPS guide **raised** ([8-K](https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm)) | GS Financials conf + UBS tech conf (Dec, dates unconfirmed) | — | **F + T ✅ (first in line if a slot opens)**: 468.16 · 438.68 (+6.7%) · 59.4 · 438.42 · stack ✅ (8 460.64 > 12 459.86 > 21 457.63 > 55 445.29; price above 8) · 1.42M ✅ |
+| RSG | 2026-12-02 | Q3 rev +8.2% (4.8% organic), FY26 revenue/EBITDA/FCF guide **raised** ([finviz release](https://finviz.com/news/412071/republic-services-inc-reports-third-quarter-2026-results), [Waste360](https://www.waste360.com/industry-insights/republic-services-raises-2026-financial-guidance-following-q3-results)); adj EPS $1.94 ≈ in line; margin −100 bps | 2027 guide (Feb) | Feb 2027 | **F + T ✅ (second in line)**: 248.86 · 234.91 (+5.9%) · 55.1 · 241.17 · stack ✅ (8 250.08 > 12 249.77 > 21 247.60 > 55 237.83); price under 8/12, above 21 = shallow pullback inside an intact stack · 1.45M ✅ |
+| ICE | 2026-11-09 | Record Q3: rev +15%, adj EPS $2.02 +18% ([8-K](https://www.sec.gov/Archives/edgar/data/0001571949/000110465926119880/tm2628301d1_ex99-1.htm)); no FY raise found | CEO at GS Financials conf (Dec); MarketAxess close Q1 2027 | Dec | watch-only (F ⚠️ raise unconfirmed): 179.87 · 164.89 (+9.1%) · 65.6 · 169.39 · stack ✅ · 2.9M ✅ |
+| MA | 2026-11-09 | Q3 adj EPS $5.31 vs $5.17; outlook reaffirmed, not raised ([8-K](https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm)). 12/1: $16B buyback + dividend +15% | swipe-fee settlement approval (no date) | — | watch-only (F ⚠️ no guide raise): 673.00 · 619.88 (+8.6%) · 64.1 · 624.22 · stack ✅ · 2.9M ✅ |
+| LOW | 2026-11-19 | Q3 adj EPS $3.10 incl. $0.34 tariff refund (≈ $2.76 ex-refund, down y/y); FY26 sales guide raised to ~$92.5B ([8-K](https://www.sec.gov/Archives/edgar/data/0000060667/000006066726000126/exhibit991-10302026.htm)) | Analyst & investor conference **Wed 12/9** (FOMC day) | 2026-12-09 | watch-only (F ⚠️ refund-driven beat): 236.44 · 207.66 (+13.9%) · 68.2 · 211.40 · stack ✅ · 3.3M ✅; extended, RSI near 70 |
 
-_Changes 12/2: **SPGI restacked → F+T both pass**, first in line if a trail fires. **RSG added** (guide raised; pullback inside an intact stack). TJX slipped under its 50d. MA's buyback/dividend noted, not a fundamental-leg upgrade. Still unresearched: BRK.B (above 50d, stack ✅, 5.3M). 6 names (below the 8–15 target; no capacity, so no forced adds)._
+_Changes 12/3: **TJX removed** (still under its 50d: 136.62 vs 138.85, stack mixed — removal pre-committed 12/2). **RSG upgraded to F+T ✅** (pullback holding above the 21 EMA, RSI 55). SPGI +1.6% on 12/2, still F+T. Still unresearched: BRK.B (above 50d +5.5%, stack ✅, 5.1M). 5 names (below the 8–15 target; no capacity, so no forced adds)._
 
 ---
 
@@ -639,6 +638,48 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 **Next:** C1 3/3 for week of 11/2 — no entries Thu 11/5; Fri 11/6 NFP D3 blackout. Re-validate CTAS and UNP from fresh bars for Mon 11/9. Midday Thu: S2/S3 sweep, watch NOC for defense headlines.
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
+
+### 2026-12-03 11:08 UTC — PREMARKET — WATCHLIST REFRESH (Thu, not D3; C1 0/3, C2 8/8, nothing queued; ⚠️ CTAS deal suit)
+
+**Clock:** fired 06:08 ET (Alpaca clock `is_open: false`, opens 09:30, closes 16:00). **Account (`paper-api`, O5 ✅):** ACTIVE. Pre-open equity $99,839.33 (last_equity $99,889.98). Cash = BP $81,166.83, multiplier 1 (A4 ✅). LMV $18,672.50. Flags all NO. Drawdown −0.63% from the $100,475.28 peak (D5 clear). All 8 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). No fills since EOD 12/2. No user reply on issues #44–#46. Perplexity not used. Sources: Alpaca account/positions/orders/news, Alpaca IEX + SIP daily bars, WebSearch (extended mode — this broke the 5-day streak of empty results).
+
+**Research (Step 4):**
+- **Futures:** S&P −0.4% to −0.65%, Nasdaq-100 −0.35% to −0.61%, Dow −0.55% ([CNBC live](https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html), [Benzinga](https://benzinga.com/markets/tech/26/12/63820995/d-wave-quantum-stock-is-surging-thursday-whats-going-on)). Tech weak after Huang testimony / Marvell outlook ([Schwab](https://schwab.com/learn/story/stock-market-update-open)).
+- **Macro today:** initial claims 08:30 (cons ~188–195K), **ISM Services 10:00** (cons 54.5, prices prior 73.0). ADP Wed ~76–80K. **NFP Fri 12/4** (cons ~90K vs 165K; UR 4.1%) = D3. FOMC Tue–Wed 12/8–9; XTB frames the market as pricing a **hike** — unverified, sources conflict ([XTB](https://www.xtb.com/en/market-analysis/economic-calendar-what-to-expect-this-week-30-11-2026), [Yardeni](https://www.yardeniquicktakes.com/economic-week-ahead-november-30-december-4/)).
+- **Earnings today (BMO):** Dollar General (cons EPS $1.41 / rev $11.14B), Kroger (cons $1.16 / $34.56B, first print under new CEO); also Veeva, DocuSign, Ulta, RY, TD ([Investing.com](https://www.investing.com/news/stock-market-news/veeva-kroger-docusign-ulta-and-more-set-to-report-earnings-thursday-93CH-5062323), [Benzinga](https://www.benzinga.com/trading-ideas/long-ideas/26/12/63819755/dollar-general-salesforce-and-3-stocks-to-watch-heading-into-thursday-2)). DG/KR read across to WMT/TGT (holdings). Broadcom likely Wed 12/9 per Schwab (one calendar says 12/3; unconfirmed).
+- **Rating changes:** GS cut STX to Neutral; JPM cut NVS to Neutral; **Roth cut TGT to Sell, PT $142** (Roundel growth slowing to 23%, weak app downloads, apparel softness, $670M 2026 trading-card sales boost not repeatable) ([Barchart](https://www.barchart.com/story/news/9109677/why-this-analyst-is-calling-for-target-stock-to-fall-nearly-20-from-here)).
+
+**⚠️ CTAS — the flagged binary risk resolved adversely.** On 12/2 after the close the **FTC plus 7 states and DC sued in federal court (Boston) to block the $5.5B UniFirst acquisition**; Canada's Competition Bureau filed separately. FTC argument: CTAS (39% share per UniFirst's own analysis), UniFirst (12%) and Vestis are the only three that can serve national accounts. Cintas says it "strongly disagrees" and will defend the deal. Termination-fee terms not found. ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-02/cintas-unifirst-5-5-billion-deal-to-face-ftc-antitrust-suit), [Yahoo/AP](https://finance.yahoo.com/markets/stocks/articles/ftc-states-sue-block-cintas-221519381.html), [TT](https://www.ttnews.com/articles/ftc-challenge-cintas-unifirst)). Pre-open mark 222.49 (−0.5% vs 223.65; +0.00% from entry), trail 207.42, S2 206.91.
+- *Premarket read (not a decision):* the entry thesis was Q1 FY27 beat + FY27 guide raised, and the table already named the FTC decision as a binary risk. A block removes deal upside (synergies) but not the organic beat/raise, and acquirers often trade flat-to-up when a deal they are paying for is blocked; the muted after-hours move fits that. **Exit #4 (thesis broken) is not clearly met.** Lean: hold, let the 10% trail govern. **Midday owns the call** — check the session reaction (a gap/close below the 21 EMA 223.13 and 20-bar low 216.87 would weaken the T leg) and log the reading.
+
+**TGT:** one Sell from a small shop vs a FY26 sales-guide raise; not thesis-breaking. TGT is +7.0%, RSI 66.2, near its hwm (176.73); trail 159.06 locks ≈ −3.5% from entry. No action; S3 (+15%) not near.
+
+**Day status:** Thu 12/3 is **not** D3. D3 ahead: **Fri 12/4 NFP**, Wed 12/9 FOMC, Thu 12/10 CPI. Entry-eligible days next week: Mon 12/7, Tue 12/8, Fri 12/11. C2 8/8 → no entry unless a position exits.
+
+**Holdings (12/2 close technicals):** NOC (+7.3% over 50d, RSI 62.3), CTAS (+4.1%, 53.3), LIN (+3.9%, 55.9), WMT (+5.7%, 51.8), TGT (+10.9%, 66.2), CL (+5.2%, 54.7) above 50d, stacks ✅. KO +1.8% over 50d, RSI 46.3, stack mixed (8 < 12). DHR back above its 50d (228.76 vs 227.02, +0.8%), RSI 50.9, stack mixed. Nothing at S2/S3. **Note:** NOC SIP 20-day median volume 0.76M < A5's 1M — A5 applies to new orders only, so no action, but NOC wouldn't qualify as a new entry today.
+
+**⚠️ Exit #5, still for the user:** KO calendar day 31, pre-open −0.44% (inside band 91.92–97.61); midday 12/2 declined to apply it (strict "continuously flat" reading; hwm +6.1%). No user ruling yet. DHR −3.11%, $0.25 outside band. Unchanged recommendation from W48: assign exit #5 an owning routine and a definition.
+
+**Step 5 (watchlist):** TJX removed. RSG → F+T ✅ (second in line). SPGI still F+T ✅. 5 names.
+
+**Step 6 (draft plan), SPGI — `decision: watch` (not queued: C2 8/8; also no entry day left this week after today). Re-queue only if a slot opens and the stack holds:**
+
+| Item | Value |
+|---|---|
+| Reference price | 468.16 (12/2 close) |
+| Chase limit | ≤ 475.18 (+1.5%) |
+| Initial stop (sizing) | 430.71 (8% floor; lower than the 20-bar swing low 438.42, so the floor governs) |
+| Live stop | GTC 10% trail at fill (≈ 421.34 at ref) |
+| Target | fill × 1.20 (≈ 561.79) |
+| R/R | 2:1 off the 10% trail (P4 ✅) |
+| Size | half (F+T, no dated catalyst): **5 sh ≈ $2,341 (2.3% of equity, P1 ✅)**; risk at trail ≈ $234 (0.23%, P3 ✅) |
+| Gates for open | above 50d, RSI 40–70, stack intact, volume ≥ 1.0× 20-session same-window median, no adverse news |
+
+RSG alternate (same shape): ref 248.86, chase ≤ 252.59, trail ≈ 223.97, target ≈ 298.63, half size **9 sh ≈ $2,240 (2.2%)**, risk at trail ≈ $224. No catalyst within 5 trading days for any watchlist name except LOW (12/9 = D3, F ⚠️) → no other drafts.
+
+**Notes for the open routine:** nothing queued, so place no orders. Futures are red; ISM Services at 10:00 can move staples/defensives. Commit to `main`.
+
+**Decision:** no names `queued`. No orders placed by premarket.
 
 ### 2026-12-02 11:08 UTC — PREMARKET — WATCHLIST REFRESH (Wed, not D3; C1 0/3, C2 8/8, nothing queued)
 
