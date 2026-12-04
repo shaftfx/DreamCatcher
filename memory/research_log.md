@@ -1618,3 +1618,11 @@ Close equity $99,940.34, day +0.05% vs SPY +0.03% / QQQ +0.88% → **+0.03% exce
 - S4: 8/8 GTC 10% trails live, qty = position; stops/hwm unchanged since midday.
 - Exit #5: KO calendar day 32 (+0.93%), DHR calendar day 35 (−1.54%, inside band today but not continuously). Not applied; still awaiting the user.
 - Recap issue #49. Next session Mon 12/7 (entry-eligible; C1 resets 0/3, C2 8/8).
+
+### 2026-12-04 22:15 UTC — WEEKLY — REVIEW 2026-W49 (grade C, +0.01% vs SPY)
+
+Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash, ≈ −0.07 pts selection; book −0.46%). No entries, no exits (C2 8/8 all week; Fri D3 NFP). Alpaca re-verified: 8 positions, 8 live GTC 10% trails, BP = cash, no orders since 11/27. Drawdown low $99,671.41 (−0.48% vs week start). Grade C: matched SPY, no rule violations, nothing improved the account.
+
+- Flags carried to the user: exit #5 still unowned (KO day 32, DHR day 35, both inside ±3% now); NOC and TGT trails within 0.7% / 1.3% of entry after ≥ +9.7% runs (intermediate-S3 case); `bull-open` still pushes to session branches (draft PRs #42/#45/#47 this week).
+- 3 lessons added to learnings.md. Full write-up in `memory/weekly_review.md`.
+- Issue posted: https://github.com/shaftfx/DreamCatcher/issues/50

@@ -22,6 +22,15 @@ Perplexity returned a stale guidance number for $TSLA — used the actual SEC fi
 
 -->
 
+## 2026-12-04 [exit] — weekly W49
+A rule with no owner defaults to "do nothing", so price that default every week instead of just re-flagging it. Exit #5 (flat ±3% for 30+ days) went unowned for a second week: KO sat inside the band on calendar days 30–32 and DHR re-entered it on day 35. Every midday applied the strict "continuously flat" reading and held, consistently. Counterfactual: closing KO at its 12/2 close (94.72) and DHR at its 11/30 close (228.98) would have been ≈ $58 worse than holding to 12/4 (KO 95.64, DHR 232.38), with nothing ready to buy in the freed slots. Don't read that as evidence for or against the rule (n = 2, one week). Keep applying one reading consistently until the user defines it, and log the running counterfactual in each weekly so the user can see what the ambiguity costs or saves.
+
+## 2026-12-04 [exit] — weekly W49
+The +10–15% dead zone has now caught three names. MMM (hwm +10.6%) round-tripped to −0.5%. This week NOC (hwm 596.02 = +10.4%) has its 10% trail at 536.42, 0.7% under entry, and TGT (hwm 180.86 = +9.7%) has its trail at 162.77, 1.3% under entry. A normal 10% pullback would exit both at about breakeven. A 7% trail at ≥ +10% would put NOC's stop at 554.30 (≈ +$57 locked vs ≈ −$15 now). Every weekly should list any position whose trail is within 2% of entry after a ≥ +9% run, with the locked-gain difference in dollars. Don't tighten outside RULES; the lever (intermediate S3) is the user's.
+
+## 2026-12-04 [research] — weekly W49
+Sentiment hits aren't thesis breaks. In one week three holdings took headlines: CTAS (FTC + states sued 12/2 to block the UniFirst deal; Burry short), KO (Deutsche Bank cut to Hold; Burry short) and TGT (Roth cut to Sell). Each entry rested on a specific F-leg claim (beat + raised guide). None of the headlines touched that claim, and the routines held. CTAS went to −2.7% intraweek and closed the week flat. Before invoking STRATEGY exit #4, write down the original F-leg claim and say exactly which part the news contradicts. If nothing does, it's a hold, and the 10% trail is the backstop for being wrong.
+
 ## 2026-11-27 [exit] — weekly W48
 A rule in STRATEGY.md that no routine checks never fires. Exit #5 ("flat ±3% for 30+ days → close to recycle capital") is in the playbook, but none of the five trigger prompts checks it. DHR (entry 10/30, hwm only +1.0%, 19 trading days, closed 228.89 = −3.02%) hits 30 calendar days on Mon 11/30, sitting $0.04 outside the band. With C2 at 8/8, that slot is the only path to MCK/TJX. Same lesson as the 10/30 volume gate: every rule needs exactly one routine that measures it. When a weekly or EOD run finds a rule with no owner, name the owner it should have (here: midday, counting calendar days) and flag every position approaching it. Don't act on it outside the owning routine.
 

@@ -1332,6 +1332,16 @@ Total unrealized −$119.62. Deployed $6,861.03 (6.9% of equity). Open risk to s
 - Excess vs SPY: +0.42%
 - D4 weekly loss check: −0.12% > −5% → `weekly_defensive: NO`
 
+## Week closed 2026-W49 (Fri 11/27 close → Fri 12/4 close) — weekly review
+
+- Week return: −0.09% ($100,155.20 → $100,067.27)
+- SPY week return: −0.10% (728.86 → 728.16, IEX); QQQ +0.58%
+- Excess vs SPY: +0.01% (grade C; ≈ +0.08 pts cash, ≈ −0.07 pts selection; book −0.46%; see `memory/weekly_review.md`)
+- Realized this week: $0 (no entries, no exits). Drawdown low $99,671.41 (Thu 12/3 09:30 ET, −0.48% vs week start)
+- D4 weekly loss check: −0.09% > −5% → `weekly_defensive: NO`
+- Week starting Mon 12/7: C1 resets to 0/3; C2 8/8. Since inception +0.07% vs SPY −4.17% (+4.24%)
+- Next week: FOMC Wed 12/9 and CPI Thu 12/10 (D3); CTAS HSR timing agreement ends Fri 12/11, earnings Thu 12/17. NOC/TGT trails within 0.7%/1.3% of entry
+
 ## Week closed 2026-W48 (Fri 11/20 close → Fri 11/27 close) — weekly review
 
 - Week return: +0.66% ($99,499.14 → $100,155.20)
@@ -1361,6 +1371,7 @@ Total unrealized −$119.62. Deployed $6,861.03 (6.9% of equity). Open risk to s
 
 ## New entries this week
 
+- **Week of 11/30:** 0 / 3 (closed). C2 8/8 all week; no slot opened. Fri 12/4 D3 (NFP).
 - **Week of 11/23:** 3 / 3 — WMT and TGT on Mon 11/23, CL on Wed 11/25. C2 8/8. No entries possible Fri 11/27.
 - **Week of 11/16:** 0 / 3 (closed). C2 went 8/8 → 5/8 after the ELV/MRK (11/18) and MMM (11/19) trail stop-outs. The open routine placed nothing Thu 11/19 (UNP/TXN queued) or Fri 11/20 (TJX/WMT queued); outcome not logged either day.
 - **Week of 11/9:** 2 / 3 — CTAS and LIN on Mon 11/9. C2 is 8/8, so no further entries until a position closes.
