@@ -1610,3 +1610,11 @@ Close equity $99,940.34, day +0.05% vs SPY +0.03% / QQQ +0.88% → **+0.03% exce
 - SPY −1.22%, QQQ −2.34% after NFP; book +0.15% → ≈ +1.37% excess intraday. CTAS +2.53% (back above entry, 223.92) — FTC-suit drawdown recovered.
 - **KO exit #5 (calendar day 32, 95.38 = +0.65%, inside band): not applied**, same reasoning as prior middays. Still awaiting the user.
 - No orders placed.
+
+### 2026-12-04 21:16 UTC — EOD (Fri)
+
+- Close equity $100,067.27 (+0.15%) vs SPY −1.47% / QQQ −2.61% → +1.62% excess. All 8 names green. No orders, no fills (D3 NFP).
+- D1 clear, D4 clear (week −0.09%), D5 clear (DD −0.41%). `halt_today` reset to NO. `weekly_defensive: NO`.
+- S4: 8/8 GTC 10% trails live, qty = position; stops/hwm unchanged since midday.
+- Exit #5: KO calendar day 32 (+0.93%), DHR calendar day 35 (−1.54%, inside band today but not continuously). Not applied; still awaiting the user.
+- Recap issue #49. Next session Mon 12/7 (entry-eligible; C1 resets 0/3, C2 8/8).
