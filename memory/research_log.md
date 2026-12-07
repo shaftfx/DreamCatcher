@@ -1670,3 +1670,11 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - Flags carried to the user: exit #5 still unowned (KO day 32, DHR day 35, both inside ±3% now); NOC and TGT trails within 0.7% / 1.3% of entry after ≥ +9.7% runs (intermediate-S3 case); `bull-open` still pushes to session branches (draft PRs #42/#45/#47 this week).
 - 3 lessons added to learnings.md. Full write-up in `memory/weekly_review.md`.
 - Issue posted: https://github.com/shaftfx/DreamCatcher/issues/50
+
+### 2026-12-07 17:42 UTC — Midday (Mon)
+- D1: day −0.04% (−$43.58 vs last_equity $100,074.97), clear. D5: −0.44% from the $100,475.28 peak, clear.
+- S2/S3: none. Worst DHR −1.26% (233.03, 5.8% above S2), best TGT +8.03% (178.13). No stops changed; hwm unchanged on all 8 (NOC 596.02, TGT 180.86).
+- S4: 8/8 GTC 10% trails live, qty = position. No fills since EOD 12/4.
+- SPY −1.13%, QQQ −1.84%; book −0.04% → ≈ +1.09% excess intraday. Weakest: LIN −1.30%, NOC −1.07%, CTAS −0.72% on the day.
+- **Exit #5: KO calendar day 35 (+1.66%), DHR calendar day 38 (−1.26%), both inside ±3% — not applied**, same reasoning as prior middays (unowned rule, user decision pending).
+- No orders placed. No new entries (midday scope).
