@@ -1733,3 +1733,11 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - Exit #5: KO calendar day 35 (+1.66%), DHR calendar day 38 (−1.15%), both inside band. Not applied; still awaiting the user (no reply on #44–#50).
 - Open routine 12/7 committed to `claude/brave-shannon-6abihc` only (0 entries, nothing lost).
 - Recap issue #52. Next session Tue 12/8 (entry-eligible); Wed 12/9 FOMC and Thu 12/10 CPI are D3.
+
+### 2026-12-08 17:42 UTC — Midday (Tue)
+- D1: day −0.04% (−$40.40 vs last_equity $99,994.24), clear. D5: −0.52% from the $100,475.28 peak, clear.
+- S2/S3: none. Worst WMT −1.12% (126.03, 6.3% above S2), best TGT +7.39% (177.07). No stops changed; hwm unchanged on all 8.
+- S4: 8/8 GTC 10% trails live, qty = position. No fills since EOD 12/7.
+- SPY +0.23%, QQQ +0.67%; book −0.04% → ≈ −0.27% excess intraday. Weakest: LIN −1.01%, TGT −0.91%.
+- **Exit #5: KO calendar day 36 (+1.51%), DHR calendar day 39 (−0.74%), both inside ±3% — not applied**, same reasoning as prior middays (unowned rule, user decision pending).
+- No orders placed. No new entries (midday scope).
