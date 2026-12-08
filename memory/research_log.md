@@ -1741,3 +1741,12 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - SPY +0.23%, QQQ +0.67%; book −0.04% → ≈ −0.27% excess intraday. Weakest: LIN −1.01%, TGT −0.91%.
 - **Exit #5: KO calendar day 36 (+1.51%), DHR calendar day 39 (−0.74%), both inside ±3% — not applied**, same reasoning as prior middays (unowned rule, user decision pending).
 - No orders placed. No new entries (midday scope).
+
+### 2026-12-08 21:16 UTC — EOD (Tue)
+
+- Close equity $99,968.33 (−0.03%) vs SPY +0.48% / QQQ +0.90% → −0.51% excess. Sleeve ≈ −0.14%: TGT −3.33% (178.70 → 172.74, no Alpaca news; −$77.5) and LIN −1.22%; the other six green. No orders, no fills (nothing queued, C2 8/8).
+- D1 clear, D4 clear (week −0.10% vs Fri 12/4 close $100,067.27), D5 clear (DD −0.50%). `halt_today` reset to NO. `weekly_defensive: NO`.
+- S4: 8/8 GTC 10% trails live, qty = position; stops/hwm unchanged since 12/4.
+- Exit #5: KO calendar day 36 (+2.38%), DHR calendar day 39 (−0.17%), both inside band. Not applied; still awaiting the user (no reply on #44–#52).
+- Dead zone: TGT has given back about half its peak gain (hwm 180.86 = +9.7%, now +4.77%); its trail 162.77 is still 1.3% under entry. Flagged in the recap.
+- Recap issue #54. Wed 12/9 FOMC and Thu 12/10 CPI are D3 (no entries); Fri 12/11 is the only eligible day left this week.
