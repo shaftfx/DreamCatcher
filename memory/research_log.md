@@ -1789,3 +1789,11 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - Exit #5: KO calendar day 36 (+2.38%), DHR calendar day 39 (−0.17%), both inside band. Not applied; still awaiting the user (no reply on #44–#52).
 - Dead zone: TGT has given back about half its peak gain (hwm 180.86 = +9.7%, now +4.77%); its trail 162.77 is still 1.3% under entry. Flagged in the recap.
 - Recap issue #54. Wed 12/9 FOMC and Thu 12/10 CPI are D3 (no entries); Fri 12/11 is the only eligible day left this week.
+
+### 2026-12-09 17:42 UTC — Midday (Wed, FOMC day)
+- D1: day −0.10% (−$100.10 vs last_equity $99,984.56), clear (cap −$1,999.69). D5: −0.59% from the $100,475.28 peak, clear.
+- S2/S3: none. Worst DHR −1.97% (231.35, day −1.81%, 5.1% above S2 219.49), best NOC +5.64% (570.53). No stops changed; hwm unchanged on all 8.
+- S4: 8/8 GTC 10% trails live, qty = position. No fills since EOD 12/8.
+- SPY −0.23%, QQQ +0.07%; book −0.10% → ≈ +0.13% excess intraday, ahead of the 14:00 ET FOMC decision. Weakest: DHR −1.81%, KO −1.33%.
+- **Exit #5: KO calendar day 37 (+1.05%), DHR calendar day 40 (−1.97%), both inside ±3% — not applied**, same reasoning as prior middays (unowned rule, user decision pending).
+- No orders placed. No new entries (midday scope; also D3 FOMC).
