@@ -1797,3 +1797,12 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - SPY −0.23%, QQQ +0.07%; book −0.10% → ≈ +0.13% excess intraday, ahead of the 14:00 ET FOMC decision. Weakest: DHR −1.81%, KO −1.33%.
 - **Exit #5: KO calendar day 37 (+1.05%), DHR calendar day 40 (−1.97%), both inside ±3% — not applied**, same reasoning as prior middays (unowned rule, user decision pending).
 - No orders placed. No new entries (midday scope; also D3 FOMC).
+
+### 2026-12-09 21:16 UTC — EOD (Wed, FOMC day)
+
+- Close equity $99,915.06 (−0.07%) vs SPY +0.01% / QQQ +0.57% → −0.08% excess. Sleeve ≈ −0.37%: DHR −2.11% (235.62 → 230.65; −$49.7), TGT −1.10%, KO −1.07%; CTAS +1.02%, LIN +0.75%. No orders, no fills (D3 FOMC, C2 8/8).
+- D1 clear, D4 clear (week −0.15% vs Fri 12/4 close $100,067.27), D5 clear (DD −0.56%). `halt_today` reset to NO. `weekly_defensive: NO`.
+- S4: 8/8 GTC 10% trails live, qty = position; stops/hwm unchanged since 12/4.
+- Exit #5: KO calendar day 37 (+1.32%), DHR calendar day 40 (−2.27%), both inside band. Not applied; still awaiting the user. DHR is now the worst name and drifting toward the −3% edge of the band.
+- Thu 12/10 CPI is D3 (no entries); Fri 12/11 is the only eligible entry day left this week, and C2 is full anyway. Nothing queued.
+- Recap issue #56.
