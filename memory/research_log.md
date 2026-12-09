@@ -1789,3 +1789,7 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - Exit #5: KO calendar day 36 (+2.38%), DHR calendar day 39 (−0.17%), both inside band. Not applied; still awaiting the user (no reply on #44–#52).
 - Dead zone: TGT has given back about half its peak gain (hwm 180.86 = +9.7%, now +4.77%); its trail 162.77 is still 1.3% under entry. Flagged in the recap.
 - Recap issue #54. Wed 12/9 FOMC and Thu 12/10 CPI are D3 (no entries); Fri 12/11 is the only eligible day left this week.
+
+### 2026-12-09 14:35 UTC — OPEN — halted (D3 FOMC blackout; nothing queued)
+
+**Clock:** market open (09:35 ET), timing correct. **Account (`paper-api`, O5 ✅):** ACTIVE, equity $99,928.36 (−0.06% day), cash = BP $81,166.83, multiplier 1 (A4 ✅). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, **D3 YES (FOMC decision 14:00 ET)**. C1 0/3, C2 8/8. **Queue:** premarket queued nothing (SPGI/RSG are `decision: watch` only). All 8 GTC 10% trails live, stops/hwm unchanged. No orders placed. Next entry-eligible day: Fri 12/11 (Thu 12/10 CPI is D3), and only if a slot opens.
