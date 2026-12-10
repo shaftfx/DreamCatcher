@@ -1849,3 +1849,13 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - Watch: DHR is $4.99 above S2. TGT 165.69 is 1.8% above its 162.77 trail (dead zone, trail 1.3% under entry).
 - **Exit #5:** DHR now −4.88% (out of band). KO calendar day 38, −0.58% (inside band) — not applied, same strict reading, user decision pending.
 - No orders placed. No new entries (midday scope; also D3 CPI).
+
+### 2026-12-10 21:16 UTC — EOD (Thu, CPI day)
+
+- Close equity $99,579.21 (−0.34%) vs SPY −2.92% / QQQ −3.27% → +2.57% excess (≈ +2.38 pts cash, ≈ +0.20 pts selection). Sleeve −1.83%: TGT −3.84%, DHR −3.69% (230.65 → 222.15; −$85), LIN −2.30%, CTAS −1.66%; NOC +0.32% only green. No orders, no fills (D3 CPI, C2 8/8).
+- D1 clear, D4 clear (week −0.49% vs Fri 12/4 close $100,067.27), D5 clear (DD −0.89%). `halt_today` reset to NO. `weekly_defensive: NO`.
+- S4: 8/8 GTC 10% trails live, qty = position; stops/hwm unchanged since 12/4.
+- **⚠️ For Fri midday: DHR 222.15 = −5.87%, $2.66 (1.2%) above S2 219.49.** No Alpaca company news seen; the move tracked the tape. If ≤ 219.49 at midday, S2 closes it.
+- Exit #5: KO calendar day 38 (+0.34%, inside band); DHR out of band. Not applied; still awaiting the user.
+- Fri 12/11 is entry-eligible (not D3), but C2 is 8/8. Nothing queued. SPGI then RSG if a slot opens (premarket must re-base).
+- Recap issue #57.
