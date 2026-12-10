@@ -1840,3 +1840,12 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - Exit #5: KO calendar day 37 (+1.32%), DHR calendar day 40 (−2.27%), both inside band. Not applied; still awaiting the user. DHR is now the worst name and drifting toward the −3% edge of the band.
 - Thu 12/10 CPI is D3 (no entries); Fri 12/11 is the only eligible entry day left this week, and C2 is full anyway. Nothing queued.
 - Recap issue #56.
+
+### 2026-12-10 17:42 UTC — Midday (Thu, CPI day)
+- D1: day −0.34% (−$341.42 vs last_equity $99,921.93), clear (cap −$1,998.44). D5: −0.89% from the $100,475.28 peak, clear (kill line $90,427.75).
+- S2/S3: none. Worst DHR −4.88% (224.48, day −2.67%, 2.2% above S2 219.49; trail 214.61), best NOC +5.95% (572.19). No stops changed; hwm unchanged on all 8.
+- S4: 8/8 GTC 10% trails live, qty = position. No fills since EOD 12/9.
+- Post-CPI selloff: SPY −2.15% (709.05 IEX), QQQ −2.23%; account −0.34% → ≈ +1.81% excess intraday. That's exposure, not selection: 7 of 8 names red, sleeve ≈ −1.8% (TGT −3.54%, DHR −2.67%, CL −2.05%, KO −1.95%).
+- Watch: DHR is $4.99 above S2. TGT 165.69 is 1.8% above its 162.77 trail (dead zone, trail 1.3% under entry).
+- **Exit #5:** DHR now −4.88% (out of band). KO calendar day 38, −0.58% (inside band) — not applied, same strict reading, user decision pending.
+- No orders placed. No new entries (midday scope; also D3 CPI).
