@@ -22,6 +22,15 @@ Perplexity returned a stale guidance number for $TSLA — used the actual SEC fi
 
 -->
 
+## 2026-12-11 [risk] — weekly W50
+The "defensive" book isn't defensive; the cash is. On a −3.13% SPY week (FOMC + CPI) the 8-name book fell 2.72%, a 0.87× downside capture, with 7 of 8 names red. Over W49+W50 the book is −3.17% vs SPY −3.23% (≈ 1.0×), after lagging SPY on the way up in W48 (book ≈ +3.8% vs +5.53%). So the names have given less upside than SPY and about the same downside. Half of the book is one theme (KO, CL, WMT, TGT: staples and staples retail), which moves as a block. Before calling any position or the book "defensive", report its up/down capture vs SPY over the last 3 weeks in the weekly. If down capture stays near 1.0, selection isn't adding protection, and the account's excess is all exposure level. Sector concentration is a separate lever (W50 proposal 5, user's call).
+
+## 2026-12-11 [exit] — weekly W50
+The cost of leaving exit #5 unowned flipped sign in one week. In W49, holding KO and DHR instead of closing them at their day-30 marks was +$58. By 12/11 it was −$80 (KO −$13.5 from 94.72 → 94.20; DHR −$66.1 from 228.98 → 222.37). DHR now sits 1.3% above S2. The asymmetry is the lesson: a name that has gone 30 days without progress and has no forward catalyst rarely gets rescued by an upside move. Its likely exits are S2 (−7%) or the trail, so "hold by default" mostly buys more downside. Keep applying one reading consistently until the user rules, and keep the running counterfactual in every weekly (now cumulative ≈ −$22 vs closing).
+
+## 2026-12-11 [exit] — weekly W50
+The +10–15% dead zone cost money this time. TGT made a +9.7% hwm (180.86) on 12/4 and was at −0.4% (164.30) five sessions later after two Sell downgrades, giving back ≈ $215 of open gain. Its trail sits 0.9% above the close and 1.3% under entry. An intermediate S3 at "+10% unrealized" would have missed it by 0.3 pts. When proposing a threshold, list the near-misses with it (TGT at +9.7%) so the user can see the trade-off. Define the trigger on the hwm, not the current mark, since by the time a routine checks, the mark may already have fallen back.
+
 ## 2026-12-04 [exit] — weekly W49
 A rule with no owner defaults to "do nothing", so price that default every week instead of just re-flagging it. Exit #5 (flat ±3% for 30+ days) went unowned for a second week: KO sat inside the band on calendar days 30–32 and DHR re-entered it on day 35. Every midday applied the strict "continuously flat" reading and held, consistently. Counterfactual: closing KO at its 12/2 close (94.72) and DHR at its 11/30 close (228.98) would have been ≈ $58 worse than holding to 12/4 (KO 95.64, DHR 232.38), with nothing ready to buy in the freed slots. Don't read that as evidence for or against the rule (n = 2, one week). Keep applying one reading consistently until the user defines it, and log the running counterfactual in each weekly so the user can see what the ambiguity costs or saves.
 
