@@ -6,6 +6,7 @@
 
 - **Mode:** paper
 - **Last refresh (UTC):** 2026-12-11 14:35 (open routine, 09:35 ET **Fri, not D3**; Alpaca clock confirms open, closes 16:00). **No entries: SPGI's conditional queue lapsed — Alpaca `/positions` = 8 at 09:35 (C2 8/8; TGT's trail did not fill).** C1 0/3; halt_today/halt_until_human/weekly_defensive all NO. Equity $99,643.01 (day +61.75 / +0.06% vs last_equity $99,581.26; D1 clear). Cash $81,166.83 = BP, multiplier 1 ✅; LMV $18,476.18 (18.5% deployed). Drawdown -0.83% from the $100,475.28 peak (D5 clear, trigger ≤ $90,427.75). No orders or fills since EOD 12/10. All 8 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Marks: DHR 221.27 (−6.25%, **$1.78 / 0.8% above S2 219.49** — midday owns it); TGT 166.24 (+0.82%, 2.1% above its 162.77 trail); NOC 573.99 (+6.28%) best. No orders placed.
+- **Midday refresh (UTC):** 2026-12-11 17:32 (midday routine, 12:32 ET **Fri, not D3**; Alpaca clock open, closes 16:00). Equity $99,627.01 (day +$45.75 / +0.05% vs last_equity $99,581.26; D1 clear, cap −$1,991.63) vs SPY +0.81% (703.47 → 709.14 IEX) / QQQ +1.68% (632.21 → 642.83) → ≈ −0.76% excess intraday. Cash $81,166.83 = BP, multiplier 1 ✅; LMV $18,460.18 (18.5% deployed). Drawdown −0.84% from the $100,475.28 peak (D5 clear, kill line $90,427.75). 8/8; all 8 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). No fills or closed orders since EOD 12/10. **No S2/S3 actions; no orders placed.** DHR 222.97 (−5.53%) held 1.6% above S2 219.49; TGT 166.33 (+0.88% from entry) 2.2% above its trail. Unrealized −$76.20. Exit #5: KO calendar day 39, −0.27% (inside band) — not applied, user decision still pending.
 - **Premarket refresh (UTC):** 2026-12-11 11:07 (premarket routine, 06:07 ET **Fri, not D3**; Alpaca clock `is_open: false`, opens 09:30, closes 16:00). Pre-open equity $99,561.00 (last_equity $99,581.26, Alpaca re-mark; EOD logged $99,579.21). Cash $81,166.83 = BP, multiplier 1 ✅; LMV $18,394.17 (18.5% deployed). Peak unchanged $100,475.28; drawdown −0.91% (D5 clear, trigger ≤ $90,427.75). No fills or closed orders since EOD 12/10; all 8 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). **⚠️ TGT: Goldman Sachs downgraded to Sell (PT $138) late 12/10; pre-open 164.38 is only 1.0% above its 162.77 trail.** DHR pre-open 222.55 (−5.70%), 1.4% above S2 219.49, and closed 12/10 2.4% under its 50d.
 - **Prior EOD (UTC):** 2026-12-10 21:16 (EOD routine, 16:16 ET **Thu, CPI day**; Alpaca clock confirms closed, next open Fri 12/11 09:30). Close equity $99,579.21 (day −$342.72 / −0.34% vs last_equity $99,921.93) vs SPY −2.92% (724.61 → 703.47 IEX) / QQQ −3.27% (653.61 → 632.21) → **+2.57% excess** (≈ +2.38 pts cash, ≈ +0.20 pts selection). Cash $81,166.83 = BP, multiplier 1 ✅; LMV $18,412.38 (18.5% deployed). Drawdown −0.89% from the $100,475.28 peak (no new peak; 15-min range $99,558.66–$99,660.69; D5 clear, trigger ≤ $90,427.75). D1 clear. No orders placed or filled today (D3 CPI, C2 8/8). 8/8, C1 0/3. All 8 GTC 10% trails live (status `new`, qty = position); stops/hwm unchanged since 12/4. Sleeve −1.83% on the day (7 of 8 red; TGT −3.84%, **DHR −3.69%**, LIN −2.30%, CTAS −1.66%; NOC +0.32% only green). Unrealized −$124.00. **⚠️ DHR closed 222.15 (−5.87%), 1.2% / $2.66 above S2 219.49 → Fri midday cuts it if ≤ 219.49.** TGT 165.17 is 1.5% above its 162.77 trail (dead zone). Exit #5: KO calendar day 38, +0.34% (inside band); DHR out of band. Not applied — user decision pending. Week (since Fri 12/4 close $100,067.27) −0.49% vs SPY −3.39% (728.16 → 703.47) → +2.90% excess (D4 clear). Since inception −0.42% vs SPY −7.42% (759.83 → 703.47) → +7.00% excess. Recap issue #57.
 - **Earlier EOD (UTC):** 2026-12-09 21:16 (EOD routine, 16:16 ET **Wed, FOMC day**; Alpaca clock confirms closed, next open Thu 12/10 09:30). Close equity $99,915.06 (day −$69.50 / −0.07% vs last_equity $99,984.56) vs SPY +0.01% (724.57 → 724.61 IEX) / QQQ +0.57% (649.90 → 653.61) → **−0.08% excess**. Cash $81,166.83 = BP, multiplier 1 ✅; LMV $18,748.23 (18.7% deployed). Drawdown −0.56% from the $100,475.28 peak (no new peak; 15-min range $99,795.14–$99,990.77; D5 clear, trigger ≤ $90,427.75). D1 clear. No orders placed or filled today (D3 FOMC, C2 8/8). 8/8 (C2 full), C1 0/3. All 8 GTC 10% trails live (status `new`, qty = position); stops/hwm unchanged since EOD 12/4. Sleeve ≈ −0.37% on the day: **DHR −2.11% (235.62 → 230.65, −$49.7)**, TGT −1.10%, KO −1.07%, NOC −0.30%, WMT −0.17%; CTAS +1.02%, LIN +0.75%, CL +0.09%. Unrealized +$211.85. Nothing at S2/S3. **Exit #5: KO calendar day 37, +1.32%; DHR calendar day 40, −2.27% (both inside band). Not applied — user decision pending.** Week (since Fri 12/4 close $100,067.27) −0.15% vs SPY −0.49% (728.16 → 724.61) → +0.34% excess (D4 clear). Since inception −0.08% vs SPY −4.63% (759.83 → 724.61) → +4.55% excess. Recap issue #56.
@@ -64,7 +65,7 @@
 
 ## Flags
 
-- `halt_today: NO` (reset by EOD 2026-12-10; day −0.34%, D1 clear)
+- `halt_today: NO` (reset by EOD 2026-12-10; midday 12/11 day +0.05%, D1 clear)
 - `halt_until_human: NO`
 - `weekly_defensive: NO` (EOD 12/10: week −0.49% vs prior Fri close $100,067.27 > −5%)
 
@@ -82,6 +83,21 @@
 | CL | 25 | 99.30 | 2026-11-25 | 2,482.50 | 90.45 (hwm 100.50) | 119.16 | 221 | Q3 Base Business EPS +7%, FY26 EPS guide raised to +5–7%, GM guide raised; NA organic −1.6% the weak spot (half size, F+T) |
 
 Open positions: **8/8 (C2 full)**. **New entries this week (C1): 0/3** (week of 12/7, reset Mon; prior week 11/30 also 0; last week's 3 were WMT, TGT on Mon 11/23 and CL on Wed 11/25). All 8 GTC 10% trailing stops verified live on Alpaca at 21:16 UTC 12/10 (EOD; status `new`, qty = position, stops/hwm match the table) (S1/S4 ✅). MMM (14 @ 177.08, −$12.19) stopped out on its 10% trail at 17:06 UTC 11/19. ELV and MRK stopped out 11/18. "Risk $ at stop" = (entry − current trail) × qty.
+
+### Midday snapshot (2026-12-11 17:32 UTC, 12:32 ET, Alpaca marks)
+
+| Ticker | Price | Unrealized P&L | % from entry | Day chg | S2 (−7%) | Alpaca trail stop (hwm) |
+|---|---|---|---|---|---|---|
+| DHR | 222.97 | −$130.45 | −5.53% | +0.37% | 219.49 | 214.61 (238.45) |
+| KO | 94.50 | −$6.70 | −0.27% | −0.71% | 88.13 | 90.50 (100.56) |
+| NOC | 569.47 | +$117.64 | +5.45% | −0.78% | 502.26 | 536.42 (596.02) |
+| CTAS | 223.92 | +$15.84 | +0.65% | +1.64% | 206.91 | 207.42 (230.47) |
+| LIN | 510.06 | −$16.92 | −0.82% | +0.41% | 478.29 | 480.55 (533.94) |
+| WMT | 125.23 | −$42.36 | −1.75% | +0.49% | 118.54 | 119.87 (133.19) |
+| TGT | 166.33 | +$18.75 | +0.87% | +0.81% | 153.35 | 162.77 (180.86) |
+| CL | 98.02 | −$32.00 | −1.29% | −0.16% | 92.35 | 90.45 (100.50) |
+
+Total unrealized −$76.20. Nothing at S2 (−7%) or S3 (+15%); best NOC +5.45%, worst DHR −5.53% (222.97, $3.48 / 1.6% above S2 219.49 — bounced +0.37% on the day, S2 not hit). All 8 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Tape: SPY +0.81% (703.47 → 709.14 IEX), QQQ +1.68%; account +0.05% → ≈ −0.76% excess intraday (cash drag on an up day). TGT 166.33 (+0.81% day) now 2.2% above its 162.77 trail despite the GS Sell. Exit #5: KO calendar day 39, −0.27% (inside band) — not applied, same strict reading, user decision still pending; DHR out of band.
 
 ### Premarket snapshot (2026-12-11 11:07 UTC, 06:07 ET, Alpaca pre-open marks)
 
