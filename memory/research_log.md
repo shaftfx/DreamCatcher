@@ -656,6 +656,18 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
 
+### 2026-12-11 21:16 UTC — EOD — DAILY WRAP (Fri)
+
+**Result:** equity $99,553.26, −0.03% (−$28.00) vs SPY +0.27% / QQQ +1.26% → **−0.30% excess**. Week −0.51% vs SPY −3.13% → **+2.62% excess**. Flags all NO; D1/D4/D5 clear (drawdown −0.92% from the $100,475.28 peak).
+
+**Attribution:** a tech-led bounce the defensive sleeve didn't join (≈ −0.15%; 3 green, 5 red). CTAS +1.27% and CL +0.50% led; KO −1.03% and NOC −0.96% lagged. Cash drag (81.5%) on an up day explains the rest.
+
+**Trails:** all 8 GTC 10% trails live (status `new`, qty = position); no ratchets, fills or new orders today.
+
+**Watch for Mon 12/14 (no D3 week, C1 resets 0/3):** TGT closed 164.30, **0.9% above its 162.77 trail** (GS Sell 12/10). A weak open likely fills it and frees a C2 slot, so premarket should re-stage SPGI as a conditional entry (`/positions` ≤ 7). DHR 222.37 (−5.78%) is 1.3% above S2 219.49; midday owns it. CTAS reports Thu 12/17.
+
+**Recap:** issue #58.
+
 ### 2026-12-11 14:35 UTC — OPEN — NO ENTRIES (Fri; SPGI conditional queue lapsed, C2 8/8)
 
 **Clock:** market open (09:35 ET), timing correct. Paper mode confirmed (O5); cash = BP $81,166.83, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO. **Queue:** SPGI was `queued` only if Alpaca `/positions` showed ≤ 7 at 09:35. It showed **8** (no trail filled overnight or at the open; TGT opened 166.24, 2.1% above its 162.77 trail). **SPGI → `decision: rejected` (C2 8/8; premarket's condition not met), reverts to watch.** Per the premarket note, no later re-check. Volume/chase/technical gates not evaluated (moot). **Stops:** all 8 GTC 10% trails live (status `new`, qty = position), stops/hwm unchanged. **Marks 09:35 ET:** equity $99,643.01 (+0.06% day). **DHR 221.27 = −6.25%, $1.78 above S2 (219.49) — midday owns S2.** No orders placed. C1 stays 0/3 for the week (last entry-eligible day).
