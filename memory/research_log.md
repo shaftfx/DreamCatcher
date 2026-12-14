@@ -658,6 +658,18 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
 
+### 2026-12-14 21:16 UTC — EOD — DAILY WRAP (Mon)
+
+**Result:** equity $99,416.04, −0.08% (−$80.74) vs SPY −1.13% / QQQ −1.32% → **+1.05% excess**. WTD −0.14% vs SPY −1.13% → +0.99%. Flags all NO; D1/D4/D5 clear (drawdown −1.05% from the $100,475.28 peak).
+
+**Attribution:** TGT's trail filled at the open, 13 @ 162.50 (−$31.02 realized; −$23.40 vs Fri close). Held 7 ≈ −0.35% (−$57.39): NOC +1.06% and DHR +0.55% green; CTAS −1.04%, WMT −1.11%, CL −0.79%, KO −0.72% red. Cash (83.8%) did most of the outperformance on a −1.1% tape.
+
+**Trails:** 7 GTC 10% trails live (status `new`, qty = position); no ratchets, no new orders.
+
+**Watch for Tue 12/15 (not D3; PPI 08:30 ET):** C2 7/8 and C1 0/3, so SPGI can be queued unconditionally if it still passes. **But SPGI closed 446.55 (−2.91%), under its recomputed 50d 449.79 (IEX, 50 bars)** → T leg likely fails; premarket must recheck. RSG 244.57 is 0.2% above its 20-bar low 244.04 (removal trigger if it closes under). ICE 177.40, MA 656.63. DHR 1.9% above S2; WMT 2.4% above its trail. CTAS reports Thu 12/17 BMO.
+
+**Recap:** issue #60.
+
 ### 2026-12-14 14:35 UTC — OPEN — NO ENTRIES (Mon; SPGI conditional queue lapsed, C2 8/8)
 
 **Clock:** market open (09:35 ET), timing correct. Paper mode confirmed (O5); cash = BP $81,166.83, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO (no D3 day this week). **Queue:** SPGI was `queued` only if Alpaca `/positions` showed ≤ 7 at 09:35. It showed **8** (no trail filled overnight or at the open; TGT 163.53, 0.46% above its 162.77 trail). **SPGI → `decision: rejected` (C2 8/8; premarket's condition not met), reverts to watch.** Per the premarket note, no later re-check; premarket re-stages it Tue. Volume/chase/technical gates not evaluated (moot). **Stops:** all 8 GTC 10% trails live (status `new`, qty = position), stops/hwm unchanged. **Marks 09:35 ET:** equity $99,447.80 (−0.05% day); drawdown −1.02%. **TGT is 0.46% above its trail, so a fill today is likely and would free a C2 slot for Tue.** DHR 222.97 (−5.53%), 1.6% above S2 (219.49); midday owns it. No orders placed. C1 stays 0/3.
