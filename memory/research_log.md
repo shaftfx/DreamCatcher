@@ -4,7 +4,7 @@ Dated entries. Premarket appends new research; other routines append rejected id
 
 ## Active Watchlist
 
-_Last refresh: 2026-12-14 premarket (**Mon, not D3; no D3 day this week**). Technicals recomputed from Alpaca IEX daily bars through the **Fri 12/11 close**; median volume from Alpaca **SIP** 20-session bars (pull worked this run). **C1 0/3 (reset), C2 8/8.** **SPGI `decision: queued` — CONDITIONAL on `/positions` ≤ 7 at 09:35 ET** (see the 12/14 premarket entry). **Regime ⚠️ (12/11 close):** SPY 705.35, −5.8% under its 50d (748.96), RSI 36.7, 4EMA stack inverted; QQQ 640.19, −7.0% under its 50d, inverted. No index-regime gate (issue #13)._
+_Last refresh: 2026-12-14 premarket (**Mon, not D3; no D3 day this week**). Technicals recomputed from Alpaca IEX daily bars through the **Fri 12/11 close**; median volume from Alpaca **SIP** 20-session bars (pull worked this run). **C1 0/3 (reset), C2 8/8.** **SPGI `decision: queued` — CONDITIONAL on `/positions` ≤ 7 at 09:35 ET** (see the 12/14 premarket entry). **Open 12/14: condition not met (`/positions` = 8) → SPGI `rejected` for today, back to watch.** **Regime ⚠️ (12/11 close):** SPY 705.35, −5.8% under its 50d (748.96), RSI 36.7, 4EMA stack inverted; QQQ 640.19, −7.0% under its 50d, inverted. No index-regime gate (issue #13)._
 
 | Ticker | Added | Thesis (1 line) | Catalyst | Catalyst Date | Status (12/11 close · SMA50 · RSI14 · 20-bar swing low · 4EMA stack · SIP med vol) |
 |---|---|---|---|---|---|
@@ -657,6 +657,10 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 **Next:** C1 3/3 for week of 11/2 — no entries Thu 11/5; Fri 11/6 NFP D3 blackout. Re-validate CTAS and UNP from fresh bars for Mon 11/9. Midday Thu: S2/S3 sweep, watch NOC for defense headlines.
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
+
+### 2026-12-14 14:35 UTC — OPEN — NO ENTRIES (Mon; SPGI conditional queue lapsed, C2 8/8)
+
+**Clock:** market open (09:35 ET), timing correct. Paper mode confirmed (O5); cash = BP $81,166.83, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO (no D3 day this week). **Queue:** SPGI was `queued` only if Alpaca `/positions` showed ≤ 7 at 09:35. It showed **8** (no trail filled overnight or at the open; TGT 163.53, 0.46% above its 162.77 trail). **SPGI → `decision: rejected` (C2 8/8; premarket's condition not met), reverts to watch.** Per the premarket note, no later re-check; premarket re-stages it Tue. Volume/chase/technical gates not evaluated (moot). **Stops:** all 8 GTC 10% trails live (status `new`, qty = position), stops/hwm unchanged. **Marks 09:35 ET:** equity $99,447.80 (−0.05% day); drawdown −1.02%. **TGT is 0.46% above its trail, so a fill today is likely and would free a C2 slot for Tue.** DHR 222.97 (−5.53%), 1.6% above S2 (219.49); midday owns it. No orders placed. C1 stays 0/3.
 
 ### 2026-12-14 11:07 UTC — PREMARKET — WATCHLIST REFRESH + CONDITIONAL QUEUE (Mon, not D3; C1 0/3, C2 8/8; SPGI queued if a slot opens)
 
