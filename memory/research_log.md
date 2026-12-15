@@ -660,6 +660,10 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
 
+### 2026-12-15 21:15 UTC — EOD — RECAP #61 (Tue, not D3)
+
+Close equity $99,192.37 (−0.21%) vs SPY −1.27% → +1.07% excess; WTD −0.36% vs SPY −2.39% (D4 clear). No orders or fills; 7/8, C1 0/3; all 7 trails live. All 7 holdings red, sleeve −1.28% ≈ 1.0× SPY. **WMT 120.50 is 0.5% above its 119.87 trail; DHR 221.93 is 1.1% above S2 219.49.** Nothing queued for Wed 12/16; premarket decides (SPGI re-queue needs a close above the 50d; RSG removal on a close under 244.04). CTAS earnings Thu 12/17 BMO. Flags reset: halt_today NO.
+
 ### 2026-12-15 14:35 UTC — OPEN — NO ENTRIES (nothing queued; Tue, not D3)
 
 **Clock:** market open (09:35 ET), timing correct. Paper mode confirmed (O5); cash = BP $83,279.32, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO. **Queue:** premarket marked nothing `decision: queued` (SPGI demoted to watch after it closed under its 50d), so there was nothing to re-validate and no orders were placed. C1 0/3, C2 7/8. Equity $99,380.15 (−0.02% on the day). No fills since EOD 12/14; all 7 trails live. DHR 222.67 sits 1.4% above S2 219.49, and midday owns that check.
