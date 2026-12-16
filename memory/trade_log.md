@@ -20,6 +20,7 @@ Append-only ledger. Every fill — entry or exit — gets one row. Never edit hi
 | 2026-11-25T14:37:11Z | open | BUY | CL | 25 | 99.30 | trail 10% (stop 89.42, hwm 99.36) | 119.16 (×1.20, 2R vs trail) | 246.90 | — | Half size F+T: Q3 Base Business EPS +7%, FY26 EPS guide raised to +5–7%; above 50d (92.53), RSI 59.1, EMA stack intact, vol 1.47×. SPY −2.7% gap at entry (post-PCE) |
 | 2026-12-14T14:39:27Z | trail (midday logged) | SELL | TGT | 13 | 162.50 | — | — | — | −31.02 | 10% trailing stop hit at the open (stop 162.77, hwm 180.86 on 12/4); gave back a +9.7% peak after two Sell downgrades — the +10–15% dead zone case. Held 15 days. C2 8/8 → 7/8 |
 | 2026-12-16T14:35:40Z | trail (open logged) | SELL | WMT | 19 | 119.63 | — | — | — | −148.78 | 10% trailing stop hit 40s after the open (stop 119.87, hwm 133.19); −6.14% from entry, just before S2 (118.54). Held 23 days. C2 7/8 → 6/8 |
+| 2026-12-16T20:22:36Z | trail (EOD logged) | SELL | NOC | 4 | 535.04 | — | — | — | −20.09 | 10% trailing stop hit 38 min before the close (stop 536.42, hwm 596.02 = +10.4% on 12/4); −4.2% slide on a +1.1% SPY day. Dead-zone case #4 after MMM/TGT: round-tripped a +$224 open gain to −0.93%. Held 29 days. C2 6/8 → 5/8 |
 
 <!-- Example row format (do not check in real data here):
 | 2026-04-26T13:36:12Z | open | BUY | AAPL | 14 | 178.20 | trail 10% | — | 99.96 | — | iPhone 17 catalyst + tech confirmation |

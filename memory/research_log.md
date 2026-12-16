@@ -661,6 +661,13 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
 
+### 2026-12-16 21:15 UTC — EOD — RECAP (Wed, not D3; NOC trail filled)
+
+- Close equity $99,127.85 (−0.02%) vs SPY +1.10% / QQQ +2.02% → −1.12% excess. WTD −0.43% vs SPY −1.31% (D4 clear). Drawdown −1.34% (D5 clear). D1 clear.
+- **NOC trail filled 20:22:36 UTC, 4 @ 535.04 (stop 536.42, hwm 596.02) → −$20.09.** It fell −2.5% on a broad up day (544.40 IEX close), no Alpaca/position-level reason checked. Logged in `trade_log.md`. With WMT this morning: realized −$168.87, C2 5/8 (three slots open), C1 0/3.
+- Remaining 5 trails live; stops/hwm unchanged. CTAS reports Thu 12/17 BMO (217.59; trail 207.42 / S2 206.91 govern).
+- **For Thu premarket:** three C2 slots open, but the watchlist has 3 names and none passes F+T in a sub-50d tape (SPY still under its 50d despite today's +1.1%). Re-check this week's post-print reporters (HEI, JBL, NKE, LEN, FDX, then MU/ACN/GIS Thu) for beat + raise once out of the blackout. No forced adds.
+
 ### 2026-12-16 17:32 UTC — MIDDAY — NO ACTIONS (Wed, not D3)
 
 - D1: day +0.04% (+$39.59 vs last_equity $99,147.53), clear (cap −$1,982.95). D5: −1.28% from the $100,475.28 peak, clear (kill line $90,427.75).

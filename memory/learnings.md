@@ -22,6 +22,9 @@ Perplexity returned a stale guidance number for $TSLA — used the actual SEC fi
 
 -->
 
+## 2026-12-16 [exit]
+The +10–15% dead zone has now finished its job on all three names it caught: MMM (hwm +10.6%) exited −$12, TGT (hwm +9.7%) −$31, NOC (hwm +10.4%) −$20 today. Together they reached ≈ $700 of open gain at their highs (MMM ≈ $265, TGT ≈ $208, NOC ≈ $224) and realized −$63. That's 3 of 3, not a one-off. A 7% trail from a ≥ +9% hwm would have exited each at roughly +2% to +3% (TGT 168.20, NOC 554.30, MMM 183.12) instead of a small loss. This is the clearest evidence so far for the intermediate-S3 proposal; still the user's call, but the weekly should put the $ figure in front of them.
+
 ## 2026-12-11 [risk] — weekly W50
 The "defensive" book isn't defensive; the cash is. On a −3.13% SPY week (FOMC + CPI) the 8-name book fell 2.72%, a 0.87× downside capture, with 7 of 8 names red. Over W49+W50 the book is −3.17% vs SPY −3.23% (≈ 1.0×), after lagging SPY on the way up in W48 (book ≈ +3.8% vs +5.53%). So the names have given less upside than SPY and about the same downside. Half of the book is one theme (KO, CL, WMT, TGT: staples and staples retail), which moves as a block. Before calling any position or the book "defensive", report its up/down capture vs SPY over the last 3 weeks in the weekly. If down capture stays near 1.0, selection isn't adding protection, and the account's excess is all exposure level. Sector concentration is a separate lever (W50 proposal 5, user's call).
 
