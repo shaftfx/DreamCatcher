@@ -661,6 +661,16 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
 
+### 2026-12-16 17:32 UTC — MIDDAY — NO ACTIONS (Wed, not D3)
+
+- D1: day +0.04% (+$39.59 vs last_equity $99,147.53), clear (cap −$1,982.95). D5: −1.28% from the $100,475.28 peak, clear (kill line $90,427.75).
+- S2/S3: none. Worst LIN −4.27% (492.31; 2.9% above S2 478.29, 2.4% above trail 480.55), best NOC +0.71%. No stops changed; hwm unchanged on all 6.
+- S4: 6/6 GTC 10% trails live, qty = position. Only fill since EOD: WMT trail 19 @ 119.63 at 14:35:40 UTC (already logged by open).
+- Tape: SPY +0.52%, QQQ +0.98%; account +0.04% → ≈ −0.48% excess (13.7% deployed). DHR +3.06% bounce; NOC −2.60% (543.91), now 1.4% above its trail, which sits under entry (dead zone).
+- **Exit #5:** KO day 44 (−1.46%), CTAS day 37 (−2.04%), NOC day 42 (+0.71%) inside band; DHR day 47 (−3.09%) just outside. Not applied, user decision pending.
+- CTAS reports Thu 12/17 BMO; trail 207.42 / S2 206.91 govern.
+- No orders placed. No new entries (midday scope).
+
 ### 2026-12-16 14:36 UTC — OPEN — NO ENTRIES (nothing queued; Wed, not D3; WMT trail filled)
 
 **Clock:** market open (09:35 ET), timing correct. Paper mode confirmed (O5); cash = BP $85,552.28, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO. **Queue:** premarket marked nothing `decision: queued`, so there was nothing to re-validate and no orders were placed. **Fill:** WMT's 10% trail filled at 14:35:40 UTC, 19 @ 119.63 (stop 119.87, hwm 133.19) → −$148.78 (−6.14%), held 23 days. It was 0.4% above the trail pre-open, as premarket flagged. Logged in `trade_log.md`. C1 0/3, C2 6/8 (two slots open). Equity $99,013.53 (−0.14% on the day); drawdown −1.45%. Remaining 6 trails live. **Watch for midday:** LIN 483.48 is 0.6% above its 480.55 trail and 1.1% above S2; CL 1.3% above S2; DHR 1.4% above S2. CTAS reports Thu 12/17 BMO.
