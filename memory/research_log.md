@@ -664,6 +664,15 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
 
+### 2026-12-17 21:15 UTC — EOD — RECAP (Thu, not D3; no fills)
+
+- Close equity $99,270.03 (+0.14%) vs SPY +3.30% / QQQ +4.46% → **−3.16% excess** — worst daily lag since inception; the cash drag cuts both ways. WTD −0.28% vs SPY +1.95% (D4 clear). Drawdown −1.20% (D5 clear). D1 clear.
+- No orders, no fills. 5 trails live; stops/hwm unchanged. C1 0/3, C2 5/8.
+- **CTAS: Q2 FY27 reported BMO with "Raises Outlook" (Alpaca news headline 14:32 UTC)** — F leg intact; exit #4 does not apply. Closed 225.39 (+3.58%). Numbers not sourced yet (midday logged no research entry) — Fri premarket should pull the 8-K for the new FY27 range.
+- CL flat at 94.25 (−5.09%) on a +3.3% tape; intraday low 92.925 was 0.6% above S2 92.35. KO flat; CCEP bottling-rights transition announced (neutral). Staples did not participate.
+- SPY 719.07: big up day, still under its 50d (≈ 744). Regime not repaired by one day.
+- **For Fri premarket:** Fri 12/18 is quad witching; check D3 calendar (UMich final only per premarket). Three C2 slots open; candidates to re-check: JBL 8-K (beat + raise, needs base), ACN/MU/GIS/PAYX/KMX prints, DRI Fri BMO. No forced adds.
+
 ### 2026-12-17 11:07 UTC — PREMARKET — WATCHLIST REFRESH, NOTHING QUEUED (Thu, not D3; C1 0/3, C2 5/8; JBL added; CTAS reports today)
 
 **Clock:** fired 06:07 ET (Alpaca clock `is_open: false`, opens 09:30, closes 16:00). **Account (`paper-api`, O5 ✅):** ACTIVE. Pre-open equity $99,165.97 (last_equity $99,127.74). Cash = BP $87,692.32, multiplier 1 (A4 ✅). LMV $11,473.65 (11.6%). Flags all NO. Drawdown −1.30% from the $100,475.28 peak (D5 clear, kill line $90,427.75). All 5 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). No fills or order changes since EOD 12/16. Perplexity not used (no key in env). Sources: Alpaca account/positions/orders/clock/news, Alpaca SIP daily bars, WebSearch ×3.
