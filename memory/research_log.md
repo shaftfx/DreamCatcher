@@ -664,6 +664,10 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
 
+### 2026-12-17 14:35 UTC — OPEN — NO ENTRIES (nothing queued; Thu, not D3)
+
+**Clock:** market open (09:35 ET), timing correct. Paper mode confirmed (O5); cash = BP $87,692.32, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO. **Queue:** premarket marked nothing `decision: queued` (JBL is watch-only; no chasing the +21% gap), so there was nothing to re-validate and no orders were placed. No fills since EOD; all 5 trails live. C1 0/3, C2 5/8. Equity $99,196.97 (+0.07% on the day); drawdown −1.27%. CTAS +2.76% at the open after its print (223.59, +0.50% vs entry). **Watch for midday:** CL 93.74 is 1.5% above S2 92.35.
+
 ### 2026-12-17 11:07 UTC — PREMARKET — WATCHLIST REFRESH, NOTHING QUEUED (Thu, not D3; C1 0/3, C2 5/8; JBL added; CTAS reports today)
 
 **Clock:** fired 06:07 ET (Alpaca clock `is_open: false`, opens 09:30, closes 16:00). **Account (`paper-api`, O5 ✅):** ACTIVE. Pre-open equity $99,165.97 (last_equity $99,127.74). Cash = BP $87,692.32, multiplier 1 (A4 ✅). LMV $11,473.65 (11.6%). Flags all NO. Drawdown −1.30% from the $100,475.28 peak (D5 clear, kill line $90,427.75). All 5 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). No fills or order changes since EOD 12/16. Perplexity not used (no key in env). Sources: Alpaca account/positions/orders/clock/news, Alpaca SIP daily bars, WebSearch ×3.
