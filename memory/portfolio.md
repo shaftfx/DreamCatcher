@@ -5,6 +5,7 @@
 ## Account
 
 - **Mode:** paper
+- **EOD (UTC):** 2026-12-18 21:15 (EOD routine, 16:15 ET **Fri, not D3; quad witching**; Alpaca clock confirms closed, next open Mon 12/21 09:30). Close equity $99,286.45 (day +$35.49 / +0.04% vs last_equity $99,250.96; D1 clear, cap −$1,985.02) vs SPY +1.15% (719.07 → 727.31 IEX) / QQQ +1.54% (667.54 → 677.80) → **−1.11% excess**. **Week (Fri 12/11 close $99,553.26 → Fri 12/18 $99,286.45) −0.27%** vs SPY +3.11% (705.35 → 727.31) → **−3.38% excess**; D4 clear (> −5%). Cash $87,692.32 = BP, multiplier 1 ✅; LMV $11,594.13 (11.7% deployed). Drawdown −1.18% from the $100,475.28 peak (no new peak; 15-min range $99,222.76–$99,397.53; D5 clear, kill line $90,427.75). **No orders or fills today.** 5/8, C2 three slots open; C1 0/3 (week closed 0/3, third straight zero-entry week). All 5 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Unrealized −$216.74. Alpaca marks vs SIP close: KO 93.48 vs 93.38, LIN 495.64 vs 494.15 (expect a small re-mark). Since inception −0.71% vs SPY −4.28% (759.83 → 727.31) → +3.57% excess. Recap issue #65.
 - **Midday refresh (UTC):** 2026-12-18 17:32 (midday routine, 12:32 ET **Fri, not D3; quad witching**; Alpaca clock open, closes 16:00). Equity $99,347.52 (day +$96.56 / +0.10% vs last_equity $99,250.96; D1 clear, cap −$1,985.02) vs SPY +1.21% (719.07 → 727.75 IEX) / QQQ +1.30% (667.54 → 676.22) → ≈ −1.11% excess intraday (88% cash). Cash $87,692.32 = BP, multiplier 1 ✅; LMV $11,655.20 (11.7%). Drawdown −1.12% from the $100,475.28 peak (D5 clear, kill line $90,427.75). No fills today. No S2 (worst CL −3.96%, 3.3% above 92.35; LIN −3.54%, 3.2% above its trail), no S3 (best CTAS +1.96%). All 5 GTC 10% trails verified live (status `new`, qty = position, stops/hwm unchanged) (S1/S4 ✅). Flags all NO. No orders placed. Unrealized −$155.67.
 - **Open refresh (UTC):** 2026-12-18 14:36 (open routine, 09:36 ET **Fri, not D3**; Alpaca clock open, closes 16:00). Equity $99,262.24 (day +$11.28 / +0.01% vs last_equity $99,250.96; D1 clear). Cash = BP $87,692.32, multiplier 1 ✅; LMV $11,569.92 (11.7%). Drawdown −1.21% from the $100,475.28 peak (D5 clear). Flags all NO. Nothing queued → **0 entries placed**; no fills; all 5 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). C1 0/3, C2 5/8. Unrealized −$241.50.
 - **Premarket refresh (UTC):** 2026-12-18 11:07 (premarket routine, 06:07 ET **Fri, not D3 — UMich final only; quad witching**; Alpaca clock `is_open: false`, opens 09:30, closes 16:00). Pre-open equity $99,285.60 (last_equity re-marked to $99,250.96 from the EOD's $99,270.03, LIN/KO SIP re-mark as expected). Cash = BP $87,692.32, multiplier 1 ✅; LMV $11,593.28 (11.7%). Drawdown −1.18% from the $100,475.28 peak (D5 clear, kill line $90,427.75). No new peak. No fills or order changes since EOD; all 5 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). **CTAS Q2 FY27 sourced (Alpaca news body): rev $3.07B vs $3.03B est, adj EPS $1.41; FY27 guide raised to rev $12.24–12.30B (from $12.15–12.27B) and adj EPS $5.55–5.61 (from $5.45–5.54)** → F leg reinforced. Flags all NO. No orders placed.
@@ -84,9 +85,9 @@
 
 ## Flags
 
-- `halt_today: NO` (reset by EOD 2026-12-17; day +0.14%, D1 clear)
+- `halt_today: NO` (reset by EOD 2026-12-18; day +0.04%, D1 clear)
 - `halt_until_human: NO`
-- `weekly_defensive: NO` (EOD 12/17: WTD −0.28% vs prior Fri close $99,553.26 > −5%. EOD 12/16: WTD −0.43% vs prior Fri close $99,553.26 > −5%. EOD 12/15: WTD −0.36% vs prior Fri close $99,553.26 > −5%. EOD 12/14: WTD −0.14% vs prior Fri close $99,553.26 > −5%. Prior: EOD 12/11: week −0.51% vs prior Fri close $100,067.27 > −5%; week of 12/14 starts fresh vs the $99,553.26 Fri close)
+- `weekly_defensive: NO` (EOD 12/18 (Fri, week closed): week −0.27% vs prior Fri close $99,553.26 > −5%; week of 12/21 measures vs the $99,286.45 Fri 12/18 close. EOD 12/17: WTD −0.28% vs prior Fri close $99,553.26 > −5%. EOD 12/16: WTD −0.43% vs prior Fri close $99,553.26 > −5%. EOD 12/15: WTD −0.36% vs prior Fri close $99,553.26 > −5%. EOD 12/14: WTD −0.14% vs prior Fri close $99,553.26 > −5%. Prior: EOD 12/11: week −0.51% vs prior Fri close $100,067.27 > −5%; week of 12/14 starts fresh vs the $99,553.26 Fri close)
 
 ## Open positions
 
@@ -99,6 +100,18 @@
 | CL | 25 | 99.30 | 2026-11-25 | 2,482.50 | 90.45 (hwm 100.50) | 119.16 | 221 | Q3 Base Business EPS +7%, FY26 EPS guide raised to +5–7%, GM guide raised; NA organic −1.6% the weak spot (half size, F+T) |
 
 Open positions: **5/8 (C2 three slots open)** — **NOC (4 @ 535.04, −$20.09) stopped out on its 10% trail at 20:22:36 UTC 12/16 (stop 536.42, hwm 596.02 = +10.4%): the dead-zone case, round-tripped a +$224 open gain.** **WMT (19 @ 119.63, −$148.78) stopped out on its 10% trail at 14:35:40 UTC 12/16, 40 s after the open.** TGT (13 @ 162.50, −$31.02) stopped out on its 10% trail at 14:39 UTC 12/14, 4 min after the open routine checked. **New entries this week (C1): 0/3** (week of 12/14, reset Mon 12/14; week of 12/7 closed 0/3; prior week 11/30 also 0; last week's 3 were WMT, TGT on Mon 11/23 and CL on Wed 11/25). All 7 GTC 10% trailing stops verified live on Alpaca at 17:32 UTC 12/14 (midday; status `new`, qty = position, stops/hwm match the table) (S1/S4 ✅). MMM (14 @ 177.08, −$12.19) stopped out on its 10% trail at 17:06 UTC 11/19. ELV and MRK stopped out 11/18. "Risk $ at stop" = (entry − current trail) × qty.
+
+### EOD snapshot (2026-12-18 close)
+
+| Ticker | Close (Alpaca mark) | Value | Unrealized P&L | % from entry | Day chg | Days held | S2 (−7%) | Alpaca trail stop (hwm) |
+|---|---|---|---|---|---|---|---|---|
+| DHR | 233.17 | $2,331.70 | −$28.40 | −1.20% | −0.42% | 34 | 219.49 | 214.61 (238.45) |
+| KO | 93.48 | $2,430.48 | −$33.35 | −1.35% | +0.74% | 33 | 88.13 | 90.50 (100.56) |
+| CTAS | 224.49 | $2,469.39 | +$22.11 | +0.90% | −0.40% | 28 | 206.91 | 207.42 (230.47) |
+| LIN | 495.64 | $1,982.56 | −$74.60 | −3.63% | +0.69% | 28 | 478.29 | 480.55 (533.94) |
+| CL | 95.20 | $2,380.00 | −$102.50 | −4.13% | +1.01% | 16 | 92.35 | 90.45 (100.50) |
+
+Total unrealized −$216.74. Market value $11,594.13 (11.7%); cash 88.3%. Day: account +$35.49 (+0.04%) vs SPY +1.15% / QQQ +1.54% → **−1.11% excess**. No fills. Nothing at S2/S3. SIP closes: DHR 233.17, KO 93.38, CTAS 224.49, LIN 494.15, CL 95.20. Closest: CL 3.1% above S2; LIN 3.1% above its trail. Day chg vs Alpaca `lastday_price`; days held = trading days.
 
 ### Midday snapshot (2026-12-18 17:32 UTC, 12:32 ET, Alpaca marks)
 
@@ -1798,6 +1811,8 @@ Total unrealized −$119.62. Deployed $6,861.03 (6.9% of equity). Open risk to s
 
 ## New entries this week
 
+- **Week of 12/14:** 0 / 3 (closed). C2 5/8 from 12/16 (three slots open); nothing passed F+T all week. Third straight zero-entry week.
+- **Week of 12/21:** 0 / 3 (resets Mon 12/21).
 - **Week of 11/30:** 0 / 3 (closed). C2 8/8 all week; no slot opened. Fri 12/4 D3 (NFP).
 - **Week of 11/23:** 3 / 3 — WMT and TGT on Mon 11/23, CL on Wed 11/25. C2 8/8. No entries possible Fri 11/27.
 - **Week of 11/16:** 0 / 3 (closed). C2 went 8/8 → 5/8 after the ELV/MRK (11/18) and MMM (11/19) trail stop-outs. The open routine placed nothing Thu 11/19 (UNP/TXN queued) or Fri 11/20 (TJX/WMT queued); outcome not logged either day.

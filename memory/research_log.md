@@ -671,6 +671,15 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
 
+### 2026-12-18 21:15 UTC — EOD — RECAP (Fri, not D3; quad witching; no fills)
+
+- Close equity $99,286.45 (+0.04%) vs SPY +1.15% / QQQ +1.54% → **−1.11% excess**. Week −0.27% vs SPY +3.11% → **−3.38% excess** (worst weekly lag since inception). D4 clear. Drawdown −1.18% (D5 clear). D1 clear.
+- No orders, no fills. 5 trails live; stops/hwm unchanged. C1 week closed 0/3 (third straight zero-entry week); C2 5/8.
+- Holdings: CL +1.01% to 95.20 (3.1% above S2), LIN +0.69%, KO +0.74%; DHR and CTAS gave back ~0.4%. Unrealized −$216.74.
+- Since-inception edge shrinking in the rebound: +3.57% vs SPY now, from +7.52% at Wed's close. SPY +4.5% in two days (696.11 → 727.31), still under its 50d.
+- **For the weekly review / user:** every watchlist name (MU and JBL with sourced raises) is blocked by a mixed 4EMA stack; account is 88% cash into a V-rebound. Flag the T-gate strictness as a question; no mid-session rule change.
+- **For Mon premarket:** no D3 next week (GDP/PCE Wed 12/23; closed Fri 12/25; likely early close Thu 12/24 — verify via Alpaca calendar). Recap issue #65.
+
 ### 2026-12-18 14:36 UTC — OPEN — NO ENTRIES (nothing queued; Fri, not D3)
 
 **Clock:** market open (09:35 ET), timing correct. Paper mode confirmed (O5); cash = BP $87,692.32, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO. **Queue:** premarket marked nothing `decision: queued`, so there was nothing to re-validate and no orders were placed. No fills or order changes since premarket. Equity $99,262.24 (+$11.28 / +0.01% vs last_equity $99,250.96); drawdown −1.21% from the $100,475.28 peak (D5 clear). All 5 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). C1 0/3, C2 5/8. Marks at 14:35 UTC: CL 94.54 (−4.79%, 2.4% above S2 92.35), LIN 492.34 (−4.27%), KO 92.92 (−1.95%), DHR 233.76 (−0.95%), CTAS 225.74 (+1.47%).
