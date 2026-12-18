@@ -671,6 +671,10 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
 
+### 2026-12-18 14:36 UTC — OPEN — NO ENTRIES (nothing queued; Fri, not D3)
+
+**Clock:** market open (09:35 ET), timing correct. Paper mode confirmed (O5); cash = BP $87,692.32, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO. **Queue:** premarket marked nothing `decision: queued`, so there was nothing to re-validate and no orders were placed. No fills or order changes since premarket. Equity $99,262.24 (+$11.28 / +0.01% vs last_equity $99,250.96); drawdown −1.21% from the $100,475.28 peak (D5 clear). All 5 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). C1 0/3, C2 5/8. Marks at 14:35 UTC: CL 94.54 (−4.79%, 2.4% above S2 92.35), LIN 492.34 (−4.27%), KO 92.92 (−1.95%), DHR 233.76 (−0.95%), CTAS 225.74 (+1.47%).
+
 ### 2026-12-18 11:07 UTC — PREMARKET — WATCHLIST REFRESH, NOTHING QUEUED (Fri, not D3; C1 0/3, C2 5/8; MU added; CTAS raise sourced)
 
 **Clock:** fired 06:07 ET (Alpaca clock `is_open: false`, opens 09:30, closes 16:00). **Account (`paper-api`, O5 ✅):** ACTIVE. Pre-open equity $99,285.60 (last_equity $99,250.96 after the LIN/KO SIP re-mark). Cash = BP $87,692.32, multiplier 1 (A4 ✅). LMV $11,593.28 (11.7%). Flags all NO. Drawdown −1.18% from the $100,475.28 peak (D5 clear, kill line $90,427.75). All 5 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). No fills or order changes since EOD 12/17. Perplexity not used (no key in env). Sources: Alpaca account/positions/orders/clock/news, Alpaca SIP daily bars (through 12/17; today's SIP is subscription-blocked), EDGAR full-text search + 8-K exhibits (JBL, MU), WebSearch ×2.
