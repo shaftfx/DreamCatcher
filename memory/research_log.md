@@ -2137,3 +2137,9 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - Exit #5: KO calendar day 38 (+0.34%, inside band); DHR out of band. Not applied; still awaiting the user.
 - Fri 12/11 is entry-eligible (not D3), but C2 is 8/8. Nothing queued. SPGI then RSG if a slot opens (premarket must re-base).
 - Recap issue #57.
+
+## 2026-12-18 midday (fired 17:32 UTC = 12:32 ET, Fri, not D3; quad witching)
+- Equity $99,347.52, day +$96.56 (+0.10%) vs SPY +1.21% / QQQ +1.30% intraday (IEX). D1 clear. Drawdown −1.12% from $100,475.28 peak; D5 clear.
+- S2: none (worst CL −3.96%, LIN −3.54%). S3: none (best CTAS +1.96%).
+- Stops: 5/5 GTC 10% trails live, qty = position, stops/hwm unchanged (S1/S4 ✅). No fills today.
+- No orders placed. No new entries (midday scope).
