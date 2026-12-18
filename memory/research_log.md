@@ -671,6 +671,12 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
 
+### 2026-12-18 22:20 UTC — WEEKLY — W51 REVIEW (grade D)
+
+- Week −0.27% vs SPY +3.11% → **−3.38% excess** (worst since inception). Since inception +3.57% excess (from +6.72%). 0 entries, 3 trail exits (TGT, WMT, NOC; 0/3, avg −0.28R). Inception 0/6, −$496.45, avg −0.36R. No rule violations.
+- Lessons: cash is symmetric (excess ≈ −0.8 × SPY weekly); the 4EMA-stack gate (open.md, not STRATEGY.md) was the binding constraint for three weeks — log would-be entries for names blocked only by the stack.
+- Proposals (user's call): what idle cash is for; codify/drop the stack gate; intermediate S3 at hwm ≥ +9–10%; exit #5 owner; open-routine push target. Full text in `memory/weekly_review.md`.
+
 ### 2026-12-18 21:15 UTC — EOD — RECAP (Fri, not D3; quad witching; no fills)
 
 - Close equity $99,286.45 (+0.04%) vs SPY +1.15% / QQQ +1.54% → **−1.11% excess**. Week −0.27% vs SPY +3.11% → **−3.38% excess** (worst weekly lag since inception). D4 clear. Drawdown −1.18% (D5 clear). D1 clear.

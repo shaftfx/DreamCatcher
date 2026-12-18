@@ -22,6 +22,12 @@ Perplexity returned a stale guidance number for $TSLA — used the actual SEC fi
 
 -->
 
+## 2026-12-18 [risk] — weekly W51
+Cash is symmetric. At 81–88% cash, W50 (SPY −3.13%) produced +2.62% excess, almost all from cash. W51 (SPY +3.11%) produced −3.38%, about −2.6 pts of it from cash. Over 8 weeks the weekly excess has tracked roughly −0.8 × SPY's weekly return. Meanwhile the book has lagged on up weeks (W48 ≈ +3.8% vs +5.53%; W51 −1.45% vs +3.11%) and matched on down weeks (≈ 1.0× W49–W50). So selection has been negative both ways, and the since-inception excess (+3.57%, down from +6.72% in one week) is an underinvestment effect, not skill. Grade weeks in pairs when cash dominates, and don't call cash-driven excess an edge. Whether idle cash should stay a short-SPY bet is a mandate question for the user (W51 proposal 1).
+
+## 2026-12-18 [entry] — weekly W51
+An unwritten gate became the binding constraint. The 4EMA-stack check (in `routines/open.md` and the premarket checklist, not STRATEGY.md leg 3) blocked every F-qualified candidate for three straight weeks with up to three C2 slots open. On 12/17–12/18, SPGI (back above its 50d, RSI 48) and MU (+8% over its 50d, RSI 60) passed the written leg 3 and failed only the stack. In a V-shaped rebound the 8/12/21 EMAs cross late, so the gate admits names only after much of the move. Its cost isn't proven (SPGI +1.6% since the reclaim; MU −6.4% the next day), and that's the point: measure it. Until the user codifies or drops it, premarket should log a would-be entry price for any name blocked *only* by the stack, and the weekly should report that shadow P&L.
+
 ## 2026-12-16 [exit]
 The +10–15% dead zone has now finished its job on all three names it caught: MMM (hwm +10.6%) exited −$12, TGT (hwm +9.7%) −$31, NOC (hwm +10.4%) −$20 today. Together they reached ≈ $700 of open gain at their highs (MMM ≈ $265, TGT ≈ $208, NOC ≈ $224) and realized −$63. That's 3 of 3, not a one-off. A 7% trail from a ≥ +9% hwm would have exited each at roughly +2% to +3% (TGT 168.20, NOC 554.30, MMM 183.12) instead of a small loss. This is the clearest evidence so far for the intermediate-S3 proposal; still the user's call, but the weekly should put the $ figure in front of them.
 
