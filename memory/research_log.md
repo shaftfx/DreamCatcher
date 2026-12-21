@@ -13,7 +13,7 @@ _Last refresh: 2026-12-21 premarket (**Mon, not D3** — Chicago Fed NAI only; h
 | MA | 2026-11-09 | Q3 adj EPS $5.31 vs $5.17; outlook reaffirmed, not raised ([8-K](https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm)). 12/1: $16B buyback + dividend +15%; 12/10 DB and BofA (PT $800) raised PTs | swipe-fee settlement approval (no date) | — | watch-only (F ⚠️ no guide raise; T ⚠️): 654.80 (+1.40%) · 643.27 (+1.8%) · 51.3 · 624.11 · stack mixed · 2.71M ✅. 12/19 Alpaca news: named among targets of an industry-wide cyberattack wave, no company-specific impact disclosed (noise, not an F claim). |
 | JBL | 2026-12-17 | Q1 FY27 core EPS $4.96, rev $12.5B; **FY27 outlook raised to $50.4B rev / $22.25 core EPS / $1.8B+ adj FCF (from $44.5B / $17.55)**; AI revenue ≈ $27.6B, +92% ([8-K ex99.1](https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm)) → **F ✅ sourced** | post-print drift / AI-datacenter demand | — | **watch (T ❌ extended)**: 312.96 (+1.61% Fri) · 261.96 (+19.5%) · **71.3 (>70)** · 213.22 · stack mixed · 1.19M ✅ (A5 marginal). UBS kept Buy, raised PT (12/19). Candidate only on a flag/pullback holding above ~280 with RSI < 70 and the stack ✅. |
 | MU | 2026-12-18 | **Record Q1 FY27: rev $63.61B, non-GAAP EPS $39.93, above the high end of guidance; Q2 guide rev $68.0B ± 1.5B, non-GAAP EPS $43.50 ± 1.00, GM ≈ 87%** ([8-K ex99.1](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm)) → F ✅ | post-print drift; $25B NY packaging fab; Wolfspeed $600M deal | — | **watch (T ⚠️ stack only — shadow-logged)**: 806.37 (**−6.22% Fri, sell-the-news**) · 791.85 (+1.8%) · 54.7 · 548.13 · stack mixed (8 > 12 > 21 but 21 < 50 EMA 792.02) · 42.3M ✅. Held its 50d after the print fade; needs the 21 EMA back over the 50 EMA. Semis/high-beta; P1 caps ~5 sh. |
-| AVGO | 2026-12-21 | **Q4 FY26 rev $35.4B (+97% y/y) vs ≈ $34.88B LSEG consensus; non-GAAP EPS $3.91; AI semis $22.3B (+245%); Q1 FY27 guide rev ≈ $38.7B (+100% y/y), AI semis $26.0B; div +11% to $0.72; $20B buyback** ([8-K ex99](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm), released 12/9) → **F ✅** (beat + higher sequential guide + AI-demand sector tailwind). Secondary sources say the FY27 AI outlook was raised $115B→$125B; **not in the 8-K** — don't cite it as sourced. | post-print drift; UBS 2027 Top Pick (12/20); no dated catalyst ≤ 5 days | — | **`decision: queued` (half size)**: 391.05 (+0.51% Fri) · 334.77 (+16.8%) · 67.5 · 278.00 · **stack ✅** (360.74 > 352.24 > 343.44 > 341.24) · 35.1M ✅. Breakout above the Nov–Dec range (≈ 346) on 12/11; 7 of last 8 sessions up. Extended — see plan. |
+| AVGO | 2026-12-21 | **Q4 FY26 rev $35.4B (+97% y/y) vs ≈ $34.88B LSEG consensus; non-GAAP EPS $3.91; AI semis $22.3B (+245%); Q1 FY27 guide rev ≈ $38.7B (+100% y/y), AI semis $26.0B; div +11% to $0.72; $20B buyback** ([8-K ex99](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm), released 12/9) → **F ✅** (beat + higher sequential guide + AI-demand sector tailwind). Secondary sources say the FY27 AI outlook was raised $115B→$125B; **not in the 8-K** — don't cite it as sourced. | post-print drift; UBS 2027 Top Pick (12/20); no dated catalyst ≤ 5 days | — | **`decision: placed` 12/21 open — 6 @ 396.16, trail 356.43** (was queued half size): 391.05 (+0.51% Fri) · 334.77 (+16.8%) · 67.5 · 278.00 · **stack ✅** (360.74 > 352.24 > 343.44 > 341.24) · 35.1M ✅. Breakout above the Nov–Dec range (≈ 346) on 12/11; 7 of last 8 sessions up. Extended — see plan. |
 
 _Changes 12/21: **AVGO added and queued (half size)** — the only name on the scan with F ✅ and every leg-3 check passing (above 50d, RSI 67.5 < 70, stack ✅, post-print breakout); semis, so it diversifies away from the staples block (W50 learning) and adds the beta the W48/W51 reviews flagged as missing. **MU faded −6.22% Fri** (sell-the-news) but held its 50d; stack still mixed (21 EMA < 50 EMA). **SPGI +1.62% to 461.33**, +1.6% over its 50d, stack still mixed (8 EMA under 12/21). Per the W51 learning, **SPGI and MU are shadow-logged** (blocked only by the stack; table below). JBL RSI 71.3 (T ❌). ICE/MA unchanged (F ⚠️). Rechecked and not added: **KMX** (+7.0% Fri, +15.5% over 50d, RSI 68.2, stack mixed; one-quarter turnaround, no guide → F ⚠️); **DRI** (reported Fri BMO, +6.0%, +8.1% over 50d, RSI 63.1, stack mixed; print numbers not sourced → F ⚠️); **BRK.B** (+2.6% over 50d, mixed, no F claim); **TJX/LOW/COST/RSG** (on or under their 50d, mixed); **MCK** (A5 ❌ 0.73M); **HEI** (A5 ❌ 0.51M); **ACN/NKE/GIS/LEN/FDX/PAYX** (under 50d). 6 names (below the 8–15 target; no forced adds)._
 
@@ -684,6 +684,32 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 **Next:** C1 3/3 for week of 11/2 — no entries Thu 11/5; Fri 11/6 NFP D3 blackout. Re-validate CTAS and UNP from fresh bars for Mon 11/9. Midday Thu: S2/S3 sweep, watch NOC for defense headlines.
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
+
+### 2026-12-21 14:39 UTC — OPEN — 1 ENTRY (AVGO 6 @ 396.16, half size; Mon, not D3; C1 1/3, C2 6/8)
+
+**Clock:** market open (09:35 ET), timing correct. Paper mode confirmed (O5); cash = BP, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO. No fills or order changes since premarket. Pre-entry equity $99,304.66.
+
+**Re-validation of AVGO (`decision: queued` → `decision: placed`):**
+
+| Gate | Read at 09:35–09:36 ET | Result |
+|---|---|---|
+| Chase limit (≤ 396.92) | 396.575 at 14:36:00, 396.355 at order time | ✅ |
+| Volume (STRATEGY: ≥ 1.0× same-window 20-session median, IEX 1-min) | first 6 min 59,187 vs median 49,467 → **1.20×** | ✅ |
+| Above 50d SMA | 395.89 vs 335.46 (+18.0%) | ✅ |
+| RSI14 (SIP closes + live px) | 68.5 | ✅ (inside 40–70, near the top) |
+| 4EMA stack | 368.55 > 358.96 > 348.21 > 343.17 | ✅ |
+| Fundamental thesis | intact; overnight news below | ✅ |
+| P1 / P2 / P3 / P4 | 2.39% of equity / new ticker / $238 at trail (0.24%) / target ×1.20 | ✅ |
+| C1 / C2 / C3 | 0/3 → 1/3 / 5/8 → 6/8 / n/a | ✅ |
+| A1–A6 | us_equity, NASDAQ, active, tradable; cash = BP; 35.1M median; > $5 | ✅ |
+
+**Overnight news:** 12/21 12:31 UTC (fiscal.ai via Alpaca): *Broadcom agrees to guarantee the majority of the tens of billions of dollars OpenAI needs to deploy its custom "Jalapeno" chips, as lenders tighten terms on OpenAI.* It doesn't contradict any sourced F-leg claim (Q4 beat, Q1 guide, AI demand), so the thesis stands. It does add **vendor-financing / counterparty credit exposure** to the single largest AI customer. That's a new risk to watch, not a gate. Stock opened +1.3% on it. **Midday/premarket: track any follow-up on the guarantee's size or terms. A disclosed balance-sheet hit or an OpenAI credit event would be a thesis-break candidate (exit #4).**
+
+**Execution:** OTO market buy, `bull-20261221-AVGO-open`, submitted 14:36:41 UTC. Filled in 3 partials, 14:37:47–14:38:37, avg **396.16** (fills took ~2 min on the paper venue). Static stop leg 364.65 (fill×0.92) was held until the fill, then **cancelled and replaced within ~1 s by the GTC 10% trail `bull-20261221-AVGO-trail`** (id 6f630de4…, status `new`, stop 356.43, hwm 396.03). S1/S4 verified. Target 475.40.
+
+**Post-entry:** equity $99,313.67, cash $85,315.34 = BP, LMV $13,998.33 (14.1%). 6 positions, all with live 10% trails. Dividend: today is likely the ex-date, so this buy doesn't get the $0.72.
+
+**Decision:** AVGO `placed`. SPGI, ICE, MA, JBL, MU remain watch.
 
 ### 2026-12-21 11:07 UTC — PREMARKET — WATCHLIST REFRESH + QUEUE (Mon, not D3; C1 0/3, C2 5/8; AVGO queued half size)
 
