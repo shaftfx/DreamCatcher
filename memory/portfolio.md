@@ -5,6 +5,7 @@
 ## Account
 
 - **Mode:** paper
+- **Midday refresh (UTC):** 2026-12-21 17:32 (midday routine, 12:32 ET **Mon, not D3**; Alpaca clock open, closes 16:00). Equity $99,247.30 (day −$30.59 / −0.03% vs last_equity $99,277.89; D1 clear, cap −$1,985.56) vs SPY +0.31% (727.31 → 729.54 IEX) / QQQ −0.39% (677.80 → 675.13) → ≈ −0.34% excess intraday (86% cash). Cash $85,315.34 = BP, multiplier 1 ✅; LMV $13,931.96 (14.0%). Drawdown −1.22% from the $100,475.28 peak (D5 clear, kill line $90,427.75). No fills since the AVGO open entry. No S2 (worst CL −5.12%, 2.0% above S2 92.35; LIN −3.38%, 3.4% above its trail), no S3 (best DHR +0.60%). All 6 GTC 10% trails verified live (status `new`, qty = position); trails ratcheted: **DHR hwm 239.44 → stop 215.50**, **AVGO hwm 399.00 → stop 359.10** (S1/S4 ✅). Flags all NO. No orders placed. Unrealized −$255.89.
 - **Open-routine refresh (UTC):** 2026-12-21 14:39 (open routine, 09:35 ET **Mon, not D3**; Alpaca clock confirms open, closes 16:00). **1 entry: AVGO 6 @ 396.16** (OTO market buy, `bull-20261221-AVGO-open`, 3 partial fills 14:37:47–14:38:37 UTC; static 8% stop 364.65 cancelled and replaced by GTC 10% trail `bull-20261221-AVGO-trail`, status `new`, stop 356.43, hwm 396.03 — S1/S4 ✅). halt_today/halt_until_human/weekly_defensive all NO. Equity $99,313.67 (day +$35.78 / +0.04% vs last_equity $99,277.89; D1 clear). Cash $85,315.34 = BP, multiplier 1 ✅; LMV $13,998.33 (14.1% deployed). Drawdown −1.16% from the $100,475.28 peak (D5 clear, kill line $90,427.75). **C1 1/3, C2 6/8.** All 6 GTC 10% trails live. Marks 14:39 UTC: CTAS 225.63 (+1.42%), AVGO 395.95 (−0.05%), DHR 235.41 (−0.25%), KO 93.27 (−1.58%), LIN 496.86 (−3.39%), CL 94.99 (−4.34%, 2.9% above S2 92.35).
 - **Premarket refresh (UTC):** 2026-12-21 11:07 (premarket routine, 06:07 ET **Mon, not D3**; Alpaca clock closed, opens 09:30, closes 16:00; **Thu 12/24 early close 13:00 and Fri 12/25 closed confirmed via `/calendar`**). Pre-open equity $99,282.98 (last_equity $99,277.89 after the KO/LIN SIP re-mark). Cash $87,692.32 = BP, multiplier 1 ✅; LMV $11,590.66 (11.7%). Drawdown −1.19% from the $100,475.28 peak (no new peak; D5 clear, kill line $90,427.75). No fills or order changes since EOD 12/18. All 5 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged) (S1/S4 ✅). Flags all NO. C1 0/3 (week of 12/21, reset today), C2 5/8. Unrealized −$220.21. **AVGO `decision: queued` (half size)** for the open routine — see research_log.
 - **EOD (UTC):** 2026-12-18 21:15 (EOD routine, 16:15 ET **Fri, not D3; quad witching**; Alpaca clock confirms closed, next open Mon 12/21 09:30). Close equity $99,286.45 (day +$35.49 / +0.04% vs last_equity $99,250.96; D1 clear, cap −$1,985.02) vs SPY +1.15% (719.07 → 727.31 IEX) / QQQ +1.54% (667.54 → 677.80) → **−1.11% excess**. **Week (Fri 12/11 close $99,553.26 → Fri 12/18 $99,286.45) −0.27%** vs SPY +3.11% (705.35 → 727.31) → **−3.38% excess**; D4 clear (> −5%). Cash $87,692.32 = BP, multiplier 1 ✅; LMV $11,594.13 (11.7% deployed). Drawdown −1.18% from the $100,475.28 peak (no new peak; 15-min range $99,222.76–$99,397.53; D5 clear, kill line $90,427.75). **No orders or fills today.** 5/8, C2 three slots open; C1 0/3 (week closed 0/3, third straight zero-entry week). All 5 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Unrealized −$216.74. Alpaca marks vs SIP close: KO 93.48 vs 93.38, LIN 495.64 vs 494.15 (expect a small re-mark). Since inception −0.71% vs SPY −4.28% (759.83 → 727.31) → +3.57% excess. Recap issue #65.
@@ -95,14 +96,27 @@
 
 | Ticker | Qty | Entry | Entry date | Cost | Stop (trail 10%) | Target (2R) | Risk $ at stop | Thesis |
 |---|---|---|---|---|---|---|---|---|
-| DHR | 10 | 236.01 | 2026-10-30 | 2,360.10 | 214.61 (hwm 238.45) | 283.21 | 214 | Q3 beat+raise, life-sciences recovery (half size, F+T) |
+| DHR | 10 | 236.01 | 2026-10-30 | 2,360.10 | 215.50 (hwm 239.44) | 283.21 | 205 | Q3 beat+raise, life-sciences recovery (half size, F+T) |
 | KO | 26 | 94.76 | 2026-11-02 | 2,463.83 | 90.50 (hwm 100.56) | 113.72 | 140 | Q3 beat, comparable EPS growth guide raised ≥11% (half size, F+T) |
 | CTAS | 11 | 222.48 | 2026-11-09 | 2,447.28 | 207.42 (hwm 230.47) | 266.98 | 195 | Q1 FY27 beat, FY27 guide raised; **Q2 FY27 beat + FY27 raised again 12/17** (rev $12.24–12.30B, adj EPS $5.55–5.61); FTC/UniFirst decision is a binary risk (half size, F+T) |
 | LIN | 4 | 514.29 | 2026-11-09 | 2,057.16 | 480.55 (hwm 533.94) | 617.15 | 135 | Q3 adj EPS +9%, FY26 guide raised to $17.82–17.92; materials diversifier (half size, F+T) |
 | CL | 25 | 99.30 | 2026-11-25 | 2,482.50 | 90.45 (hwm 100.50) | 119.16 | 221 | Q3 Base Business EPS +7%, FY26 EPS guide raised to +5–7%, GM guide raised; NA organic −1.6% the weak spot (half size, F+T) |
-| AVGO | 6 | 396.16 | 2026-12-21 | 2,376.98 | 356.43 (hwm 396.03) | 475.40 | 238 | Q4 FY26 rev +97% beat, Q1 FY27 guide ≈ $38.7B (+100% y/y), AI semis $26.0B guide; semis/high-beta diversifier vs staples block. Risk noted 12/21: guaranteeing most of OpenAI's custom-chip deployment financing (vendor-financing/credit exposure) (half size, F+T) |
+| AVGO | 6 | 396.16 | 2026-12-21 | 2,376.98 | 359.10 (hwm 399.00) | 475.40 | 222 | Q4 FY26 rev +97% beat, Q1 FY27 guide ≈ $38.7B (+100% y/y), AI semis $26.0B guide; semis/high-beta diversifier vs staples block. Risk noted 12/21: guaranteeing most of OpenAI's custom-chip deployment financing (vendor-financing/credit exposure) (half size, F+T) |
 
 Open positions: **6/8 (C2 two slots open)** — **AVGO 6 @ 396.16 opened 12/21 (open routine).** — **NOC (4 @ 535.04, −$20.09) stopped out on its 10% trail at 20:22:36 UTC 12/16 (stop 536.42, hwm 596.02 = +10.4%): the dead-zone case, round-tripped a +$224 open gain.** **WMT (19 @ 119.63, −$148.78) stopped out on its 10% trail at 14:35:40 UTC 12/16, 40 s after the open.** TGT (13 @ 162.50, −$31.02) stopped out on its 10% trail at 14:39 UTC 12/14, 4 min after the open routine checked. **New entries this week (C1): 1/3** (week of 12/21: AVGO Mon 12/21; week of 12/14 closed 0/3; week of 12/7 closed 0/3; prior week 11/30 also 0; last week's 3 were WMT, TGT on Mon 11/23 and CL on Wed 11/25). All 7 GTC 10% trailing stops verified live on Alpaca at 17:32 UTC 12/14 (midday; status `new`, qty = position, stops/hwm match the table) (S1/S4 ✅). MMM (14 @ 177.08, −$12.19) stopped out on its 10% trail at 17:06 UTC 11/19. ELV and MRK stopped out 11/18. "Risk $ at stop" = (entry − current trail) × qty.
+
+### Midday snapshot (2026-12-21 17:32 UTC, 12:32 ET, Alpaca marks)
+
+| Ticker | Mark | Value | Unrealized P&L | % from entry | S2 (−7%) | Alpaca trail stop (hwm) | Cal. days held |
+|---|---|---|---|---|---|---|---|
+| DHR | 237.43 | $2,374.30 | +$14.20 | +0.60% | 219.49 | 215.50 (239.44) | 52 |
+| KO | 92.695 | $2,410.07 | −$53.76 | −2.18% | 88.13 | 90.50 (100.56) | 49 |
+| CTAS | 223.26 | $2,455.86 | +$8.58 | +0.35% | 206.91 | 207.42 (230.47) | 42 |
+| LIN | 496.89 | $1,987.56 | −$69.60 | −3.38% | 478.29 | 480.55 (533.94) | 42 |
+| CL | 94.22 | $2,355.50 | −$127.00 | −5.12% | 92.35 | 90.45 (100.50) | 26 |
+| AVGO | 391.445 | $2,348.67 | −$28.31 | −1.19% | 368.43 | 359.10 (399.00) | 0 |
+
+Total unrealized −$255.89. Nothing at S2/S3. Closest: CL 2.0% above S2; LIN 3.4% above its trail.
 
 ### Premarket snapshot (2026-12-21 11:07 UTC, 06:07 ET, Alpaca pre-open marks)
 

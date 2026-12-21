@@ -2235,3 +2235,9 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - S2: none (worst CL −3.96%, LIN −3.54%). S3: none (best CTAS +1.96%).
 - Stops: 5/5 GTC 10% trails live, qty = position, stops/hwm unchanged (S1/S4 ✅). No fills today.
 - No orders placed. No new entries (midday scope).
+
+## 2026-12-21 midday (fired 17:32 UTC = 12:32 ET, Mon, not D3)
+- Equity $99,247.30, day −$30.59 (−0.03%) vs SPY +0.31% / QQQ −0.39% intraday (IEX). D1 clear. Drawdown −1.22% from $100,475.28 peak; D5 clear.
+- S2: none (worst CL −5.12%, 2.0% above 92.35; LIN −3.38%). S3: none (best DHR +0.60%).
+- Stops: 6/6 GTC 10% trails live, qty = position (S1/S4 ✅). Trails ratcheted on new highs: DHR hwm 239.44 / stop 215.50; AVGO hwm 399.00 / stop 359.10. No fills since the AVGO entry.
+- No orders placed. No new entries (midday scope).
