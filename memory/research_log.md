@@ -4,15 +4,18 @@ Dated entries. Premarket appends new research; other routines append rejected id
 
 ## Active Watchlist
 
-_Last refresh: 2026-12-18 premarket (**Fri, not D3** — UMich final only; quad witching). Technicals recomputed from Alpaca **SIP** daily bars through the **Thu 12/17 close** (SMA50, RSI14, 20-bar low, 8/12/21/50 EMA stack, 20-session median volume). **C1 0/3, C2 5/8 (three slots open).** **Nothing `decision: queued` today** — no name passes F+T (every candidate's 4EMA stack is mixed). **Regime ⚠️ (12/17 close):** SPY 719.14 (+3.30%), −3.2% under its 50d (742.93), RSI 48.0, stack inverted; QQQ 667.39, −1.8% under its 50d, inverted. Improving but still sub-50d. No index-regime gate (issue #13)._
+_Last refresh: 2026-12-21 premarket (**Mon, not D3** — Chicago Fed NAI only; holiday week). Technicals recomputed from Alpaca **SIP** daily bars through the **Fri 12/18 close** (SMA50, RSI14, 20-bar low, 8/12/21/50 EMA stack, 20-session median volume). **C1 0/3 (reset), C2 5/8 (three slots open).** **AVGO `decision: queued` (half size, F+T)** — first queue since 12/14. **Regime ⚠️ (12/18 close):** SPY 727.39 (+1.15%), −2.0% under its 50d (742.00), RSI 51.5, stack inverted; QQQ 677.90, on its 50d (678.13, −0.0%), stack mixed. Improving; still sub-50d on SPY. No index-regime gate (issue #13)._
 
 | Ticker | Added | Thesis (1 line) | Catalyst | Catalyst Date | Status (12/17 close · SMA50 · RSI14 · 20-bar swing low · 4EMA stack · SIP med vol) |
 |---|---|---|---|---|---|
-| SPGI | 2026-11-09 | Q3 adj EPS $4.58 vs ~$4.42; FY26 adj EPS guide **raised** ([8-K](https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm)) | GS Financials conf + UBS tech conf (Dec, dates unconfirmed) | — | **watch (T ⚠️)**: 453.98 (+1.29% Thu) · 452.99 (**+0.2%, reclaimed**) · 48.1 · 432.66 · stack mixed · 1.54M ✅. Close is back above the 50d; still needs the stack restored before re-queue. Removal trigger: close under 437.49. |
-| ICE | 2026-11-09 | Record Q3: rev +15%, adj EPS $2.02 +18% ([8-K](https://www.sec.gov/Archives/edgar/data/0001571949/000110465926119880/tm2628301d1_ex99-1.htm)); no FY raise found | CEO at GS Financials conf (Dec); NYSE Arca 23-hour trading; USDC-as-margin filing | Dec | watch-only (F ⚠️ raise unconfirmed; T ⚠️ stack mixed): 173.97 (+0.22%) · 170.36 (+2.1%) · 47.2 · 169.75 · stack mixed · 3.33M ✅ |
-| MA | 2026-11-09 | Q3 adj EPS $5.31 vs $5.17; outlook reaffirmed, not raised ([8-K](https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm)). 12/1: $16B buyback + dividend +15%; 12/10 DB and BofA (PT $800) raised PTs | swipe-fee settlement approval (no date) | — | watch-only (F ⚠️ no guide raise; T ⚠️): 645.77 (+0.49%) · 641.67 (+0.6%) · 46.2 · 624.11 · stack mixed · 2.71M ✅ |
-| JBL | 2026-12-17 | Q1 FY27 core EPS $4.96, rev $12.5B; **FY27 outlook raised to $50.4B rev / $22.25 core EPS / $1.8B+ adj FCF (from $44.5B / $17.55)**; AI revenue ≈ $27.6B, +92% ([8-K ex99.1](https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm)) → **F ✅ sourced** | post-print drift / AI-datacenter demand | — | **watch (T ❌ extended)**: 308.00 (+7.16% Thu, +28% in 2 days) · 261.68 (+17.7%) · **70.3 (>70)** · 213.22 · stack mixed · 1.17M ✅ (A5 marginal). Baird cut to Neutral PT $300; Argus PT $475→$375. Candidate only on a flag/pullback holding above ~280 with RSI < 70 and the stack ✅. High-beta: would cut the book's defensive tilt. |
-| MU | 2026-12-18 | **Record Q1 FY27: rev $63.61B (vs $54.23B prior Q, $13.64B y/y), non-GAAP EPS $39.93, above the high end of guidance; Q2 guide rev $68.0B ± 1.5B, non-GAAP EPS $43.50 ± 1.00, GM ≈ 87%** ([8-K ex99.1](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm)) → F ✅ (beat + higher sequential guide) | post-print drift; $25B NY packaging fab; Wolfspeed $600M deal | — | **watch (T ⚠️ stack mixed; post-print gap likely)**: 859.81 (+7.24% Thu, pre-print) · 796.43 (+8.0%) · 60.3 · 548.13 · stack mixed · 41.8M ✅. Don't chase the print gap; candidate on a base holding above the 50d with the stack ✅. Semis/high-beta: sizing would be capped by P1 (~5 sh), not by risk. |
+| SPGI | 2026-11-09 | Q3 adj EPS $4.58 vs ~$4.42; FY26 adj EPS guide **raised** ([8-K](https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm)) | GS Financials conf + UBS tech conf (Dec, dates unconfirmed) | — | **watch (T ⚠️ stack only — shadow-logged)**: 461.33 (+1.62% Fri) · 454.16 (+1.6%) · 52.3 · 432.66 · stack mixed (8 < 12 < 21, all > 50 EMA) · 1.55M ✅. Passes every written leg-3 check; blocked only by the stack. Removal trigger: close under 437.49. |
+| ICE | 2026-11-09 | Record Q3: rev +15%, adj EPS $2.02 +18% ([8-K](https://www.sec.gov/Archives/edgar/data/0001571949/000110465926119880/tm2628301d1_ex99-1.htm)); no FY raise found | CEO at GS Financials conf (Dec); NYSE Arca 23-hour trading; USDC-as-margin filing | Dec | watch-only (F ⚠️ raise unconfirmed; T ⚠️ stack mixed): 176.31 (+1.35%) · 170.78 (+3.2%) · 51.8 · 169.75 · stack mixed · 3.49M ✅ |
+| MA | 2026-11-09 | Q3 adj EPS $5.31 vs $5.17; outlook reaffirmed, not raised ([8-K](https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm)). 12/1: $16B buyback + dividend +15%; 12/10 DB and BofA (PT $800) raised PTs | swipe-fee settlement approval (no date) | — | watch-only (F ⚠️ no guide raise; T ⚠️): 654.80 (+1.40%) · 643.27 (+1.8%) · 51.3 · 624.11 · stack mixed · 2.71M ✅. 12/19 Alpaca news: named among targets of an industry-wide cyberattack wave, no company-specific impact disclosed (noise, not an F claim). |
+| JBL | 2026-12-17 | Q1 FY27 core EPS $4.96, rev $12.5B; **FY27 outlook raised to $50.4B rev / $22.25 core EPS / $1.8B+ adj FCF (from $44.5B / $17.55)**; AI revenue ≈ $27.6B, +92% ([8-K ex99.1](https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm)) → **F ✅ sourced** | post-print drift / AI-datacenter demand | — | **watch (T ❌ extended)**: 312.96 (+1.61% Fri) · 261.96 (+19.5%) · **71.3 (>70)** · 213.22 · stack mixed · 1.19M ✅ (A5 marginal). UBS kept Buy, raised PT (12/19). Candidate only on a flag/pullback holding above ~280 with RSI < 70 and the stack ✅. |
+| MU | 2026-12-18 | **Record Q1 FY27: rev $63.61B, non-GAAP EPS $39.93, above the high end of guidance; Q2 guide rev $68.0B ± 1.5B, non-GAAP EPS $43.50 ± 1.00, GM ≈ 87%** ([8-K ex99.1](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm)) → F ✅ | post-print drift; $25B NY packaging fab; Wolfspeed $600M deal | — | **watch (T ⚠️ stack only — shadow-logged)**: 806.37 (**−6.22% Fri, sell-the-news**) · 791.85 (+1.8%) · 54.7 · 548.13 · stack mixed (8 > 12 > 21 but 21 < 50 EMA 792.02) · 42.3M ✅. Held its 50d after the print fade; needs the 21 EMA back over the 50 EMA. Semis/high-beta; P1 caps ~5 sh. |
+| AVGO | 2026-12-21 | **Q4 FY26 rev $35.4B (+97% y/y) vs ≈ $34.88B LSEG consensus; non-GAAP EPS $3.91; AI semis $22.3B (+245%); Q1 FY27 guide rev ≈ $38.7B (+100% y/y), AI semis $26.0B; div +11% to $0.72; $20B buyback** ([8-K ex99](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm), released 12/9) → **F ✅** (beat + higher sequential guide + AI-demand sector tailwind). Secondary sources say the FY27 AI outlook was raised $115B→$125B; **not in the 8-K** — don't cite it as sourced. | post-print drift; UBS 2027 Top Pick (12/20); no dated catalyst ≤ 5 days | — | **`decision: queued` (half size)**: 391.05 (+0.51% Fri) · 334.77 (+16.8%) · 67.5 · 278.00 · **stack ✅** (360.74 > 352.24 > 343.44 > 341.24) · 35.1M ✅. Breakout above the Nov–Dec range (≈ 346) on 12/11; 7 of last 8 sessions up. Extended — see plan. |
+
+_Changes 12/21: **AVGO added and queued (half size)** — the only name on the scan with F ✅ and every leg-3 check passing (above 50d, RSI 67.5 < 70, stack ✅, post-print breakout); semis, so it diversifies away from the staples block (W50 learning) and adds the beta the W48/W51 reviews flagged as missing. **MU faded −6.22% Fri** (sell-the-news) but held its 50d; stack still mixed (21 EMA < 50 EMA). **SPGI +1.62% to 461.33**, +1.6% over its 50d, stack still mixed (8 EMA under 12/21). Per the W51 learning, **SPGI and MU are shadow-logged** (blocked only by the stack; table below). JBL RSI 71.3 (T ❌). ICE/MA unchanged (F ⚠️). Rechecked and not added: **KMX** (+7.0% Fri, +15.5% over 50d, RSI 68.2, stack mixed; one-quarter turnaround, no guide → F ⚠️); **DRI** (reported Fri BMO, +6.0%, +8.1% over 50d, RSI 63.1, stack mixed; print numbers not sourced → F ⚠️); **BRK.B** (+2.6% over 50d, mixed, no F claim); **TJX/LOW/COST/RSG** (on or under their 50d, mixed); **MCK** (A5 ❌ 0.73M); **HEI** (A5 ❌ 0.51M); **ACN/NKE/GIS/LEN/FDX/PAYX** (under 50d). 6 names (below the 8–15 target; no forced adds)._
 
 _Changes 12/18: **MU added (watch)**: record print, Q2 guided higher, F ✅ from the 8-K; T not confirmed (stack mixed; expect a gap today). **JBL F leg now sourced ✅** (FY27 raised $44.5B→$50.4B rev, $17.55→$22.25 core EPS); T worse: RSI 70.3, +17.7% over its 50d after another +7.2%. **SPGI reclaimed its 50d** (453.98 vs 452.99) but the stack is still mixed, so no re-queue yet. ICE/MA unchanged. Rechecked and not added: **KMX** (Q3 FY27 adj EPS $0.76 vs $0.40 est, rev +15.3% to $6.68B; +13.9% Thu, +8.2% over 50d, stack mixed; no guidance, one-quarter turnaround → F ⚠️); **ACN** (Jefferies upgraded to Buy 12/18; still −10.6% under its 50d → T ❌); **NKE** (reported Q2 FY27 Thu AMC, −6.7% under 50d, inverted); **DRI** (reports Fri BMO, blackout; PT $255 set Thu); **PAYX** (inverted); **GIS/LEN/FDX** (under 50d, inverted); **RSG** (−0.6% under 50d); **HEI** (A5 ❌ 0.51M); **BRK.B** (+1.2% over 50d, mixed, no F claim). 5 names (below the 8–15 target; three C2 slots open but nothing passes F+T, so no forced adds)._
 
@@ -38,9 +41,20 @@ _Prior (12/3): **TJX removed** (still under its 50d: 136.62 vs 138.85, stack mix
 
 ---
 
+## Shadow log — names blocked only by the 4EMA stack (W51 learning; weekly reports P&L)
+
+Would-be entry = prior SIP close on the premarket that found the name passing every written STRATEGY leg-3 check (above 50d, RSI 40–70) with F ✅, failing only the 8/12/21/50 EMA stack. Not orders. Weekly: mark each vs its ref and report the shadow P&L.
+
+| Date logged | Ticker | Would-be ref | Stack state | Notes |
+|---|---|---|---|---|
+| 2026-12-17 (retro, from 12/18 log) | SPGI | 453.98 | mixed | first close back above the 50d |
+| 2026-12-18 (retro, from 12/18 log) | MU | 859.81 | mixed | pre-print close; 12/18 closed 806.37 (−6.2%) |
+| 2026-12-21 | SPGI | 461.33 | mixed (8 < 12 < 21 > 50) | re-logged at the current ref |
+| 2026-12-21 | MU | 806.37 | mixed (21 < 50 EMA) | post-print fade, held the 50d |
+
 ## Week flags (2026-12-21 week, Christmas)
 
-Per a [preview calendar](https://thriveinmarkets.com/calendar/2026-12-21/) (WebSearch 12/18, not yet confirmed against BEA/BLS): **Q3 GDP + PCE Wed 12/23** (not D3); **US markets closed Fri 12/25** (Christmas); Thu 12/24 likely an early (13:00 ET) close — confirm via Alpaca `/calendar` before the open/midday/EOD routines fire. **No FOMC, CPI or NFP → no D3 day.** C1 resets 0/3 Mon 12/21. Holiday volume will be thin: the open routine's 1.0× relative-volume gate may fail more often; don't loosen it.
+**Confirmed 12/21** (Alpaca `/calendar`; [Newsquawk](https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026), [Trading Economics](https://tradingeconomics.com/articles/12182026183700.htm)): Mon Chicago Fed NAI; Tue consumer confidence; **Wed 12/23 Nov PCE + personal income/spending, durable goods, Q3 GDP final (≈ 4.3% exp.), new home sales**; **Thu 12/24 jobless claims, equities close 13:00 ET**; **Fri 12/25 closed**. **No FOMC, CPI or NFP → no D3 day.** Mon 12/28–Thu 12/31 full sessions; Fri 1/1 closed. C1 resets 0/3 Mon 12/21. Earnings this week are sparse (Earnings Whispers lists PAYX Tue BMO and KBH Tue AMC; PAYX conflicts with the 12/17 date logged earlier — not on the watchlist either way). Holiday volume will be thin: the open routine's 1.0× relative-volume gate may fail more often; don't loosen it.
 
 ## Week flags (2026-12-14 week)
 
@@ -670,6 +684,43 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 **Next:** C1 3/3 for week of 11/2 — no entries Thu 11/5; Fri 11/6 NFP D3 blackout. Re-validate CTAS and UNP from fresh bars for Mon 11/9. Midday Thu: S2/S3 sweep, watch NOC for defense headlines.
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
+
+### 2026-12-21 11:07 UTC — PREMARKET — WATCHLIST REFRESH + QUEUE (Mon, not D3; C1 0/3, C2 5/8; AVGO queued half size)
+
+**Clock:** fired 06:07 ET (Alpaca clock `is_open: false`, opens 09:30, closes 16:00). `/calendar` confirms **Thu 12/24 close 13:00 ET, Fri 12/25 closed**, Fri 1/1 closed. **Account (`paper-api`, O5 ✅):** ACTIVE. Pre-open equity $99,282.98 (last_equity $99,277.89). Cash = BP $87,692.32, multiplier 1 (A4 ✅). LMV $11,590.66 (11.7%). Flags all NO. Drawdown −1.19% from the $100,475.28 peak (D5 clear, kill line $90,427.75). All 5 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). No fills or order changes since EOD 12/18. Perplexity not used (no key in env). Sources: Alpaca account/positions/orders/clock/calendar/news, Alpaca SIP daily bars (through 12/18), AVGO 8-K ex99 (WebFetch), WebSearch ×3.
+
+**D3:** none today or this week (PCE/GDP final/durables Wed 12/23 are not D3). Holiday-thin volume all week; Thu is a half day.
+
+**Macro / tape:** SPY 727.39 Fri (+1.15%; +4.5% over 12/16–12/18), still −2.0% under its 50d, RSI 51.5, stack inverted. QQQ 677.90 sits exactly on its 50d, stack mixed. No futures read (Alpaca news overnight is non-US). Regime improving; growth/semis leading (AVGO, JBL, QQQ) while staples lag.
+
+**Holdings (pre-open marks; no holding-specific news since Fri except Citi maintaining Bullish on LIN, 12/18):**
+- **CL** 95.20 (−4.13%), 3.1% above S2 92.35. **LIN** 493.60 (−4.02%), 2.7% above its trail 480.55, −3.3% under its 50d, RSI 38.2. **KO** 93.11 (−1.74%). **DHR** 235.69 (−0.14%), stack ✅. **CTAS** 223.50 (+0.46%). No thesis breaks (no news touches an F-leg claim).
+- **Exit #5 (flat ±3% for 30+ calendar days; unowned, user decision pending):** DHR day 52 (−0.14%), KO day 49 (−1.74%), CTAS day 42 (+0.46%) inside; LIN day 42 (−4.02%) outside; CL day 26. Not applied by premarket.
+
+**Step 5 (watchlist):** AVGO added (queued). SPGI and MU shadow-logged (stack-only blocks, per the W51 learning). JBL T ❌ (RSI 71.3). ICE/MA F ⚠️. 6 names. Details in the Active Watchlist.
+
+**Step 6 (draft plan) — AVGO `decision: queued`, half size (F+T, no dated catalyst ≤ 5 days per STRATEGY).**
+
+| Item | AVGO (queued) |
+|---|---|
+| Reference price | 391.05 (12/18 SIP close) |
+| Chase limit (+1.5%) | ≤ 396.92 |
+| Initial stop (sizing) | 359.77 (8% floor; the 20-bar low 278.00 is a pre-print level 29% away and not a usable stop) |
+| Live stop | GTC 10% trail at fill (≈ 351.95 at ref) |
+| Target | fill × 1.20 (≈ 469.26) |
+| R/R | 2:1 off the 10% trail (P4 ✅) |
+| Size | half: **6 sh ≈ $2,346 (2.36% of $99,283, P1 ✅; P2 ✅ new ticker)**; risk at trail ≈ $235 (0.24%), at the 8% floor ≈ $188 (P3 ✅) |
+| Rules | A1/A2/A3 ✅ common stock; A4 ✅ cash = BP; A5 ✅ 35.1M median; A6 ✅; C1 0/3 → 1/3; C2 5/8 → 6/8; C3 n/a; D3 ✅ not a blackout; not in pre-earnings blackout (reported 12/9, next ≈ March) |
+| Gates for open | above 50d, RSI 40–70, stack intact, volume ≥ 1.0× same-window 20-session median (STRATEGY), chase limit, no adverse news |
+| client_order_id | `bull-20261221-AVGO-open` |
+
+**Context notes (informational, not gates):** (1) Extended: +16.8% over its 50d, +23.6% since the 12/9 print close, RSI 67.5 — a hot open could push RSI over 70 or price over the chase limit; the existing gates handle both. (2) Fri volume 100.3M was quad-witching inflated; the open routine's same-window median comparison is the right read. (3) Dividend $0.72 has a 12/21 record date, so today is likely the ex-date (≈ 0.18% mechanical gap down vs the ref); a buy today doesn't get it. (4) Sector: semis/AI. Adds beta and diversifies away from the KO/CL staples block (W50/W51 learnings). High-beta, which is why it's half size and the 10% trail governs.
+
+**Shadow log (W51 learning):** SPGI 461.33 and MU 806.37 logged as would-be entries (stack-only blocks); retro rows added for the 12/17–12/18 refs. See the Shadow log section.
+
+**Notes for the open routine:** Not D3. C1 0/3, C2 5/8. **One queued name: AVGO, 6 sh, half size.** Re-validate every gate at 09:35 ET. Commit to `main`.
+
+**Decision:** AVGO `queued`. SPGI, ICE, MA, JBL, MU watch. Premarket placed no orders.
 
 ### 2026-12-18 22:20 UTC — WEEKLY — W51 REVIEW (grade D)
 
