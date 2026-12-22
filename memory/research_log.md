@@ -8,8 +8,8 @@ _Last refresh: 2026-12-22 premarket (**Tue, not D3** — consumer confidence onl
 
 | Ticker | Added | Thesis (1 line) | Catalyst | Catalyst Date | Status (12/21 close · SMA50 · RSI14 · 20-bar swing low · 4EMA stack · SIP med vol) |
 |---|---|---|---|---|---|
-| GE | 2026-12-22 | **Q3 adj EPS $2.25 (+36%) vs ≈ $2.02 est; adj rev +18% to $13.3B; orders $19.0B +49%; 2026 guide raised: adj EPS $8.00–8.10 (from $7.65–7.85), op profit $10.9–11.0B (from $10.55–10.75B), FCF $9.1–9.4B (from $8.9–9.2B)** ([8-K](https://www.sec.gov/Archives/edgar/data/0000040545/000004054526000063/ge3q2026earningsrelease.htm)) → **F ✅** | Q4 print + 2027 guide (late Jan, date unconfirmed — outside the 5-day blackout) | late Jan | **`decision: queued` half size (rank 1)**: 349.22 (+2.88% Mon) · 321.89 (+8.5%) · 59.3 · 306.02 · **stack ✅** (337.38 > 336.05 > 333.26 > 328.12) · 4.39M ✅. Aerospace/industrial: diversifies away from the KO/CL staples block and the AVGO semis/export-control risk. |
-| RTX | 2026-12-22 | **Q3 adj EPS $2.26 (+33%; includes $0.25 one-time IEEPA cost recovery), sales $25.0B +11% (+12% organic), backlog $340B; 2026 guide raised: adj sales $97.0–97.5B (from $95.0–96.0B), adj EPS $7.65–7.75 (from $7.10–7.25), FCF $9.0–9.2B** ([8-K ex99](https://www.sec.gov/Archives/edgar/data/0000101829/000010182926000030/a2026-10x208xkerexhibit99.htm)) → **F ✅** (beat flattered by the one-time item; the raise is the stronger claim) | Q4 print + 2027 guide (late Jan, unconfirmed) | late Jan | **`decision: queued` fallback only**: 205.41 (+1.84% Mon) · 196.97 (+4.3%) · 58.3 · 192.02 · **stack ✅** (201.87 > 201.71 > 200.85 > 198.46) · 4.18M ✅. Same aerospace theme as GE; take only one of the two. |
+| GE | 2026-12-22 | **Q3 adj EPS $2.25 (+36%) vs ≈ $2.02 est; adj rev +18% to $13.3B; orders $19.0B +49%; 2026 guide raised: adj EPS $8.00–8.10 (from $7.65–7.85), op profit $10.9–11.0B (from $10.55–10.75B), FCF $9.1–9.4B (from $8.9–9.2B)** ([8-K](https://www.sec.gov/Archives/edgar/data/0000040545/000004054526000063/ge3q2026earningsrelease.htm)) → **F ✅** | Q4 print + 2027 guide (late Jan, date unconfirmed — outside the 5-day blackout) | late Jan | **`decision: rejected` 12/22 open (volume 0.65× < 1.0×)**; was queued half size (rank 1): 349.22 (+2.88% Mon) · 321.89 (+8.5%) · 59.3 · 306.02 · **stack ✅** (337.38 > 336.05 > 333.26 > 328.12) · 4.39M ✅. Aerospace/industrial: diversifies away from the KO/CL staples block and the AVGO semis/export-control risk. |
+| RTX | 2026-12-22 | **Q3 adj EPS $2.26 (+33%; includes $0.25 one-time IEEPA cost recovery), sales $25.0B +11% (+12% organic), backlog $340B; 2026 guide raised: adj sales $97.0–97.5B (from $95.0–96.0B), adj EPS $7.65–7.75 (from $7.10–7.25), FCF $9.0–9.2B** ([8-K ex99](https://www.sec.gov/Archives/edgar/data/0000101829/000010182926000030/a2026-10x208xkerexhibit99.htm)) → **F ✅** (beat flattered by the one-time item; the raise is the stronger claim) | Q4 print + 2027 guide (late Jan, unconfirmed) | late Jan | **`decision: rejected` 12/22 open (volume 0.26× < 1.0×)**; was queued fallback: 205.41 (+1.84% Mon) · 196.97 (+4.3%) · 58.3 · 192.02 · **stack ✅** (201.87 > 201.71 > 200.85 > 198.46) · 4.18M ✅. Same aerospace theme as GE; take only one of the two. |
 | SPGI | 2026-11-09 | Q3 adj EPS $4.58 vs ~$4.42; FY26 adj EPS guide **raised** ([8-K](https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm)) | GS Financials conf + UBS tech conf (Dec, dates unconfirmed) | — | **watch (T ⚠️ stack only — shadow-logged)**: 465.43 (+0.89% Mon) · 454.69 (+2.4%) · 54.7 · 432.66 · stack mixed (8 458.20 < 12 458.62 < 21 458.68, all > 50 EMA 451.49 — within $0.50 of ✅) · 1.54M ✅. Removal trigger: close under 437.49. |
 | JBL | 2026-12-17 | Q1 FY27 core EPS $4.96, rev $12.5B; **FY27 outlook raised to $50.4B rev / $22.25 core EPS / $1.8B+ adj FCF (from $44.5B / $17.55)**; AI revenue ≈ $27.6B, +92% ([8-K ex99.1](https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm)) → **F ✅ sourced** | post-print drift / AI-datacenter demand | — | **watch (T ❌ extended)**: 311.46 (−0.48% Mon) · 262.02 (+18.9%) · **70.5 (>70)** · 213.22 · stack mixed · 1.22M ✅ (A5 marginal). 12/21 Alpaca news: insider sale; analysts raised forecasts. Candidate only on a flag/pullback holding above ~280 with RSI < 70 and the stack ✅. |
 | MU | 2026-12-18 | **Record Q1 FY27: rev $63.61B, non-GAAP EPS $39.93, above the high end of guidance; Q2 guide rev $68.0B ± 1.5B, non-GAAP EPS $43.50 ± 1.00, GM ≈ 87%** ([8-K ex99.1](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm)) → F ✅ | post-print drift; $25B NY packaging fab | — | **watch (T ⚠️ stack only — shadow-logged; MATCH Act gap)**: 800.00 (−0.79% Mon) · 787.26 (+1.6%) · 54.1 · 548.13 · stack mixed (21 755.78 < 50 EMA 792.90) · 41.8M ✅. **Overnight 773.77 (−3.3%) on the MATCH Act → likely opens under its 50d.** Named in CNBC's list of export-control-exposed names (China sales). |
@@ -688,6 +688,26 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 **Next:** C1 3/3 for week of 11/2 — no entries Thu 11/5; Fri 11/6 NFP D3 blackout. Re-validate CTAS and UNP from fresh bars for Mon 11/9. Midday Thu: S2/S3 sweep, watch NOC for defense headlines.
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
+
+### 2026-12-22 14:36 UTC — OPEN — 0 ENTRIES (GE + RTX rejected on the volume gate; Tue, not D3; C1 1/3, C2 6/8)
+
+**Clock:** Alpaca clock open (09:35:44 ET), timing correct. Paper mode confirmed (O5); cash = BP $85,315.33, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO. Equity $99,325.49 (day −$4.77 vs last_equity $99,330.26; D1 clear). Drawdown −1.15% from the $100,475.28 peak (D5 clear). No fills or order changes since premarket; all 6 GTC 10% trails live (status `new`, qty = position).
+
+**Re-validation (single read at the scheduled time, per the 11/20 learning):**
+
+| Gate | GE (rank 1) | RTX (fallback) |
+|---|---|---|
+| Chase limit | 346.05 ≤ 354.46 ✅ (−0.9% vs ref) | 206.22 ≤ 208.49 ✅ |
+| Above 50d SMA | 321.89 ✅ | 197.40 ✅ |
+| RSI14 (SIP closes + live px) | 57.4 ✅ | 59.0 ✅ |
+| 4EMA stack (live) | 339.30 > 337.59 > 334.42 > 328.89 ✅ | 202.84 > 202.42 > 201.43 > 199.09 ✅ |
+| **Volume (STRATEGY: ≥ 1.0× same-window 20-session median, IEX 1-min, 09:30–09:36)** | 1,943 vs median 2,998 → **0.65× ❌** | 522 vs median 1,994 → **0.26× ❌** |
+| F thesis / overnight news | intact | intact |
+| P1–P4, C1–C3, A1–A6 | would pass (7 sh, 2.4%) | would pass (12 sh, 2.5%) |
+
+**Decision:** GE `rejected` (volume 0.65×), RTX `rejected` (volume 0.26×). No orders placed. Holiday-thin tape, as the 12/21 week flag anticipated; threshold not loosened. Both stay on the watchlist with F+T ✅; premarket may re-queue them tomorrow.
+
+**Holdings marks 14:35 UTC:** AVGO 384.35 (−2.98%; 4.3% above S2 368.43, trail 360.00), CL 95.57 (−3.76%), LIN 502.93 (−2.21%), KO 93.42 (−1.42%), CTAS 225.51 (+1.36%), DHR 239.60 (+1.52%). Midday owns S2/S3.
 
 ### 2026-12-22 11:07 UTC — PREMARKET — WATCHLIST REFRESH + QUEUE (Tue, not D3; C1 1/3, C2 6/8; GE queued half size, RTX fallback)
 
