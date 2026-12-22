@@ -2314,3 +2314,9 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - S2: none (worst AVGO −3.16%, 4.1% above 368.43; CL −3.49%). S3: none (best CTAS +0.96%).
 - Stops: 6/6 GTC 10% trails live, qty = position (S1/S4 ✅). DHR trail ratcheted: hwm 240.42 / stop 216.38. No fills today.
 - No orders placed. No new entries (midday scope).
+
+## 2026-12-22 EOD (fired 21:17 UTC = 16:17 ET, Tue, not D3)
+- Close equity $99,299.22, day −$31.04 (−0.03%) vs SPY −0.40% / QQQ −1.30% (IEX) → +0.37% excess. D1 clear. Drawdown −1.17%; D5 clear. WTD +0.01% → D4 clear, weekly_defensive NO.
+- Trades: none (GE/RTX rejected at the open on the 1.0× volume gate). No closes. 6/6 trails live.
+- No rule violations. halt_today reset to NO. Recap: issue #68.
+- Tomorrow (Wed 12/23, PCE/durables/GDP-final day, not D3): nothing `decision: queued` yet — premarket may re-queue GE (rank 1) / RTX (fallback). C1 1/3, C2 6/8. Watch: AVGO vs MATCH Act follow-through (S2 368.43), KO 2.9% above trail. Thu 12/24 closes 13:00.
