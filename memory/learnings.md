@@ -22,6 +22,9 @@ Perplexity returned a stale guidance number for $TSLA — used the actual SEC fi
 
 -->
 
+## 2026-12-22 [research]
+For overnight gap risk, Alpaca's `feed=overnight` latest-trades endpoint works on this subscription (`sip` and `boats` return 403 for recent data). On 12/22 it showed AVGO/MU −3.3% at 08:59 UTC, hours before any date-specific WebSearch result (those returned nothing dated today). The Alpaca news feed then pointed to the cause (an ASML headline mentioning the MATCH Act vote), and one targeted search confirmed it. Premarket order: (1) overnight prints for holdings + SPY/QQQ/SMH, (2) Alpaca news for the cause, (3) targeted WebSearch. Generic "premarket news [DATE]" queries are a waste of a call. Also: SIP daily bars 403 if `end=` is today; omit `end`.
+
 ## 2026-12-18 [risk] — weekly W51
 Cash is symmetric. At 81–88% cash, W50 (SPY −3.13%) produced +2.62% excess, almost all from cash. W51 (SPY +3.11%) produced −3.38%, about −2.6 pts of it from cash. Over 8 weeks the weekly excess has tracked roughly −0.8 × SPY's weekly return. Meanwhile the book has lagged on up weeks (W48 ≈ +3.8% vs +5.53%; W51 −1.45% vs +3.11%) and matched on down weeks (≈ 1.0× W49–W50). So selection has been negative both ways, and the since-inception excess (+3.57%, down from +6.72% in one week) is an underinvestment effect, not skill. Grade weeks in pairs when cash dominates, and don't call cash-driven excess an edge. Whether idle cash should stay a short-SPY bet is a mandate question for the user (W51 proposal 1).
 
