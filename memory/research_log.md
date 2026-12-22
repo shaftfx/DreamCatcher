@@ -2308,3 +2308,9 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - Trades: 1 entry (AVGO 6 @ 396.16, open routine); no closes. 6/6 trails live; AVGO trail ratcheted to stop 360.00 / hwm 400.00.
 - No rule violations. halt_today reset to NO. Recap: issue #67.
 - Tomorrow (Tue 12/22, not D3): nothing `decision: queued`. C1 1/3, C2 6/8. Watch: MU, SPGI (shadow, stack-blocked), JBL (RSI hot). Wed 12/23 is PCE/GDP-final day (not D3); Thu 12/24 closes 13:00.
+
+## 2026-12-22 midday (fired 17:32 UTC = 12:32 ET, Tue, not D3)
+- Equity $99,282.28, day −$47.98 (−0.05%) vs SPY −0.90% / QQQ −2.08% intraday (IEX; MATCH Act semis selloff). D1 clear. Drawdown −1.19% from $100,475.28 peak; D5 clear.
+- S2: none (worst AVGO −3.16%, 4.1% above 368.43; CL −3.49%). S3: none (best CTAS +0.96%).
+- Stops: 6/6 GTC 10% trails live, qty = position (S1/S4 ✅). DHR trail ratcheted: hwm 240.42 / stop 216.38. No fills today.
+- No orders placed. No new entries (midday scope).
