@@ -2379,3 +2379,9 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - Trades: none (GE/RTX rejected at the open on the 1.0× volume gate). No closes. 6/6 trails live.
 - No rule violations. halt_today reset to NO. Recap: issue #68.
 - Tomorrow (Wed 12/23, PCE/durables/GDP-final day, not D3): nothing `decision: queued` yet — premarket may re-queue GE (rank 1) / RTX (fallback). C1 1/3, C2 6/8. Watch: AVGO vs MATCH Act follow-through (S2 368.43), KO 2.9% above trail. Thu 12/24 closes 13:00.
+
+## 2026-12-23 midday (fired 17:32 UTC = 12:32 ET, Wed, not D3)
+- Equity $99,398.83, day +$94.99 (+0.10%) vs SPY +0.27% / QQQ +0.51% intraday (IEX). D1 clear. Drawdown −1.07% from $100,475.28 peak; D5 clear.
+- S2: none (worst CL −3.24%, 4.0% above 92.35). S3: none (best CTAS +1.47%).
+- Stops: 6/6 GTC 10% trails live, qty = position, stops/hwm unchanged (S1/S4 ✅). No fills today.
+- No orders placed. No new entries (midday scope).
