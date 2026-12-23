@@ -22,6 +22,9 @@ Perplexity returned a stale guidance number for $TSLA — used the actual SEC fi
 
 -->
 
+## 2026-12-23 [entry]
+In holiday weeks the 1.0× time-of-day volume gate is structurally harder to clear. The 20-session median it compares against is made of normal sessions. Five liquid, otherwise-qualified names (GE ×2, RTX ×2, SPGI) failed it on 12/22–12/23 at 0.26–0.81×. That's the gate working, not a reason to loosen it mid-session. But premarket should expect near-zero entries from Christmas Eve through New Year, and say so in the queue rather than re-queue the same names every day. Any holiday-adjusted baseline is the user's call to make between sessions.
+
 ## 2026-12-22 [research]
 For overnight gap risk, Alpaca's `feed=overnight` latest-trades endpoint works on this subscription (`sip` and `boats` return 403 for recent data). On 12/22 it showed AVGO/MU −3.3% at 08:59 UTC, hours before any date-specific WebSearch result (those returned nothing dated today). The Alpaca news feed then pointed to the cause (an ASML headline mentioning the MATCH Act vote), and one targeted search confirmed it. Premarket order: (1) overnight prints for holdings + SPY/QQQ/SMH, (2) Alpaca news for the cause, (3) targeted WebSearch. Generic "premarket news [DATE]" queries are a waste of a call. Also: SIP daily bars 403 if `end=` is today; omit `end`.
 

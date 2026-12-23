@@ -2385,3 +2385,9 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - S2: none (worst CL −3.24%, 4.0% above 92.35). S3: none (best CTAS +1.47%).
 - Stops: 6/6 GTC 10% trails live, qty = position, stops/hwm unchanged (S1/S4 ✅). No fills today.
 - No orders placed. No new entries (midday scope).
+
+## 2026-12-23 EOD (fired 21:15 UTC = 16:15 ET, Wed, not D3)
+- Close equity $99,407.42, day +$103.58 (+0.10%) vs SPY +0.80% / QQQ +1.20% (IEX) → −0.70% excess (cash drag on a risk-on PCE/GDP-final day; the sleeve gained ≈ +0.7%). D1 clear. Drawdown −1.06%; D5 clear. WTD +0.12% → D4 clear, weekly_defensive NO.
+- Trades: none (GE/SPGI/RTX rejected at the open on the 1.0× volume gate). No closes. 6/6 trails live; AVGO trail ratcheted to hwm 400.68 / stop 360.61.
+- No rule violations. halt_today reset to NO. Recap: issue #69.
+- Tomorrow (Thu 12/24, half day closes 13:00 ET, not D3; Fri 12/25 closed): nothing `decision: queued`. C1 1/3, C2 6/8. Holiday-thin volume makes the 1.0× gate unlikely to clear. Watch: CL −3.52% (3.6% above S2), KO 3.3% above trail.
