@@ -22,6 +22,7 @@ Append-only ledger. Every fill — entry or exit — gets one row. Never edit hi
 | 2026-12-16T14:35:40Z | trail (open logged) | SELL | WMT | 19 | 119.63 | — | — | — | −148.78 | 10% trailing stop hit 40s after the open (stop 119.87, hwm 133.19); −6.14% from entry, just before S2 (118.54). Held 23 days. C2 7/8 → 6/8 |
 | 2026-12-16T20:22:36Z | trail (EOD logged) | SELL | NOC | 4 | 535.04 | — | — | — | −20.09 | 10% trailing stop hit 38 min before the close (stop 536.42, hwm 596.02 = +10.4% on 12/4); −4.2% slide on a +1.1% SPY day. Dead-zone case #4 after MMM/TGT: round-tripped a +$224 open gain to −0.93%. Held 29 days. C2 6/8 → 5/8 |
 | 2026-12-21T14:38:37Z | open | BUY | AVGO | 6 | 396.16 | trail 10% (stop 356.43, hwm 396.03) | 475.40 (×1.20, 2R vs trail) | 238.41 | — | Half size F+T: Q4 FY26 rev +97% beat, Q1 FY27 guide ≈ $38.7B (+100% y/y), AI semis tailwind; +18.0% over 50d (335.46), RSI 68.5, stack ✅, vol 1.20× same-window median; fills 14:37:47–14:38:37 (3 partials) |
+| 2026-12-24T14:36:32Z | open | BUY | RTX | 11 | 209.58 | trail 10% (stop 188.55, hwm 209.50) | 251.50 (×1.20, 2R vs trail) | 230.54 | — | Half size F+T (fallback for GE slot; GE 0.80× / SPGI 0.30× / JBL 0.22× failed volume): aerospace/defense, +5.4% over 50d (198.79), RSI 63.0, stack ✅, vol 1.37× same-window (09:30–09:36) 20-session IEX median; Christmas Eve half day |
 
 <!-- Example row format (do not check in real data here):
 | 2026-04-26T13:36:12Z | open | BUY | AAPL | 14 | 178.20 | trail 10% | — | 99.96 | — | iPhone 17 catalyst + tech confirmation |
