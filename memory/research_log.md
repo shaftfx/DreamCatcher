@@ -2461,3 +2461,10 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - S2: none (worst CL −3.03%, 3.6% above 92.35). S3: none (best CTAS +2.45%).
 - Stops: 7/7 GTC 10% trails live, qty = position (S1/S4 ✅). AVGO trail ratcheted to hwm 401.18 / stop 361.06; RTX to hwm 211.35 / stop 190.22. No fills today besides the RTX open entry.
 - No orders placed. No new entries (midday scope). Market closes 13:00 ET; Fri 12/25 closed, next open Mon 12/28.
+
+## 2026-12-24 EOD (fired 21:15 UTC = 16:15 ET, Thu, Christmas Eve half day, not D3)
+- Close equity $99,509.18, day +$105.84 (+0.11%) vs SPY +0.76% / QQQ +0.53% (IEX) → −0.66% excess (83% cash; sleeve ≈ +0.6%). D1 clear. Drawdown −0.96%; D5 clear. Week (ends Thu, Fri holiday) +0.22% vs $99,286.45 → D4 clear, weekly_defensive NO.
+- Trades: 1 entry, RTX 11 @ 209.58 (GE-slot fallback; GE/SPGI/JBL failed the volume gate). No closes. 7/7 trails live; RTX trail ratcheted to hwm 211.54 / stop 190.39.
+- No rule violations. halt_today reset to NO. Recap: issue #70.
+- Next session Mon 12/28 (full session, not D3 pending premarket's NFP-date check). C1 resets to 0/3; C2 7/8 (one slot). Watchlist carry: SPGI, JBL (GE parked while RTX is held — same theme). Watch: CL −3.01% (3.6% above S2).
+
