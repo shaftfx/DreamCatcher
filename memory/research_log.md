@@ -2455,3 +2455,9 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - Trades: none (GE/SPGI/RTX rejected at the open on the 1.0× volume gate). No closes. 6/6 trails live; AVGO trail ratcheted to hwm 400.68 / stop 360.61.
 - No rule violations. halt_today reset to NO. Recap: issue #69.
 - Tomorrow (Thu 12/24, half day closes 13:00 ET, not D3; Fri 12/25 closed): nothing `decision: queued`. C1 1/3, C2 6/8. Holiday-thin volume makes the 1.0× gate unlikely to clear. Watch: CL −3.52% (3.6% above S2), KO 3.3% above trail.
+
+## 2026-12-24 midday (fired 17:32 UTC = 12:32 ET, Thu, Christmas Eve half day, not D3)
+- Equity $99,518.46, day +$115.12 (+0.12%) vs SPY +0.74% / QQQ +0.62% intraday (IEX). D1 clear. Drawdown −0.95% from $100,475.28 peak; D5 clear.
+- S2: none (worst CL −3.03%, 3.6% above 92.35). S3: none (best CTAS +2.45%).
+- Stops: 7/7 GTC 10% trails live, qty = position (S1/S4 ✅). AVGO trail ratcheted to hwm 401.18 / stop 361.06; RTX to hwm 211.35 / stop 190.22. No fills today besides the RTX open entry.
+- No orders placed. No new entries (midday scope). Market closes 13:00 ET; Fri 12/25 closed, next open Mon 12/28.
