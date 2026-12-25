@@ -1979,6 +1979,15 @@ Total unrealized −$119.62. Deployed $6,861.03 (6.9% of equity). Open risk to s
 - Excess vs SPY: +0.42%
 - D4 weekly loss check: −0.12% > −5% → `weekly_defensive: NO`
 
+## Week closed 2026-W52 (Fri 12/18 close → Thu 12/24 close; Fri 12/25 holiday) — weekly review
+
+- Week return: +0.23% ($99,286.45 → $99,518.39; Alpaca re-marked the 12/18 close to $99,277.89 → +0.24%)
+- SPY week return: +1.76% (727.31 → 740.08, IEX); QQQ +0.44%
+- Excess vs SPY: −1.52% (grade D; ≈ −1.5 pts cash, carried book +1.72% ≈ matched SPY; see `memory/weekly_review.md`)
+- Realized this week: $0 (no exits). Entries: AVGO (Mon 12/21), RTX (Thu 12/24). Drawdown low $99,229.95 (Mon 12/21 17:15 UTC, −0.06% vs week start)
+- D4 weekly loss check: +0.23% > −5% → `weekly_defensive: NO`
+- Week starting Mon 12/28: C1 resets to 0/3; C2 7/8. D4 measures vs the $99,518.39 Thu 12/24 close (Alpaca official; EOD logged $99,509.18 before the re-mark). Since inception −0.48% vs SPY −2.60% (+2.12%)
+
 ## Week closed 2026-W49 (Fri 11/27 close → Fri 12/4 close) — weekly review
 
 - Week return: −0.09% ($100,155.20 → $100,067.27)
@@ -2019,7 +2028,8 @@ Total unrealized −$119.62. Deployed $6,861.03 (6.9% of equity). Open risk to s
 ## New entries this week
 
 - **Week of 12/14:** 0 / 3 (closed). C2 5/8 from 12/16 (three slots open); nothing passed F+T all week. Third straight zero-entry week.
-- **Week of 12/21:** 0 / 3 (resets Mon 12/21).
+- **Week of 12/28:** 0 / 3 (resets Mon 12/28).
+- **Week of 12/21:** 2 / 3 (closed) — AVGO Mon 12/21, RTX Thu 12/24 (Christmas Eve half day). C2 7/8.
 - **Week of 11/30:** 0 / 3 (closed). C2 8/8 all week; no slot opened. Fri 12/4 D3 (NFP).
 - **Week of 11/23:** 3 / 3 — WMT and TGT on Mon 11/23, CL on Wed 11/25. C2 8/8. No entries possible Fri 11/27.
 - **Week of 11/16:** 0 / 3 (closed). C2 went 8/8 → 5/8 after the ELV/MRK (11/18) and MMM (11/19) trail stop-outs. The open routine placed nothing Thu 11/19 (UNP/TXN queued) or Fri 11/20 (TJX/WMT queued); outcome not logged either day.

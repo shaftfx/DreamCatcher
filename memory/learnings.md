@@ -22,6 +22,12 @@ Perplexity returned a stale guidance number for $TSLA — used the actual SEC fi
 
 -->
 
+## 2026-12-25 [entry] — weekly W52
+On thin sessions the 6-minute relative-volume gate selects by noise, not by rank. In the Christmas week it rejected 8 queued names across 3 sessions (GE 0.65/0.81/0.80×, SPGI 0.70/0.30×, RTX 0.26/0.69×, JBL 0.22×) and then admitted the fallback, RTX, at 1.37× on the 13:00 half day, while the rank-1 name (GE) never got in. The cost was near zero this time (GE +3.1% vs RTX +2.9% from the 12/21 close), but that was luck, not design. Treat volume-only rejections like stack-only ones: log a would-be fill (first 5-min VWAP) and report the P&L weekly, so the gate's cost is measured rather than assumed. The holiday baseline is still the user's call.
+
+## 2026-12-25 [exit] — weekly W52
+P&L can't settle exit #5; capital use has to. The running counterfactual (close KO/DHR at their day-30 marks vs hold) has gone +$58 / −$80 / +$10 / +$88 over W49–W52, which is noise around a small positive number. Meanwhile 57% of the book (DHR, KO, CTAS, LIN; 71% counting CL at −3.01%, day 30) sits in names flat for 30–56 days while the account is 83% cash and lagging SPY by −0.85× its weekly move. Define the rule by time and catalyst (e.g. inside ±3% at a close on calendar day ≥ 45 with no catalyst within 15 trading days → close at the next open), not by whether last week's counterfactual happened to favour holding.
+
 ## 2026-12-23 [entry]
 In holiday weeks the 1.0× time-of-day volume gate is structurally harder to clear. The 20-session median it compares against is made of normal sessions. Five liquid, otherwise-qualified names (GE ×2, RTX ×2, SPGI) failed it on 12/22–12/23 at 0.26–0.81×. That's the gate working, not a reason to loosen it mid-session. But premarket should expect near-zero entries from Christmas Eve through New Year, and say so in the queue rather than re-queue the same names every day. Any holiday-adjusted baseline is the user's call to make between sessions.
 
