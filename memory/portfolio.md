@@ -4,6 +4,7 @@
 
 ## Account
 
+- **EOD (UTC):** 2026-12-25 21:16 (EOD routine, 16:16 ET **Fri, Christmas — market closed**; Alpaca clock `is_open: false`, next open Mon 12/28 09:30, closes 16:00). No session today. Equity $99,518.39 (= last_equity; day $0.00 / 0.00%) vs SPY 0.00% (no session; last bar 12/24 close 740.08 IEX) → 0.00% excess. Equity is +$9.21 vs the $99,509.18 logged at the 12/24 EOD because Alpaca re-marked to official closes (CTAS 228.32, LIN 508.25, AVGO 398.38); no fills. Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,508.45 (16.6% deployed). Peak unchanged $100,475.28; drawdown −0.95% (D5 clear, kill line $90,427.75). D1 clear. No orders placed or filled since EOD 12/24. 7/7 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Unrealized +$35.22. Week closed at the Thu 12/24 close: +0.22% vs Fri 12/18 close $99,286.45 (D4 clear); week of 12/28 measures vs $99,509.18 (Thu 12/24 close). C1 2/3 resets Mon 12/28; C2 7/8. Flags all NO.
 - **Midday refresh (UTC):** 2026-12-25 17:32 (midday routine, 12:32 ET **Fri, Christmas — market closed**; Alpaca clock `is_open: false`, next open Mon 12/28 09:30). Equity $99,518.39 (= last_equity; day $0.00, D1 clear) — unchanged vs premarket/open. Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,508.45. Drawdown −0.95% from the $100,475.28 peak (D5 clear, kill line $90,427.75). **No S2 cuts, no S3 tightens** (marks = 12/24 close: worst CL 96.31 −3.01%, 4.3% above S2 92.35; best CTAS 228.32 +2.62%). All 7 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged) — S1/S4 ✅. Flags all NO. No orders placed.
 - **Open refresh (UTC):** 2026-12-25 14:35 (open routine, 09:35 ET **Fri, Christmas — market closed**; Alpaca clock `is_open: false`, next open Mon 12/28 09:30). Equity $99,518.39, cash $83,009.94 (unchanged vs premarket). 7/7 GTC 10% trails live. Flags all NO. SPGI/JBL queue carried to Mon 12/28 open — **0 entries placed** (no session).
 - **Premarket refresh (UTC):** 2026-12-25 11:07 (premarket routine, 06:07 ET **Fri, Christmas — market closed**; Alpaca clock `is_open: false`, next open **Mon 12/28 09:30**, closes 16:00). Equity $99,518.39 (= last_equity; Alpaca re-marked AVGO to its 398.38 official close vs the 396.00 EOD mark, so +$9.21 vs the EOD-logged $99,509.18). Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,508.45 (16.6% deployed). Peak unchanged $100,475.28; drawdown −0.95% (D5 clear, kill line $90,427.75). No fills or order changes since EOD 12/24; all 7 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Unrealized +$35.22. C1 resets 0/3 Mon 12/28, C2 7/8 (one slot). Queued for Mon: SPGI (rank 1, half size), JBL fallback; GE parked (RTX held). Flags all NO. No orders placed.
@@ -104,9 +105,9 @@
 
 ## Flags
 
-- `halt_today: NO` (reset by EOD 2026-12-24; day +0.11%, D1 clear. Prior: reset by EOD 2026-12-23; day +0.10%, D1 clear; midday 12/24: day +0.12%, D1 clear)
+- `halt_today: NO` (reset by EOD 2026-12-25, Christmas, no session, D1 clear. Prior: reset by EOD 2026-12-24; day +0.11%, D1 clear. Prior: reset by EOD 2026-12-23; day +0.10%, D1 clear; midday 12/24: day +0.12%, D1 clear)
 - `halt_until_human: NO`
-- `weekly_defensive: NO` (EOD 12/24 (Thu, last session of the week; Fri 12/25 holiday): week +0.22% vs prior Fri close $99,286.45 > −5%; week of 12/28 measures vs the $99,509.18 Thu 12/24 close. EOD 12/23: WTD +0.12% vs prior Fri close $99,286.45 > −5%. EOD 12/22: WTD +0.01% vs prior Fri close $99,286.45 > −5%. EOD 12/21: WTD +0.04% vs prior Fri close $99,286.45 > −5%. EOD 12/18 (Fri, week closed): week −0.27% vs prior Fri close $99,553.26 > −5%; week of 12/21 measures vs the $99,286.45 Fri 12/18 close. EOD 12/17: WTD −0.28% vs prior Fri close $99,553.26 > −5%. EOD 12/16: WTD −0.43% vs prior Fri close $99,553.26 > −5%. EOD 12/15: WTD −0.36% vs prior Fri close $99,553.26 > −5%. EOD 12/14: WTD −0.14% vs prior Fri close $99,553.26 > −5%. Prior: EOD 12/11: week −0.51% vs prior Fri close $100,067.27 > −5%; week of 12/14 starts fresh vs the $99,553.26 Fri close)
+- `weekly_defensive: NO` (EOD 12/25 (Christmas, no session): unchanged; week of 12/21 closed +0.22% vs Fri 12/18 close at the Thu 12/24 close. EOD 12/24 (Thu, last session of the week; Fri 12/25 holiday): week +0.22% vs prior Fri close $99,286.45 > −5%; week of 12/28 measures vs the $99,509.18 Thu 12/24 close. EOD 12/23: WTD +0.12% vs prior Fri close $99,286.45 > −5%. EOD 12/22: WTD +0.01% vs prior Fri close $99,286.45 > −5%. EOD 12/21: WTD +0.04% vs prior Fri close $99,286.45 > −5%. EOD 12/18 (Fri, week closed): week −0.27% vs prior Fri close $99,553.26 > −5%; week of 12/21 measures vs the $99,286.45 Fri 12/18 close. EOD 12/17: WTD −0.28% vs prior Fri close $99,553.26 > −5%. EOD 12/16: WTD −0.43% vs prior Fri close $99,553.26 > −5%. EOD 12/15: WTD −0.36% vs prior Fri close $99,553.26 > −5%. EOD 12/14: WTD −0.14% vs prior Fri close $99,553.26 > −5%. Prior: EOD 12/11: week −0.51% vs prior Fri close $100,067.27 > −5%; week of 12/14 starts fresh vs the $99,553.26 Fri close)
 
 ## Open positions
 
@@ -121,6 +122,20 @@
 | RTX | 11 | 209.58 | 2026-12-24 | 2,305.38 | 190.39 (hwm 211.54) | 251.50 | 211 | Aerospace/defense, F+T (taken as fallback for GE slot after GE failed the volume gate); same theme as GE, so never hold both (half size, F+T) |
 
 Open positions: **7/8 (C2 one slot open)** — **RTX 11 @ 209.58 opened 12/24 (open routine); C1 2/3 for week of 12/21.** — **AVGO 6 @ 396.16 opened 12/21 (open routine).** — **NOC (4 @ 535.04, −$20.09) stopped out on its 10% trail at 20:22:36 UTC 12/16 (stop 536.42, hwm 596.02 = +10.4%): the dead-zone case, round-tripped a +$224 open gain.** **WMT (19 @ 119.63, −$148.78) stopped out on its 10% trail at 14:35:40 UTC 12/16, 40 s after the open.** TGT (13 @ 162.50, −$31.02) stopped out on its 10% trail at 14:39 UTC 12/14, 4 min after the open routine checked. **New entries this week (C1): 1/3** (week of 12/21: AVGO Mon 12/21; week of 12/14 closed 0/3; week of 12/7 closed 0/3; prior week 11/30 also 0; last week's 3 were WMT, TGT on Mon 11/23 and CL on Wed 11/25). All 7 GTC 10% trailing stops verified live on Alpaca at 17:32 UTC 12/14 (midday; status `new`, qty = position, stops/hwm match the table) (S1/S4 ✅). MMM (14 @ 177.08, −$12.19) stopped out on its 10% trail at 17:06 UTC 11/19. ELV and MRK stopped out 11/18. "Risk $ at stop" = (entry − current trail) × qty.
+
+### EOD snapshot (2026-12-25, Christmas — no session; marks = 12/24 official close)
+
+| Ticker | Mark | Value | Unrealized P&L | % from entry | Day chg | Days held (sessions) | S2 (−7%) | Alpaca trail stop (hwm) |
+|---|---|---|---|---|---|---|---|---|
+| DHR | 239.49 | $2,394.90 | +$34.80 | +1.47% | 0.00% | 38 | 219.49 | 216.38 (240.42) |
+| KO | 94.07 | $2,445.82 | −$18.01 | −0.73% | 0.00% | 37 | 88.13 | 90.50 (100.56) |
+| CTAS | 228.32 | $2,511.52 | +$64.24 | +2.63% | 0.00% | 32 | 206.91 | 207.42 (230.47) |
+| LIN | 508.25 | $2,033.00 | −$24.16 | −1.17% | 0.00% | 32 | 478.29 | 480.55 (533.94) |
+| CL | 96.31 | $2,407.75 | −$74.75 | −3.01% | 0.00% | 20 | 92.35 | 90.45 (100.50) |
+| AVGO | 398.38 | $2,390.28 | +$13.30 | +0.56% | 0.00% | 3 | 368.43 | 361.06 (401.18) |
+| RTX | 211.38 | $2,325.18 | +$19.80 | +0.86% | 0.00% | 0 | 194.91 | 190.39 (211.54) |
+
+Total unrealized +$35.22. Session counts unchanged (no session).
 
 ### Premarket snapshot (2026-12-25 11:07 UTC, 06:07 ET, Christmas — market closed; marks = 12/24 official close)
 
