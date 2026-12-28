@@ -703,6 +703,27 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
 
+### 2026-12-28 14:36 UTC — OPEN — 0 ENTRIES (SPGI 0.72×, JBL 0.28× rejected on the volume gate; Mon, not D3; C1 0/3, C2 7/8)
+
+**Clock:** Alpaca clock open (09:35:53 ET), closes 16:00; timing correct. Paper mode confirmed (O5); cash = BP $83,009.94, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO. Equity $99,536.52 (day +$18.13 vs last_equity $99,518.39; D1 clear). Drawdown −0.93% from the $100,475.28 peak (D5 clear). No orders today; all 7 GTC 10% trails live (status `new`, qty = position; RTX hwm ratcheted to 213.30 / stop 191.97 overnight).
+
+**News since premarket (Alpaca, SPGI/JBL):** none. F legs intact.
+
+**Re-validation (single read at 09:36 ET; SIP daily bars through 12/24 + IEX live price; volume = IEX 1-min 09:30–09:36 vs the median of the same window over the prior 20 sessions):**
+
+| Gate | SPGI (rank 1) | JBL (fallback) |
+|---|---|---|
+| Chase limit (ref × 1.015) | 471.13 ≤ 477.20 ✅ | 299.22 ≤ 305.45 ✅ |
+| Above 50d SMA | 458.81 ✅ | 261.63 ✅ |
+| RSI14 (live) | 57.8 ✅ | 63.0 ✅ |
+| 4EMA stack (live) | 465.45 > 463.94 > 462.19 > 454.75 ✅ | 293.48 > 285.77 > 274.91 > 271.47 ✅ |
+| **Volume (≥ 1.0×, STRATEGY)** | 720 vs 1,006.5 → **0.72× ❌** | 288 vs 1,026 → **0.28× ❌** |
+| F thesis / news | intact | intact |
+
+Context (not blocking): SPY 735.99 (−0.57%, 0.33× volume), SMH 442.58 (−1.35%); JBL −0.57%, so the premarket's gap/SMH notes didn't apply.
+
+**Decision:** SPGI `decision: rejected` (volume 0.72×; third volume-only rejection: 0.70×, 0.30×, 0.72×). JBL `decision: rejected` (volume 0.28×). Threshold not loosened. **Would-be fills (W52 learning, IEX 09:30–09:35 VWAP):** SPGI 5 sh @ 471.82, JBL 8 sh @ 299.72, for the weekly review to mark. Both stay on the watchlist for premarket 12/29 (C1 0/3, C2 one slot).
+
 ### 2026-12-28 11:07 UTC — PREMARKET — WATCHLIST REFRESH + QUEUE (Mon, not D3; C1 0/3, C2 7/8; SPGI rank 1 half size, JBL fallback; semis weak overnight)
 
 **Clock:** fired 06:07 ET (Alpaca clock `is_open: false`, opens 09:30, closes 16:00). **Account (`paper-api`, O5 ✅):** ACTIVE. Equity $99,577.56 (last_equity $99,518.39). Cash = BP $83,009.94, multiplier 1 (A4 ✅). LMV $16,567.62. Drawdown −0.89% from the $100,475.28 peak (D5 clear). Flags all NO. All 7 GTC 10% trails live, unchanged. No fills since EOD 12/24. Perplexity not used (WebSearch + Alpaca news/overnight feed).
