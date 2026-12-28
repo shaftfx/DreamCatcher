@@ -4,6 +4,7 @@
 
 ## Account
 
+- **Premarket refresh (UTC):** 2026-12-28 11:07 (premarket routine, 06:07 ET **Mon, not D3 — no FOMC decision/CPI/NFP this week**; Alpaca clock `is_open: false`, opens 09:30, closes 16:00; Fri 1/1 closed). Pre-open equity $99,577.56 (last_equity $99,518.39; Alpaca marks now include overnight prints, so +$59.17 vs the 12/25 EOD). Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,567.62 (16.6% deployed). Peak unchanged $100,475.28; drawdown −0.89% (D5 clear, kill line $90,427.75). No fills or order changes since EOD 12/24; all 7 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Unrealized +$74.39. C1 0/3 (reset today), C2 7/8 (one slot). Overnight tape risk-off in semis (SPY −0.51%, QQQ −1.01%, SMH −1.96% vs 12/24 close) on the pending chip-export bill. Queued for the open: SPGI (rank 1, half size), JBL fallback. Flags all NO. No orders placed.
 - **EOD (UTC):** 2026-12-25 21:16 (EOD routine, 16:16 ET **Fri, Christmas — market closed**; Alpaca clock `is_open: false`, next open Mon 12/28 09:30, closes 16:00). No session today. Equity $99,518.39 (= last_equity; day $0.00 / 0.00%) vs SPY 0.00% (no session; last bar 12/24 close 740.08 IEX) → 0.00% excess. Equity is +$9.21 vs the $99,509.18 logged at the 12/24 EOD because Alpaca re-marked to official closes (CTAS 228.32, LIN 508.25, AVGO 398.38); no fills. Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,508.45 (16.6% deployed). Peak unchanged $100,475.28; drawdown −0.95% (D5 clear, kill line $90,427.75). D1 clear. No orders placed or filled since EOD 12/24. 7/7 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Unrealized +$35.22. Week closed at the Thu 12/24 close: +0.22% vs Fri 12/18 close $99,286.45 (D4 clear); week of 12/28 measures vs $99,509.18 (Thu 12/24 close). C1 2/3 resets Mon 12/28; C2 7/8. Flags all NO.
 - **Midday refresh (UTC):** 2026-12-25 17:32 (midday routine, 12:32 ET **Fri, Christmas — market closed**; Alpaca clock `is_open: false`, next open Mon 12/28 09:30). Equity $99,518.39 (= last_equity; day $0.00, D1 clear) — unchanged vs premarket/open. Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,508.45. Drawdown −0.95% from the $100,475.28 peak (D5 clear, kill line $90,427.75). **No S2 cuts, no S3 tightens** (marks = 12/24 close: worst CL 96.31 −3.01%, 4.3% above S2 92.35; best CTAS 228.32 +2.62%). All 7 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged) — S1/S4 ✅. Flags all NO. No orders placed.
 - **Open refresh (UTC):** 2026-12-25 14:35 (open routine, 09:35 ET **Fri, Christmas — market closed**; Alpaca clock `is_open: false`, next open Mon 12/28 09:30). Equity $99,518.39, cash $83,009.94 (unchanged vs premarket). 7/7 GTC 10% trails live. Flags all NO. SPGI/JBL queue carried to Mon 12/28 open — **0 entries placed** (no session).
@@ -122,6 +123,20 @@
 | RTX | 11 | 209.58 | 2026-12-24 | 2,305.38 | 190.39 (hwm 211.54) | 251.50 | 211 | Aerospace/defense, F+T (taken as fallback for GE slot after GE failed the volume gate); same theme as GE, so never hold both (half size, F+T) |
 
 Open positions: **7/8 (C2 one slot open)** — **RTX 11 @ 209.58 opened 12/24 (open routine); C1 2/3 for week of 12/21.** — **AVGO 6 @ 396.16 opened 12/21 (open routine).** — **NOC (4 @ 535.04, −$20.09) stopped out on its 10% trail at 20:22:36 UTC 12/16 (stop 536.42, hwm 596.02 = +10.4%): the dead-zone case, round-tripped a +$224 open gain.** **WMT (19 @ 119.63, −$148.78) stopped out on its 10% trail at 14:35:40 UTC 12/16, 40 s after the open.** TGT (13 @ 162.50, −$31.02) stopped out on its 10% trail at 14:39 UTC 12/14, 4 min after the open routine checked. **New entries this week (C1): 1/3** (week of 12/21: AVGO Mon 12/21; week of 12/14 closed 0/3; week of 12/7 closed 0/3; prior week 11/30 also 0; last week's 3 were WMT, TGT on Mon 11/23 and CL on Wed 11/25). All 7 GTC 10% trailing stops verified live on Alpaca at 17:32 UTC 12/14 (midday; status `new`, qty = position, stops/hwm match the table) (S1/S4 ✅). MMM (14 @ 177.08, −$12.19) stopped out on its 10% trail at 17:06 UTC 11/19. ELV and MRK stopped out 11/18. "Risk $ at stop" = (entry − current trail) × qty.
+
+### Premarket snapshot (2026-12-28 11:07 UTC, 06:07 ET, Alpaca pre-open marks incl. overnight prints)
+
+| Ticker | Mark | Value | Unrealized P&L | % from entry | S2 (−7%) | Alpaca trail stop (hwm) | Cal. days held |
+|---|---|---|---|---|---|---|---|
+| DHR | 239.36 | $2,393.60 | +$33.50 | +1.42% | 219.49 | 216.38 (240.42) | 59 |
+| KO | 94.87 | $2,466.62 | +$2.79 | +0.11% | 88.13 | 90.50 (100.56) | 56 |
+| CTAS | 229.88 | $2,528.68 | +$81.40 | +3.33% | 206.91 | 207.42 (230.47) | 49 |
+| LIN | 510.98 | $2,043.92 | −$13.24 | −0.64% | 478.29 | 480.55 (533.94) | 49 |
+| CL | 96.91 | $2,422.75 | −$59.75 | −2.41% | 92.35 | 90.45 (100.50) | 33 |
+| AVGO | 394.75 | $2,368.50 | −$8.48 | −0.36% | 368.43 | 361.06 (401.18) | 7 |
+| RTX | 213.05 | $2,343.55 | +$38.17 | +1.66% | 194.91 | 190.39 (211.54) | 4 |
+
+Total unrealized +$74.39. Nothing at S2/S3. Closest to S2: CL 4.9% above; AVGO last overnight print 392.77 (−1.41% vs 12/24 close), 6.6% above S2. **Holding risk to watch at midday: AVGO** — Congress passed the Export Controls Modernization Act unanimously; Trump said 12/24 he will sign it (deadline ≈ 1/1) and China has threatened countermeasures. Exit #5 (flat ±3%, 30+ days) still reads on DHR, KO, LIN, CL — left to the midday/user per the W52 learning.
 
 ### EOD snapshot (2026-12-25, Christmas — no session; marks = 12/24 official close)
 
@@ -2028,7 +2043,7 @@ Total unrealized −$119.62. Deployed $6,861.03 (6.9% of equity). Open risk to s
 ## New entries this week
 
 - **Week of 12/14:** 0 / 3 (closed). C2 5/8 from 12/16 (three slots open); nothing passed F+T all week. Third straight zero-entry week.
-- **Week of 12/28:** 0 / 3 (resets Mon 12/28).
+- **Week of 12/28:** 0 / 3 (reset Mon 12/28; SPGI queued rank 1, JBL fallback). C2 7/8.
 - **Week of 12/21:** 2 / 3 (closed) — AVGO Mon 12/21, RTX Thu 12/24 (Christmas Eve half day). C2 7/8.
 - **Week of 11/30:** 0 / 3 (closed). C2 8/8 all week; no slot opened. Fri 12/4 D3 (NFP).
 - **Week of 11/23:** 3 / 3 — WMT and TGT on Mon 11/23, CL on Wed 11/25. C2 8/8. No entries possible Fri 11/27.
