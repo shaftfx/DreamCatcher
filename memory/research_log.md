@@ -9,8 +9,8 @@ _Last refresh: 2026-12-29 premarket (**Tue, full session, not D3**). Technicals 
 | Ticker | Added | Thesis (1 line) | Catalyst | Catalyst Date | Status (12/28 close · SMA50 · RSI14 · 20-bar swing low · 4EMA stack · SIP med vol) |
 |---|---|---|---|---|---|
 | GE | 2026-12-22 | **Q3 adj EPS $2.25 (+36%) vs ≈ $2.02 est; adj rev +18% to $13.3B; orders $19.0B +49%; 2026 guide raised: adj EPS $8.00–8.10, op profit $10.9–11.0B, FCF $9.1–9.4B** ([8-K](https://www.sec.gov/Archives/edgar/data/0000040545/000004054526000063/ge3q2026earningsrelease.htm)) → **F ✅** | Q4 print + 2027 guide (late Jan, unconfirmed) | late Jan | **parked (RTX held, same aerospace theme; don't hold both)**: 359.23 (−0.25% Mon) · 325.65 (+10.3%) · 62.9 · 320.08 · **stack ✅** (349.78 > 346.06 > 340.56 > 332.65) · 3.93M ✅. Re-queue only if RTX exits. |
-| SPGI | 2026-11-09 | Q3 adj EPS $4.58 vs ~$4.42; FY26 adj EPS guide **raised** ([8-K](https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm)) | Q4 print early Feb (outside the blackout) | early Feb | **`decision: queued` 12/29 (rank 1, half size 5 sh)**; rejected 12/23 (0.70×), 12/24 (0.30×), 12/28 (0.72×) on the volume gate only: 470.60 (+0.10% Mon) · 459.72 (+2.4%) · 57.5 · 432.66 · **stack ✅** (465.34 > 463.86 > 462.14 > 454.56) · 1.43M ✅. Financials/data theme. Removal trigger: close under 437.49. |
-| JBL | 2026-12-17 | Q1 FY27 core EPS $4.96, rev $12.5B; **FY27 outlook raised to $50.4B rev / $22.25 core EPS / $1.8B+ adj FCF (from $44.5B / $17.55)**; AI revenue ≈ $27.6B, +92% ([8-K ex99.1](https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm)) → **F ✅ sourced** | post-print drift / AI-datacenter demand | — | **`decision: queued` 12/29 (fallback, only if SPGI is rejected)**; rejected 12/24 (0.22×), 12/28 (0.28×): 297.90 (−1.01% Mon) · 261.84 (+13.8%) · 62.3 · 228.25 · **stack ✅** (293.18 > 285.57 > 274.79 > 50 EMA 271.11, margin $3.68) · 1.19M ✅ (A5 marginal). Overlaps AVGO's AI theme. |
+| SPGI | 2026-11-09 | Q3 adj EPS $4.58 vs ~$4.42; FY26 adj EPS guide **raised** ([8-K](https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm)) | Q4 print early Feb (outside the blackout) | early Feb | **`decision: rejected` 12/29 open (volume 0.28×)**; rejected 12/23 (0.70×), 12/24 (0.30×), 12/28 (0.72×), 12/29 (0.28×) on the volume gate only: 470.60 (+0.10% Mon) · 459.72 (+2.4%) · 57.5 · 432.66 · **stack ✅** (465.34 > 463.86 > 462.14 > 454.56) · 1.43M ✅. Financials/data theme. Removal trigger: close under 437.49. |
+| JBL | 2026-12-17 | Q1 FY27 core EPS $4.96, rev $12.5B; **FY27 outlook raised to $50.4B rev / $22.25 core EPS / $1.8B+ adj FCF (from $44.5B / $17.55)**; AI revenue ≈ $27.6B, +92% ([8-K ex99.1](https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm)) → **F ✅ sourced** | post-print drift / AI-datacenter demand | — | **`decision: rejected` 12/29 open (volume 0.09×)**; rejected 12/24 (0.22×), 12/28 (0.28×), 12/29 (0.09×): 297.90 (−1.01% Mon) · 261.84 (+13.8%) · 62.3 · 228.25 · **stack ✅** (293.18 > 285.57 > 274.79 > 50 EMA 271.11, margin $3.68) · 1.19M ✅ (A5 marginal). Overlaps AVGO's AI theme. |
 | MU | 2026-12-18 | **Record Q1 FY27: rev $63.61B, non-GAAP EPS $39.93; Q2 guide rev $68.0B ± 1.5B, non-GAAP EPS $43.50 ± 1.00, GM ≈ 87%** ([8-K ex99.1](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm)) → F ✅ | post-print drift; $25B NY packaging fab | — | **watch (T ❌ under 50d)**: 746.26 (−1.83% Mon, **held the 740 line by $6.26**, so not removed) · 772.54 (−3.4%) · 48.4 · 653.88 · stack mixed (8/12/21 < 50 EMA 785.66) · 36.8M ✅. New headwind 12/28: Pentagon removed CXMT from its Chinese-military list, which analysts read as margin pressure (Alpaca news). Remove on a close under 740 or by 1/17 without a signal. |
 | AVGO | 2026-12-21 | Q4 FY26 rev $35.4B (+97% y/y) beat; Q1 FY27 guide ≈ $38.7B, AI semis $26.0B ([8-K ex99](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm)) | held | — | **held (6 @ 396.16)**: 404.12 close 12/28 (+1.44%); overnight 405.78. +19.1% over 50d, RSI 67.7. Trail 364.16 (hwm 404.62). **Export Controls Modernization Act became law without signature 12/28** — the overhang resolved and the stock rose that day; no thesis break. |
 
@@ -704,6 +704,23 @@ Queue for Wed 11/4 (Tue 11/3 is the midterm election, so the plan is no entry Tu
 **Next:** C1 3/3 for week of 11/2 — no entries Thu 11/5; Fri 11/6 NFP D3 blackout. Re-validate CTAS and UNP from fresh bars for Mon 11/9. Midday Thu: S2/S3 sweep, watch NOC for defense headlines.
 
 **Ops ⚠️ still unfixed (checked list_triggers this run):** `bull-open` is still `35 13 * * 1-5` UTC = 08:35 ET (55 min pre-open) and its inline prompt still says "Do NOT check intraday volume", out of sync with `routines/open.md`. Needs the user: `CRON_TZ=America/New_York 35 9 * * 1-5` + prompt sync.
+
+### 2026-12-29 14:36 UTC — OPEN — 0 ENTRIES (SPGI 0.28×, JBL 0.09× rejected on the volume gate; Tue, not D3; C1 0/3, C2 7/8)
+
+**Clock:** Alpaca clock open (09:35:49 ET), closes 16:00; timing correct. Paper mode confirmed (O5); cash = BP $83,009.94, multiplier 1 (A4). **Halt checks:** `halt_today` NO, `halt_until_human` NO, `weekly_defensive` NO, D3 NO. Equity $99,514.44 (day −$48.91 vs last_equity $99,563.35; D1 clear). Drawdown −0.96% from the $100,475.28 peak (D5 clear). No fills since EOD 12/28; all 7 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged).
+
+**Re-validation (single read at 09:36 ET; SIP daily bars through 12/28 + IEX live price; volume = IEX 1-min 09:30–09:36 vs the median of the same window over the prior 20 sessions):**
+
+| Gate | SPGI (rank 1) | JBL (fallback) |
+|---|---|---|
+| Chase limit (ref × 1.015) | 471.98 ≤ 477.66 ✅ | 297.70 ≤ 302.37 ✅ |
+| Above 50d SMA | 459.72 ✅ | 261.84 ✅ |
+| RSI14 (live) | 58.4 ✅ | 62.1 ✅ |
+| 4EMA stack (live) | 466.81 > 465.11 > 463.03 > 455.41 ✅ | 294.19 > 287.43 > 276.88 > 272.45 ✅ |
+| **Volume (≥ 1.0×, STRATEGY)** | 280 vs 1,006.5 → **0.28× ❌** | 81 vs 930.5 → **0.09× ❌** |
+| F thesis / news | intact (no new headlines) | intact |
+
+**Decision:** SPGI `decision: rejected` (volume 0.28×; fourth volume-only rejection: 0.70×, 0.30×, 0.72×, 0.28×). JBL `decision: rejected` (volume 0.09×). Threshold not loosened. **Would-be fills (W52 learning, IEX 09:30–09:35 VWAP):** SPGI 5 sh @ 471.56, JBL 8 sh @ 297.59, for the weekly review to mark. Both stay on the watchlist for premarket 12/30 (C1 0/3, C2 one slot). Year-end tape remains very thin.
 
 ### 2026-12-29 11:07 UTC — PREMARKET — WATCHLIST REFRESH + QUEUE (Tue, not D3; C1 0/3, C2 7/8; SPGI rank 1 half size, JBL fallback)
 
