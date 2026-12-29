@@ -2578,3 +2578,9 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - No rule violations. halt_today reset to NO. Recap: issue #70.
 - Next session Mon 12/28 (full session, not D3 pending premarket's NFP-date check). C1 resets to 0/3; C2 7/8 (one slot). Watchlist carry: SPGI, JBL (GE parked while RTX is held — same theme). Watch: CL −3.01% (3.6% above S2).
 
+
+## 2026-12-29 midday (fired 17:32 UTC = 12:32 ET, Tue, not D3)
+- Equity $99,526.88, day −$36.47 (−0.04%) vs last_equity $99,563.35. D1 clear. Drawdown −0.94% from $100,475.28 peak; D5 clear.
+- S2: none (worst CL 95.255 −4.07%, 3.1% above 92.35 — position low, watch). S3: none (best CTAS +3.50%).
+- Stops: 7/7 GTC 10% trails live, qty = position (S1/S4 ✅). AVGO trail ratcheted to hwm 405.65 / stop 365.09; others unchanged.
+- No orders placed. No new entries (midday scope).
