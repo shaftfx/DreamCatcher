@@ -4,6 +4,7 @@
 
 ## Account
 
+- **Midday refresh (UTC):** 2026-12-30 17:32 (midday routine, 12:32 ET **Wed, not D3; FOMC minutes 14:00 ET**; Alpaca clock open, closes 16:00). Equity $99,437.03 (day −$111.21 / −0.11% vs last_equity $99,548.24; D1 clear, cap −$1,990.96). Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,427.09 (16.5% deployed). Drawdown −1.03% from the $100,475.28 peak (D5 clear, kill line $90,427.75). **No S2 cuts, no S3 tightens** (worst CL 94.61 −4.72%, 2.4% above S2 92.35 — new position low, watch; best CTAS 230.15 +3.45%). No fills today (0 entries at open); all 7 GTC 10% trails live (status `new`, qty = position; **DHR ratcheted to hwm 240.71 / stop 216.64**, others unchanged) — S1/S4 ✅. Flags all NO. No orders placed.
 - **Premarket refresh (UTC):** 2026-12-30 11:07 (premarket routine, 06:07 ET **Wed, not D3; FOMC minutes 14:00 ET**; Alpaca clock `is_open: false`, opens 09:30, closes 16:00). Pre-open equity $99,557.10 (last_equity $99,548.24; +$8.86 on overnight marks). Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,547.16 (16.6% deployed). Peak unchanged $100,475.28; drawdown −0.91% (D5 clear, kill line $90,427.75). No fills or order changes since EOD 12/29; all 7 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Unrealized +$53.93. C1 0/3, C2 7/8 (one slot). Overnight flat/green (SPY 736.45 +0.02%, QQQ +0.22%, SMH +0.92%). Queue: SPGI rank 1 (half, 5 sh), JBL fallback.
 - **EOD (UTC):** 2026-12-29 21:16 (EOD routine, 16:16 ET **Tue, not D3**; Alpaca clock `is_open: false`, next open Wed 12/30 09:30, closes 16:00). Close equity $99,547.78 (day −$15.57 / −0.02% vs last_equity $99,563.35; D1 clear, cap −$1,991.27) vs SPY −0.31% (SIP 738.58 → 736.27; IEX 738.63 → 736.21) / QQQ −0.58% (SIP 678.67 → 674.72) → **+0.30% excess** (83% cash + CTAS/DHR/LIN green on a second soft down day). Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,537.84 (16.6% deployed). No new peak. Drawdown −0.92% from the $100,475.28 peak (D5 clear, kill line $90,427.75). WTD +0.04% vs the $99,509.18 Thu 12/24 close (D4 clear). 0 fills today (open rejected SPGI 0.28× / JBL 0.09× on the volume gate). 7/7 GTC 10% trails live (**CTAS ratcheted to hwm 231.99 / stop 208.79**; AVGO hwm 405.65 / stop 365.09 from midday; others unchanged). C1 0/3, C2 7/8. Unrealized +$44.61. Flags all NO.
 - **Midday refresh (UTC):** 2026-12-29 17:32 (midday routine, 12:32 ET **Tue, not D3**; Alpaca clock open, closes 16:00). Equity $99,526.88 (day −$36.47 / −0.04% vs last_equity $99,563.35; D1 clear, cap −$1,991.27). Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,516.94 (16.6% deployed). Drawdown −0.94% from the $100,475.28 peak (D5 clear, kill line $90,427.75). **No S2 cuts, no S3 tightens** (worst CL 95.255 −4.07%, 3.1% above S2 92.35; best CTAS 230.27 +3.50%). No fills today; all 7 GTC 10% trails live (status `new`, qty = position; **AVGO ratcheted to hwm 405.65 / stop 365.09**, others unchanged) — S1/S4 ✅. Flags all NO. No orders placed.
@@ -114,7 +115,7 @@
 
 ## Flags
 
-- `halt_today: NO` (reset by EOD 2026-12-29; day −0.02%, D1 clear. Prior: midday 12/29: day −0.04%, D1 clear. reset by EOD 2026-12-28; day +0.05%, D1 clear. Prior: midday 12/28: day +0.06%, D1 clear. reset by EOD 2026-12-25, Christmas, no session, D1 clear. Prior: reset by EOD 2026-12-24; day +0.11%, D1 clear. Prior: reset by EOD 2026-12-23; day +0.10%, D1 clear; midday 12/24: day +0.12%, D1 clear)
+- `halt_today: NO` (midday 12/30: day −0.11%, D1 clear. reset by EOD 2026-12-29; day −0.02%, D1 clear. Prior: midday 12/29: day −0.04%, D1 clear. reset by EOD 2026-12-28; day +0.05%, D1 clear. Prior: midday 12/28: day +0.06%, D1 clear. reset by EOD 2026-12-25, Christmas, no session, D1 clear. Prior: reset by EOD 2026-12-24; day +0.11%, D1 clear. Prior: reset by EOD 2026-12-23; day +0.10%, D1 clear; midday 12/24: day +0.12%, D1 clear)
 - `halt_until_human: NO`
 - `weekly_defensive: NO` (EOD 12/29: WTD +0.04% vs Thu 12/24 close $99,509.18 > −5%, D4 clear. EOD 12/28: WTD +0.05% vs Thu 12/24 close $99,509.18 > −5%, D4 clear. EOD 12/25 (Christmas, no session): unchanged; week of 12/21 closed +0.22% vs Fri 12/18 close at the Thu 12/24 close. EOD 12/24 (Thu, last session of the week; Fri 12/25 holiday): week +0.22% vs prior Fri close $99,286.45 > −5%; week of 12/28 measures vs the $99,509.18 Thu 12/24 close. EOD 12/23: WTD +0.12% vs prior Fri close $99,286.45 > −5%. EOD 12/22: WTD +0.01% vs prior Fri close $99,286.45 > −5%. EOD 12/21: WTD +0.04% vs prior Fri close $99,286.45 > −5%. EOD 12/18 (Fri, week closed): week −0.27% vs prior Fri close $99,553.26 > −5%; week of 12/21 measures vs the $99,286.45 Fri 12/18 close. EOD 12/17: WTD −0.28% vs prior Fri close $99,553.26 > −5%. EOD 12/16: WTD −0.43% vs prior Fri close $99,553.26 > −5%. EOD 12/15: WTD −0.36% vs prior Fri close $99,553.26 > −5%. EOD 12/14: WTD −0.14% vs prior Fri close $99,553.26 > −5%. Prior: EOD 12/11: week −0.51% vs prior Fri close $100,067.27 > −5%; week of 12/14 starts fresh vs the $99,553.26 Fri close)
 
@@ -122,7 +123,7 @@
 
 | Ticker | Qty | Entry | Entry date | Cost | Stop (trail 10%) | Target (2R) | Risk $ at stop | Thesis |
 |---|---|---|---|---|---|---|---|---|
-| DHR | 10 | 236.01 | 2026-10-30 | 2,360.10 | 216.38 (hwm 240.42) | 283.21 | 205 | Q3 beat+raise, life-sciences recovery (half size, F+T) |
+| DHR | 10 | 236.01 | 2026-10-30 | 2,360.10 | 216.64 (hwm 240.71) | 283.21 | 194 | Q3 beat+raise, life-sciences recovery (half size, F+T) |
 | KO | 26 | 94.76 | 2026-11-02 | 2,463.83 | 90.50 (hwm 100.56) | 113.72 | 140 | Q3 beat, comparable EPS growth guide raised ≥11% (half size, F+T) |
 | CTAS | 11 | 222.48 | 2026-11-09 | 2,447.28 | 208.79 (hwm 231.99) | 266.98 | 151 | Q1 FY27 beat, FY27 guide raised; **Q2 FY27 beat + FY27 raised again 12/17** (rev $12.24–12.30B, adj EPS $5.55–5.61); FTC/UniFirst decision is a binary risk (half size, F+T) |
 | LIN | 4 | 514.29 | 2026-11-09 | 2,057.16 | 480.55 (hwm 533.94) | 617.15 | 135 | Q3 adj EPS +9%, FY26 guide raised to $17.82–17.92; materials diversifier (half size, F+T) |
@@ -131,6 +132,20 @@
 | RTX | 11 | 209.58 | 2026-12-24 | 2,305.38 | 191.97 (hwm 213.30) | 251.50 | 194 | Aerospace/defense, F+T (taken as fallback for GE slot after GE failed the volume gate); same theme as GE, so never hold both (half size, F+T) |
 
 Open positions: **7/8 (C2 one slot open)** — **RTX 11 @ 209.58 opened 12/24 (open routine); C1 2/3 for week of 12/21.** — **AVGO 6 @ 396.16 opened 12/21 (open routine).** — **NOC (4 @ 535.04, −$20.09) stopped out on its 10% trail at 20:22:36 UTC 12/16 (stop 536.42, hwm 596.02 = +10.4%): the dead-zone case, round-tripped a +$224 open gain.** **WMT (19 @ 119.63, −$148.78) stopped out on its 10% trail at 14:35:40 UTC 12/16, 40 s after the open.** TGT (13 @ 162.50, −$31.02) stopped out on its 10% trail at 14:39 UTC 12/14, 4 min after the open routine checked. **New entries this week (C1): 1/3** (week of 12/21: AVGO Mon 12/21; week of 12/14 closed 0/3; week of 12/7 closed 0/3; prior week 11/30 also 0; last week's 3 were WMT, TGT on Mon 11/23 and CL on Wed 11/25). All 7 GTC 10% trailing stops verified live on Alpaca at 17:32 UTC 12/14 (midday; status `new`, qty = position, stops/hwm match the table) (S1/S4 ✅). MMM (14 @ 177.08, −$12.19) stopped out on its 10% trail at 17:06 UTC 11/19. ELV and MRK stopped out 11/18. "Risk $ at stop" = (entry − current trail) × qty.
+
+### Midday snapshot (2026-12-30 17:32 UTC, 12:32 ET, Alpaca marks)
+
+| Ticker | Mark | Value | Unrealized P&L | % from entry | S2 (−7%) | Alpaca trail stop (hwm) |
+|---|---|---|---|---|---|---|
+| DHR | 238.91 | $2,389.10 | +$29.00 | +1.23% | 219.49 | 216.64 (240.71) |
+| KO | 94.16 | $2,448.16 | −$15.67 | −0.64% | 88.13 | 90.50 (100.56) |
+| CTAS | 230.15 | $2,531.65 | +$84.37 | +3.45% | 206.91 | 208.79 (231.99) |
+| LIN | 507.38 | $2,029.52 | −$27.64 | −1.34% | 478.29 | 480.55 (533.94) |
+| CL | 94.61 | $2,365.25 | −$117.25 | −4.72% | 92.35 | 90.45 (100.50) |
+| AVGO | 395.86 | $2,375.16 | −$1.82 | −0.08% | 368.43 | 365.09 (405.65) |
+| RTX | 208.045 | $2,288.50 | −$16.89 | −0.73% | 194.91 | 191.97 (213.30) |
+
+Total unrealized −$65.89. Nothing at S2/S3. CL closest to S2 (2.4% above 92.35).
 
 ### Premarket snapshot (2026-12-30 11:07 UTC, 06:07 ET, Alpaca pre-open marks)
 
