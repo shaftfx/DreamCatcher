@@ -4,6 +4,7 @@
 
 ## Account
 
+- **Premarket refresh (UTC):** 2026-12-30 11:07 (premarket routine, 06:07 ET **Wed, not D3; FOMC minutes 14:00 ET**; Alpaca clock `is_open: false`, opens 09:30, closes 16:00). Pre-open equity $99,557.10 (last_equity $99,548.24; +$8.86 on overnight marks). Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,547.16 (16.6% deployed). Peak unchanged $100,475.28; drawdown −0.91% (D5 clear, kill line $90,427.75). No fills or order changes since EOD 12/29; all 7 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). Unrealized +$53.93. C1 0/3, C2 7/8 (one slot). Overnight flat/green (SPY 736.45 +0.02%, QQQ +0.22%, SMH +0.92%). Queue: SPGI rank 1 (half, 5 sh), JBL fallback.
 - **EOD (UTC):** 2026-12-29 21:16 (EOD routine, 16:16 ET **Tue, not D3**; Alpaca clock `is_open: false`, next open Wed 12/30 09:30, closes 16:00). Close equity $99,547.78 (day −$15.57 / −0.02% vs last_equity $99,563.35; D1 clear, cap −$1,991.27) vs SPY −0.31% (SIP 738.58 → 736.27; IEX 738.63 → 736.21) / QQQ −0.58% (SIP 678.67 → 674.72) → **+0.30% excess** (83% cash + CTAS/DHR/LIN green on a second soft down day). Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,537.84 (16.6% deployed). No new peak. Drawdown −0.92% from the $100,475.28 peak (D5 clear, kill line $90,427.75). WTD +0.04% vs the $99,509.18 Thu 12/24 close (D4 clear). 0 fills today (open rejected SPGI 0.28× / JBL 0.09× on the volume gate). 7/7 GTC 10% trails live (**CTAS ratcheted to hwm 231.99 / stop 208.79**; AVGO hwm 405.65 / stop 365.09 from midday; others unchanged). C1 0/3, C2 7/8. Unrealized +$44.61. Flags all NO.
 - **Midday refresh (UTC):** 2026-12-29 17:32 (midday routine, 12:32 ET **Tue, not D3**; Alpaca clock open, closes 16:00). Equity $99,526.88 (day −$36.47 / −0.04% vs last_equity $99,563.35; D1 clear, cap −$1,991.27). Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,516.94 (16.6% deployed). Drawdown −0.94% from the $100,475.28 peak (D5 clear, kill line $90,427.75). **No S2 cuts, no S3 tightens** (worst CL 95.255 −4.07%, 3.1% above S2 92.35; best CTAS 230.27 +3.50%). No fills today; all 7 GTC 10% trails live (status `new`, qty = position; **AVGO ratcheted to hwm 405.65 / stop 365.09**, others unchanged) — S1/S4 ✅. Flags all NO. No orders placed.
 - **Open refresh (UTC):** 2026-12-29 14:36 (open routine, 09:35 ET **Tue, not D3**; Alpaca clock open, closes 16:00). **0 entries: SPGI (0.28×) and JBL fallback (0.09×) rejected on the 1.0× volume gate** (every other gate passed). halt_today/halt_until_human/weekly_defensive all NO. Equity $99,514.44 (day −$48.91 / −0.05% vs last_equity $99,563.35; D1 clear). Cash $83,009.94 = BP, multiplier 1 ✅; LMV $16,504.50 (16.6% deployed). Drawdown −0.96% from the $100,475.28 peak (D5 clear, kill line $90,427.75). No fills; all 7 GTC 10% trails live (status `new`, qty = position, stops/hwm unchanged). C1 0/3, C2 7/8. Marks 14:36 UTC: CTAS 229.05 (+2.95%), AVGO 403.01 (+1.73%), DHR 238.77 (+1.17%), RTX 209.13 (−0.22%), KO 94.38 (−0.40%), LIN 511.82 (−0.48%), CL 95.11 (−4.22%, 3.0% above S2 92.35). No orders placed.
@@ -130,6 +131,20 @@
 | RTX | 11 | 209.58 | 2026-12-24 | 2,305.38 | 191.97 (hwm 213.30) | 251.50 | 194 | Aerospace/defense, F+T (taken as fallback for GE slot after GE failed the volume gate); same theme as GE, so never hold both (half size, F+T) |
 
 Open positions: **7/8 (C2 one slot open)** — **RTX 11 @ 209.58 opened 12/24 (open routine); C1 2/3 for week of 12/21.** — **AVGO 6 @ 396.16 opened 12/21 (open routine).** — **NOC (4 @ 535.04, −$20.09) stopped out on its 10% trail at 20:22:36 UTC 12/16 (stop 536.42, hwm 596.02 = +10.4%): the dead-zone case, round-tripped a +$224 open gain.** **WMT (19 @ 119.63, −$148.78) stopped out on its 10% trail at 14:35:40 UTC 12/16, 40 s after the open.** TGT (13 @ 162.50, −$31.02) stopped out on its 10% trail at 14:39 UTC 12/14, 4 min after the open routine checked. **New entries this week (C1): 1/3** (week of 12/21: AVGO Mon 12/21; week of 12/14 closed 0/3; week of 12/7 closed 0/3; prior week 11/30 also 0; last week's 3 were WMT, TGT on Mon 11/23 and CL on Wed 11/25). All 7 GTC 10% trailing stops verified live on Alpaca at 17:32 UTC 12/14 (midday; status `new`, qty = position, stops/hwm match the table) (S1/S4 ✅). MMM (14 @ 177.08, −$12.19) stopped out on its 10% trail at 17:06 UTC 11/19. ELV and MRK stopped out 11/18. "Risk $ at stop" = (entry − current trail) × qty.
+
+### Premarket snapshot (2026-12-30 11:07 UTC, 06:07 ET, Alpaca pre-open marks)
+
+| Ticker | Mark | Value | Unrealized P&L | % from entry | S2 (−7%) | Alpaca trail stop (hwm) | Cal. days held |
+|---|---|---|---|---|---|---|---|
+| DHR | 239.68 | $2,396.80 | +$36.70 | +1.55% | 219.49 | 216.38 (240.42) | 61 |
+| KO | 94.42 | $2,454.92 | −$8.91 | −0.36% | 88.13 | 90.50 (100.56) | 58 |
+| CTAS | 231.82 | $2,550.02 | +$102.74 | +4.20% | 206.91 | 208.79 (231.99) | 51 |
+| LIN | 512.52 | $2,050.08 | −$7.08 | −0.34% | 478.29 | 480.55 (533.94) | 51 |
+| CL | 95.68 | $2,392.00 | −$90.50 | −3.65% | 92.35 | 90.45 (100.50) | 35 |
+| AVGO | 402.30 | $2,413.80 | +$36.82 | +1.55% | 368.43 | 365.09 (405.65) | 9 |
+| RTX | 208.14 | $2,289.54 | −$15.84 | −0.69% | 194.91 | 191.97 (213.30) | 6 |
+
+Total unrealized +$53.93. Nothing at S2/S3; closest to S2 is CL, 3.6% above. News: Argus raised CTAS PT to $255; Raytheon contract up to $137.4M (immaterial). No thesis breaks. Exit #5 (flat ±3%, 30+ days) still reads on DHR, KO, LIN; W52 proposed rule not adopted, so no action.
 
 ### EOD snapshot (2026-12-29 close)
 
