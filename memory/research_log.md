@@ -2667,3 +2667,9 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - S2: none (worst CL 93.845 −5.49%, 1.6% above 92.35 — closest yet, watch). S3: none (best CTAS +1.43%).
 - Stops: 7/7 GTC 10% trails live, qty = position (S1/S4 ✅); stops/hwm unchanged.
 - No orders placed. No new entries (midday scope).
+
+## 2026-12-31 EOD (fired 21:15 UTC = 16:15 ET, Thu New Year's Eve, not D3; last session of 2026)
+- Close equity $99,235.17, day −$156.90 (−0.16%) vs SPY −0.85% / QQQ −1.06% (SIP) → +0.69% excess (83.6% cash; book −0.94%). D1 clear. Drawdown −1.23%; D5 clear. Week (ends Thu, Fri 1/1 holiday) −0.28% vs $99,509.18 → D4 clear, weekly_defensive NO.
+- Trades: none. Open rejected SPGI/JBL (0.13× volume). Would-be fills marked to close: SPGI 5 @ 467.52 → 466.76 (−$3.80), JBL 8 @ 292.00 → 286.92 (−$40.64); the gate saved ~$44 today. 7/7 trails live, unchanged.
+- No rule violations. halt_today reset to NO. Recap: issue #77.
+- Next session Mon 1/4 (not D3; premarket to confirm December CPI date). C1 resets 0/3; C2 7/8. Watchlist carry: SPGI, JBL. Watch: CL −5.28% (1.9% above S2 92.35). Next D3: Fri 1/8 (NFP).
