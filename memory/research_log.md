@@ -2661,3 +2661,9 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - S2: none (worst CL 94.61 −4.72%, 2.4% above 92.35 — new position low, watch closely). S3: none (best CTAS +3.45%).
 - Stops: 7/7 GTC 10% trails live, qty = position (S1/S4 ✅). DHR trail ratcheted to hwm 240.71 / stop 216.64; others unchanged.
 - No orders placed. No new entries (midday scope).
+
+## 2026-12-31 midday (fired 17:32 UTC = 12:32 ET, Thu New Year's Eve, not D3)
+- Equity $99,205.04, day −$187.03 (−0.19%) vs last_equity $99,392.07. D1 clear. Drawdown −1.26% from $100,475.28 peak; D5 clear.
+- S2: none (worst CL 93.845 −5.49%, 1.6% above 92.35 — closest yet, watch). S3: none (best CTAS +1.43%).
+- Stops: 7/7 GTC 10% trails live, qty = position (S1/S4 ✅); stops/hwm unchanged.
+- No orders placed. No new entries (midday scope).
