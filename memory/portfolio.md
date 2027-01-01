@@ -2180,6 +2180,15 @@ Total unrealized −$119.62. Deployed $6,861.03 (6.9% of equity). Open risk to s
 - Excess vs SPY: +0.42%
 - D4 weekly loss check: −0.12% > −5% → `weekly_defensive: NO`
 
+## Week closed 2026-W53 (Thu 12/24 close → Thu 12/31 close; Fri 1/1 holiday) — weekly review
+
+- Week return: −0.29% ($99,518.39 → $99,232.97, Alpaca official; EOD-logged $99,509.18 → $99,235.17 = −0.28%)
+- SPY week return: −2.27% (740.23 → 723.41, SIP); QQQ −2.69%
+- Excess vs SPY: +1.98% (grade B; ≈ +1.9 pts cash, book −1.73% with 7 of 7 red ≈ +0.1 pt; see `memory/weekly_review.md`)
+- Realized this week: $0 (no exits). Entries: 0 (SPGI/JBL rejected on the volume gate all four sessions; 12/30 readings 0.99× / 0.00× found only on branch PR #75). Drawdown low $99,184.38 (Thu 12/31 17:45 UTC, −0.34% vs week start, −1.28% from peak)
+- D4 weekly loss check: −0.29% > −5% → `weekly_defensive: NO`
+- Week starting Mon 1/4: C1 resets to 0/3; C2 7/8. D4 measures vs $99,232.97 (Alpaca official 12/31 close). Fri 1/8 NFP = D3. Since inception −0.77% vs SPY −4.79% (+4.03%)
+
 ## Week closed 2026-W52 (Fri 12/18 close → Thu 12/24 close; Fri 12/25 holiday) — weekly review
 
 - Week return: +0.23% ($99,286.45 → $99,518.39; Alpaca re-marked the 12/18 close to $99,277.89 → +0.24%)

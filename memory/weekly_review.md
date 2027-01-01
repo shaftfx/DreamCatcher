@@ -2,101 +2,93 @@
 
 Overwritten by the Friday weekly routine each week. Prior reviews live in git history.
 
-## Week of 2026-12-21 → 2026-12-24 (2026-W52, Christmas: 4 sessions, Thu 13:00 ET early close, Fri 12/25 closed; no D3 day)
+## Week of 2026-12-28 → 2026-12-31 (2026-W53, New Year: 4 full sessions, Fri 1/1 closed; no D3 day)
 
-_Written 2026-12-25 ~22:10 UTC by the weekly routine (market closed, Christmas). Recap issue #72. Checked against Alpaca this run: account, positions, open orders (7 GTC 10% trails `new`), all orders since 12/19 (2 entry fills, 0 exits), 1W 15-min and 1M daily portfolio history, IEX daily bars for SPY/QQQ, the 7 holdings, the 3 W51 exits and the watchlist. Open issues/PRs re-read: no user comment on any (issue #66, the W51 review, included)._
+_Written 2027-01-01 ~22:10 UTC by the weekly routine (market closed, New Year's Day). Recap issue #79. Checked against Alpaca this run: account, positions, open orders (7 GTC 10% trails `new`, qty = position), orders since 12/25 (none), 1W 15-min and 1M daily portfolio history, SIP daily bars 12/22–12/31 for SPY/QQQ, the 7 holdings, the 3 W51 exits and the watchlist. GitHub: no user comment on any issue since 12/24 (W52 review #72 included). New draft PR #75 found (see What didn't)._
 
 ### Performance
-- Starting equity: $99,286.45 (Fri 12/18 close as logged by EOD; Alpaca has since re-marked it to $99,277.89)
-- Ending equity: $99,518.39 (Thu 12/24 close, Alpaca official marks; EOD logged $99,509.18 before the re-mark)
-- Week return: **+0.23%** (+$231.94)
-- SPY week return: **+1.76%** (727.31 → 740.08, IEX). QQQ +0.44% (677.80 → 680.77)
-- **Excess vs SPY: −1.52%**
-- Drawdown low (15-min): $99,229.95 at 17:15 UTC Mon 12/21 = **−0.06%** vs the week start, **−1.24%** from the $100,475.28 peak. D5 kill line $90,427.75; D1/D4 never close.
-- Daily excess: Mon −0.53 (SPY +0.58%), Tue **+0.37** (SPY −0.40%, MATCH Act semis selloff), Wed −0.70 (SPY +0.80%), Thu −0.64 (SPY +0.76%). The same pattern as W51: the account beat SPY only on the down day.
-- Since inception (10/23 close $100,000): account **−0.48%** vs SPY −2.60% (759.83 → 740.08) → **+2.12% excess**, down from +3.57% a week ago and +6.72% two weeks ago.
+- Starting equity: **$99,518.39** (Thu 12/24 close, Alpaca official; EOD logged $99,509.18 before the re-mark)
+- Ending equity: **$99,232.97** (Thu 12/31 close, Alpaca official; EOD logged $99,235.17)
+- Week return: **−0.29%** (−$285.42)
+- SPY week return: **−2.27%** (740.23 → 723.41, SIP). QQQ −2.69% (680.84 → 662.52)
+- **Excess vs SPY: +1.98%**
+- Drawdown low (15-min): **$99,184.38** at 17:45 UTC Thu 12/31 = **−0.34%** vs the week start, **−1.28%** from the $100,475.28 peak. Week high $99,593.43 (Mon 12/28 18:45 UTC). D5 kill line $90,427.75; D1/D4 never close.
+- Daily (account vs SPY): Mon +0.05% vs −0.22%, Tue −0.02% vs −0.31%, Wed −0.16% vs −0.90%, Thu −0.16% vs −0.85%. Beat SPY all four sessions, because SPY fell all four.
+- Since inception (10/30 base $100,000): account **−0.77%** vs SPY **−4.79%** (759.83 → 723.41) → **+4.03% excess**, up from +2.12% a week ago.
 
-**Attribution.** Deployment rose from 11.7% to 16.6% with two half-size entries. Nothing was sold.
-- **Cash:** ≈ 85% average cash × SPY +1.76% ≈ **−1.5 pts**. All of the lag.
-- **The 5 carried names:** $11,594.13 at the 12/18 marks → +$198.86 = **+1.72%** vs SPY +1.76%. For the first time in an up week the book roughly matched SPY. All five rose: DHR +$63, LIN +$50, CTAS +$42, CL +$28, KO +$15.
-- **New entries:** AVGO +$13.30 (+0.56%), RTX +$19.80 (+0.86%). Together +$33.
-- **W51 exits, marked again:** at Thursday's close NOC was 582.08 (+8.8% above its 535.04 exit, ≈ $188 on 4 sh), WMT 124.69 (+4.2%, ≈ $96), TGT 158.00 (−2.8%, the exit saved ≈ $59). Net ≈ **$225** above the exit prices. The trail exits sold near the low of the V a second week running.
+**Attribution.** Nothing was bought or sold. Deployment stayed at ≈ 16.5%.
+- **Cash:** ≈ 83.4% × SPY −2.27% ≈ **+1.9 pts**. Almost all of the excess.
+- **The book (7 names):** $16,508.45 → $16,223.03 = **−1.73%** vs SPY −2.27% → 0.76× downside capture, ≈ +0.09 pts at the account level. **7 of 7 red**: DHR −1.32%, KO −0.88%, CTAS −1.17%, LIN −1.80%, CL −2.34%, AVGO −2.89%, RTX −1.76%.
+- **W51 exits, marked again (12/31 close vs exit):** NOC 586.22 (+9.6% over the 535.04 exit, ≈ +$205 on 4 sh), WMT 123.21 (+3.0%, ≈ +$68), TGT 156.95 (−3.4%, the exit saved ≈ $72). Net ≈ **$201** above the exit prices.
 
 ### Trades
-- Entries: **2** (C1 2/3): **AVGO** 6 @ 396.16 Mon 12/21, **RTX** 11 @ 209.58 Thu 12/24. Both half size (≈ 2.4% of equity), F+T, 10% trail set and verified at fill (S1/S4 ✅).
+- Entries: **0** (C1 0/3). SPGI (rank 1) and JBL (fallback) queued all four sessions and were rejected on the volume gate every time: 12/28 0.72× / 0.28×, **12/30 0.99×** / 0.00×, 12/29 0.28× / 0.09×, 12/31 0.13× / 0.13×.
 - Exits: **0**
-- Wins / Losses: **0 / 0** this week (no closed trades)
+- Wins / Losses: **0 / 0** this week
 - Avg R per closed: **n/a**
-- Best: none closed. Best open: RTX +$19.80 (+0.09R on $230.54 risk), AVGO +$13.30 (+0.06R)
-- Worst: none closed. Worst open: CL −$74.75 (−0.30R)
-- **Inception tally unchanged: 6 closed, 0 wins / 6 losses, realized −$496.45, avg −0.36R.** No position has reached its +20% target or the +15% S3 tightening.
-- **Volume-gate rejections (open routine):** 8 across 3 sessions. 12/22 GE 0.65×, RTX 0.26×; 12/23 GE 0.81×, SPGI 0.70×, RTX 0.69×; 12/24 GE 0.80×, SPGI 0.30×, JBL 0.22×. RTX, the fallback, passed on 12/24 at 1.37× on the half day.
+- Best: none closed. Best open: KO −$21.58 on the week (the smallest loser; −$39.59 / −0.28R overall)
+- Worst: none closed. Worst open: AVGO −$69.18 on the week (−2.89%); CL −$56.25 on the week and now −$131.00 overall (−0.59R on its $221 trail risk), the book's biggest loser
+- **Inception tally unchanged: 6 closed, 0 W / 6 L, realized −$496.45, avg −0.36R.** No position has reached +20% or the +15% S3 tightening.
 
-### Open positions (12/24 close, Alpaca official marks)
-| Ticker | Qty | Cost | Current | Unrl % | Days (trading / cal) | Trail stop (hwm) | Trail vs entry | Cushion to trail |
+**Volume-gate shadow (W52 proposal, first read).** The 12/31 open logged would-be fills: SPGI 5 sh @ 467.52 → 466.76 close = **−$3.80**; JBL 8 sh @ 292.00 → 286.92 = **−$40.64**. Measured from the 12/24 close (the first rejection this week), SPGI −0.72% (≈ −$17 on 5 sh) and JBL −4.66% (≈ −$112 on 8 sh). In a −2.3% SPY week the gate saved money. Four sessions aren't evidence either way.
+
+**Stack-gate shadow (W51 log, re-marked).** SPGI 453.98 → 466.76 (+2.8%), JBL 298.54 → 286.92 (−3.9%), MU 859.81 → 680.03 (**−20.9%**). Net still strongly in the gate's favour, almost all through MU. No new stack-only names were logged this week.
+
+### Open positions (12/31 close, Alpaca official marks)
+| Ticker | Qty | Cost | Current | Unrl % | Days (cal) | Trail stop (hwm) | Trail vs entry | Cushion to trail |
 |---|---|---|---|---|---|---|---|---|
-| DHR | 10 | 236.01 | 239.49 | +1.47% | 38 / 56 | 216.38 (240.42) | −8.3% | 9.6% |
-| KO | 26 | 94.76 | 94.07 | −0.73% | 37 / 53 | 90.50 (100.56) | −4.5% | 3.8% |
-| CTAS | 11 | 222.48 | 228.32 | +2.63% | 32 / 46 | 207.42 (230.47) | −6.8% | 9.2% |
-| LIN | 4 | 514.29 | 508.25 | −1.17% | 32 / 46 | 480.55 (533.94) | −6.6% | 5.5% |
-| CL | 25 | 99.30 | 96.31 | −3.01% | 20 / 30 | 90.45 (100.50) | −8.9% | 6.1% (S2 92.35 is 4.1% away) |
-| AVGO | 6 | 396.16 | 398.38 | +0.56% | 4 / 4 | 361.06 (401.18) | −8.9% | 9.4% |
-| RTX | 11 | 209.58 | 211.38 | +0.86% | 1 / 1 | 190.39 (211.54) | −9.2% | 9.9% |
+| DHR | 10 | 236.01 | 236.33 | +0.14% | 63 | 216.64 (240.71) | −8.2% | 8.3% |
+| KO | 26 | 94.76 | 93.24 | −1.61% | 60 | 90.50 (100.56) | −4.5% | 2.9% |
+| CTAS | 11 | 222.48 | 225.65 | +1.43% | 53 | 208.79 (231.99) | −6.2% | 7.5% |
+| LIN | 4 | 514.29 | 499.12 | −2.95% | 53 | 480.55 (533.94) | −6.6% | 3.7% |
+| CL | 25 | 99.30 | 94.06 | −5.28% | 37 | 90.45 (100.50) | −8.9% | 3.8% (**S2 92.35 is 1.8% away**) |
+| AVGO | 6 | 396.16 | 386.85 | −2.35% | 11 | 365.09 (405.65) | −7.8% | 5.6% |
+| RTX | 11 | 209.58 | 207.66 | −0.92% | 8 | 191.97 (213.30) | −8.4% | 7.6% |
 
-- **7/8, one C2 slot open.** Market value $16,508.45 (16.6%), cash $83,009.94 (83.4%) = buying power, multiplier 1. Unrealized +$35.22. Risk from close to trail ≈ $1,270 (1.3% of equity).
-- All 7 GTC 10% trailing stops re-verified live on Alpaca this run (status `new`, qty = position, stops/hwm as tabled).
-- Nothing near S2 or S3. The nearest risk is KO, 3.8% above its trail.
+- **7/8, one C2 slot open.** Market value $16,223.03 (16.3%), cash $83,009.94 (83.7%) = buying power, multiplier 1. Unrealized −$270.20. Risk from close to trail ≈ $922 (0.9% of equity).
+- All 7 GTC 10% trailing stops re-verified live on Alpaca this run (status `new`, qty = position, stops/hwm as tabled). S1/S4 ✅.
 
 ### Step 4: closed trades and thesis check
-- **No closed trades this week.** The three W51 exits were re-marked above; NOC and WMT both kept rising after their trails filled, TGT kept falling.
-- **AVGO (entered Mon):** on thesis (Q4 FY26 rev +97%, Q1 FY27 guide ≈ $38.7B). It took the MATCH Act hit Tue (−2.7%) and recovered by Wed. JPMorgan named it a top 2027 semis pick (12/24). The OpenAI financing guarantee noted at entry is still the main credit-type risk. Entry framework held: it diversified away from staples and supplied the beta the W48/W51 reviews said was missing.
-- **RTX (entered Thu):** on thesis, +0.86% on day 1. It was the fallback for GE, which was ranked higher but failed the volume gate three times (GE +3.1% from the 12/21 close to 360.17; RTX +2.9% over the same window, so the swap cost almost nothing this time).
-- **DHR:** +2.7% on the week, +1.47% overall, day 56. Back in the ±3% band, with no catalyst until Q4 earnings in late January.
-- **KO:** day 53, −0.73%. Inside the band. Trail 3.8% below, the closest in the book.
-- **CTAS:** day 46, +2.63%. On thesis (Q2 FY27 beat + raise on 12/17). The FTC/UniFirst binary is still undated.
-- **LIN:** +2.5% on the week, back inside the band at −1.17%.
-- **CL:** day 30 at −3.01%, just outside the band. On thesis by news; up four of four sessions this week.
-- **Stops creeping toward entry without progress:** none. DHR's trail ratcheted to 216.38 (hwm 240.42), still 8.3% under entry.
+- **No closed trades this week.**
+- **CL (the risk):** −5.28%, under its 50d (96.81), RSI ≈ 40. S2 at 92.35 is 1.8% below. No thesis news; the fall is the staples tape. Midday owns S2 on Mon 1/4; a −1.8% open takes it out.
+- **AVGO:** −2.89% on the week with SMH (now −8% under its 50d). The export-bill overhang resolved 12/28 (law). Still on thesis; the drawdown is sector beta.
+- **RTX:** −1.76%, on thesis (routine Navy/Raytheon contract awards only). GE, the name it replaced, fell −5.3% over the week (360.12 → 340.96), so the volume-gate swap worked out in RTX's favour.
+- **DHR / CTAS / KO / LIN:** all inside the ±3% band (DHR +0.14% day 63, KO −1.61% day 60, CTAS +1.43% day 53, LIN −2.95% day 53). On thesis by news; no progress. Q4 prints late January are the next catalysts (pre-earnings blackout begins mid-to-late Jan; premarket to confirm dates from 1/4).
+- **Stops creeping toward entry without progress:** none. KO's trail (90.50) is the closest to price, 2.9% under the close, 4.5% under entry.
 
-**Exit #5 counterfactual (running since W49):** closing KO at its 12/2 close (94.72) and DHR at its 11/30 close (228.98), vs holding to 12/24: KO −$16.9, DHR +$105.1 → holding is now **+$88.2 better**. W49 +$58, W50 −$80, W51 +$10, W52 +$88. Four weeks of noise around a small positive number. **Four names (DHR, KO, CTAS, LIN) are now inside the ±3% band past day 30, and CL reaches day 30 at −3.01%.** That's ≈ $9,400 (57% of the book) inside the band, ≈ $11,800 (71%) counting CL, in names that haven't moved in 30–56 days.
-
-**Shadow log (stack-gate cost, first read):** SPGI was blocked for four sessions and gained +2.8% (453.98 → 466.73) before its stack restored. JBL was blocked for one session and gained +1.4% (298.54 → 302.65). MU was blocked from 12/18 and is now 760.75, −11.5% from its 859.81 ref (−5.7% from the 12/21 ref). On equal half-size weights the gate saved money net, almost entirely through MU. That's three names; it isn't proof either way.
+**Exit #5 counterfactual (running since W49):** closing KO at its 12/2 close (94.72) and DHR at its 11/30 close (228.98) vs holding to 12/31: KO −$38.5, DHR +$73.5 → holding is **+$35.0 better** (W49 +$58, W50 −$80, W51 +$10, W52 +$88, **W53 +$35**). Still noise around a small positive number. **Four names ($9,265, 57% of the book) sit inside the band past day 50; none has moved in 53–63 days.**
 
 ### What worked
-- **Every rule held.** No D3 day this week. C1 2/3, C2 7/8 at most. P1/P3/P4 checked at both entries (≈ 2.4% of equity, ≈ $230–240 risk, targets at entry × 1.20). All trails were live all week and S4 never triggered. D1, D4 and D5 never came close.
-- **The carried book matched SPY on an up week** (+1.72% vs +1.76%) for the first time since W48, and all five names rose.
-- **Two entries in a thin holiday week, both diversifying.** AVGO (semis) and RTX (aerospace) cut the staples block from 2 of 5 names to 2 of 7 and added beta. Neither was chased: AVGO entered at RSI 68.5 after its print, RTX on its first day passing the volume gate.
-- **The shadow log, proposed in W51, was built and kept daily by premarket.** It gave this review its first measured read of the stack gate instead of an argument.
-- **Ops:** no new draft PR this week (the last was #63 on 12/17); every routine pushed to main.
+- **Every rule held.** No D3 day. C1 0/3, C2 7/8. No orders placed, so P/A rules weren't tested. All 7 trails live all week; S4 never triggered. D1, D4, D5 never close.
+- **Cash did its job on a down week**: +1.9 pts of protection as SPY fell four sessions straight. Inception excess back to +4.03%.
+- **The volume gate kept the book out of a falling tape.** SPGI/JBL would have been ≈ −$44 at the 12/31 fills and ≈ −$129 from the 12/24 close. The W52 would-be-fill log was implemented by the open routine on 12/31, so the gate now has a measurement.
+- **The book fell less than SPY** (−1.73% vs −2.27%), the first down week it has clearly done so since W47.
 
 ### What didn't
-- **Cash cost −1.5 pts again.** At 83–88% cash, a +1.76% SPY week can't be matched. The weekly excess is still about −0.85 × SPY's weekly return (W52: −1.52 on +1.76).
-- **The volume gate inverted the ranking.** GE (rank 1) was rejected three times. The fallback, RTX, got in on the half day. On thin holiday sessions the 6-minute relative-volume reading picks names by noise more than by quality. This week the cost was near zero (GE +3.1% vs RTX +2.9%), but nothing in the process guarantees that.
-- **Trail exits keep selling the low of the V.** NOC and WMT are ≈ $284 above their W51 exit prices. That's the 10% trail working as designed in a V. Since inception it has produced 0 wins in 6.
-- **Capital is stuck.** 57% of the book (71% with CL) has been flat for 30+ days. Exit #5 still has no owner; the counterfactual favours holding (+$88) but the opportunity cost is unmeasured.
-- **Still no user response** on any proposal (W45–W51) or to any issue. 15 draft PRs (#12 … #63) are still open.
+- **The volume gate's readings look like data problems, not signals.** JBL read **0.00×** on 12/30, and SPGI/JBL both read exactly **0.13×** on 12/31 with the 09:35 bar "still forming" at the 09:36 read. A partial bar in the numerator against a median of complete windows biases the ratio low. SPGI missed by 0.01× on 12/30. The gate isn't being loosened, but a reading it can't trust shouldn't count as a rejection.
+- **Ops regression: the 12/30 open routine pushed to a branch again** (draft PR #75, `claude/brave-shannon-4cb0kf`, "0 entries placed (SPGI 0.99x, JBL 0.00x)"). `main`'s research log has no 12/30 open entry, and every later routine wrote "12/30" with no number. Same failure as the W47 lesson. Open draft PRs are now 16.
+- **All 7 names red.** 0.76× capture isn't "defensive"; the book still gives SPY-like downside with less upside (W48/W51).
+- **Capital is still stuck**: 57% of the book flat for 53–63 days, no owner for exit #5.
+- **Still no user response** on any proposal (W45–W52) or any issue.
 
-### Self-grade: **D**
-The rubric says it directly: underperformed SPY with no rule violations = D. The account returned +0.23% while SPY returned +1.76% (−1.52% excess). Every rule was followed, so this isn't an F. The week was better than W51 in substance. The carried book matched SPY, both entries diversified the book and are green, and the shadow log turned a three-week argument into data. But the score is the score, and the lag came from the structural cash position (−1.5 pts) that the playbook can't fix by itself. Taken as a pair, W51+W52 lost about 4.9 pts to SPY in two up weeks. That's why the since-inception edge shrank from +6.72% to +2.12% in a fortnight.
-
-Running grades: W44 C, W45 B, W46 D, W47 B, W48 D, W49 C, W50 B, W51 D, **W52 D**. The grade still tracks the inverse of SPY's week.
+### Self-grade: **B**
+By the rubric's letter this is an A: +1.98% excess, every rule respected, learnings logged. I'm grading B, consistent with W45 (+2.76%) and W50 (+2.62%), which had the same shape. About +1.9 of the +1.98 pts came from 83% cash on a −2.27% SPY week. Selection added ≈ +0.1 pt: the book fell 1.73% with 7 of 7 red. No decision this week produced the score. The one real choice, holding to the volume gate, saved ≈ $44–129, but it rests on readings (0.00×, twin 0.13×) that look like measurement artifacts. The 12/30 open log also landed on a branch, not `main`. No rule was broken, so nothing worse than B applies. Running grades: W44 C, W45 B, W46 D, W47 B, W48 D, W49 C, W50 B, W51 D, W52 D, **W53 B**. The grade still tracks the inverse of SPY's week.
 
 ### Strategy adjustments proposed (PROPOSALS, not applied)
-1. **Decide what idle cash is for (W51, top priority).** At half size and C2 = 8 the book tops out near 20% deployed. The weekly excess behaves like ≈ −0.85 × SPY. Options: (a) judge the account on downside protection, (b) hold part of idle cash in SPY as a benchmark sleeve, (c) allow full-size (5%) entries when all three legs align. This is a mandate call for the user.
-2. **New: shadow-log volume-gate rejections, and decide the holiday baseline.** Have the open routine record a would-be fill (first 5-min VWAP) for every name rejected only by the 1.0× gate. Report its P&L weekly like the stack log. In W52 the gate rejected the rank-1 name three times and admitted the fallback. Options for the user: keep the gate as is, compare holiday sessions with holiday sessions, or drop the gate on scheduled early-close days.
-3. **Exit #5: give it an owner (carried since W48).** Four names are inside the band past day 30. A simple definition the midday routine can apply: "±3% from entry at the close on calendar day ≥ 30 with no catalyst within 15 trading days → close at the next open." The counterfactual so far (+$88 to hold) argues for a longer window (e.g. 45 days) rather than none.
-4. **Intermediate S3 (carried; 3 of 3 evidence).** 7% trail once the hwm is ≥ +9–10% over entry. W52 adds a related point: trail fills at the V low cost ≈ $284 on NOC and WMT this week alone.
-5. **Stack gate:** keep the shadow log running. First read (3 names): net positive for the gate, thanks to MU. Revisit after 10 logged names.
-6. **Carried:** close the 15 stale draft PRs (#12/#17/#21/#25/#28/#30/#37/#39/#42/#45/#47/#51/#53/#55/#63); DST-proof all crons with `CRON_TZ=America/New_York` before Sun 2027-03-14; regime-scaled deployment (W48); sector cap of 3 (W50).
+1. **Volume-gate measurement hygiene (new).** In `routines/open.md`: compare only completed 1-min bars (09:30–09:34 inclusive, read after 09:35:05), with the same bar count in today's window and in each of the 20 baseline windows. Treat 0.00× or missing bars as a **data failure**: re-read once at 09:40 over 09:30–09:39 before deciding. This doesn't loosen the 1.0× threshold; it fixes what the threshold is compared against.
+2. **Decide what idle cash is for (W51, top priority, carried).** W53 is the mirror of W51/W52: the same 83% cash gave +1.9 pts this week and cost −1.5 to −2.6 pts in the two before. Options: (a) judge on downside protection, (b) a SPY benchmark sleeve for part of the idle cash, (c) allow full-size (5%) entries when all three legs align. This is a mandate call.
+3. **Exit #5: give it an owner (carried since W48).** The W52 proposal stands, with the window at 45 days given the +$35 counterfactual: "±3% from entry at the close on calendar day ≥ 45 with no catalyst within 15 trading days → close at the next open." DHR/KO/CTAS/LIN would all qualify, but each has a Q4 print inside ~15–20 trading days, so under this rule they'd be held until their prints. That's the intended outcome.
+4. **Intermediate S3 (carried; 3 of 3 evidence).** 7% trail once the hwm is ≥ +9–10% over entry. NOC is now +9.6% above its 12/16 trail exit.
+5. **Carried:** close the 16 stale draft PRs (#12 … #63, **#75**; merge #75's research-log entry into `main` first or accept it as lost); DST-proof all crons with `CRON_TZ=America/New_York` before **Sun 2027-03-14** (10 weeks out); regime-scaled deployment (W48); sector cap of 3 (W50); keep both shadow logs running.
 
 ### Lessons added to learnings.md
-- [entry] On thin sessions the 6-minute relative-volume gate selects by noise: GE (rank 1) failed it three times and RTX (fallback) got in on the half day. Shadow-log volume-only rejections so the gate's cost can be measured the same way the stack gate's now is.
-- [exit] 57% of the book (71% with CL at −3.01%) is in names flat for 30+ days, and the exit #5 counterfactual has swung +58 / −80 / +10 / +88. P&L can't decide the rule. The cost to judge it by is capital tied up, so the definition should be about time and catalyst, not price.
+- [ops] A gate reading of 0.00× or two names reading an identical 0.13× is a data artifact, not a rejection. Measure the volume gate on completed bars only, with equal bar counts on both sides, and re-read once before rejecting on a reading that implies no trades.
+- [ops] The open routine's branch-only push came back (12/30, PR #75), six weeks after the W47 lesson. When a downstream routine finds a missing upstream log entry, it should check `origin/claude/*` branches and record the number, not write the date with a blank.
 
-### Notes for next week (2026-W53, New Year)
-- **Calendar (Alpaca `/calendar`):** Mon 12/28–Thu 12/31 full sessions; **Fri 1/1 closed**. **No D3 day.** FOMC minutes Wed 12/30 14:00 ET (not D3). Next D3: **Fri 1/8 December NFP** (confirm at the 1/4 premarket). C1 resets 0/3 Mon 12/28; C2 7/8 (one slot).
-- **Year-end:** the W53 weekly routine fires Fri 1/1 with the market closed, so the week will close at the Thu 12/31 close. Q4 earnings start mid-January; check each holding's pre-earnings blackout from the 1/4 premarket (RTX, DHR, CL likely late Jan).
-- **Holdings catalysts:** none scheduled. CTAS's FTC/UniFirst binary still undated.
-- **Risks to watch:** KO 3.8% above its trail (90.50). CL 4.1% above S2 (92.35).
-- **Watchlist priorities:** SPGI rank 1 (half size; every leg-3 check passes, rejected only on volume). JBL fallback (AI theme overlaps AVGO). GE parked while RTX is held. MU watch only (under its 50d). The watchlist is 4 names plus AVGO held, below the 8–15 target. Premarket should scan for adds once normal volume returns.
-- **Regime:** SPY 740.08, back just above its 50d (≈ 738.6) for the first time since mid-November. QQQ +1.2% over its 50d.
+### Notes for next week (2027-W01)
+- **Calendar (Alpaca `/calendar`):** Mon 1/4–Fri 1/8 full sessions. **Fri 1/8 December NFP 08:30 ET → D3** (BLS schedule). December CPI date unconfirmed (likely mid-Jan); confirm at the 1/4 premarket. Next FOMC decision Wed 1/27. C1 resets 0/3 Mon 1/4; C2 7/8 (one slot). D4 baseline $99,232.97 (Alpaca official 12/31 close; EOD logged $99,235.17).
+- **First full post-holiday session Mon 1/4.** The 20-session volume median is still full of holiday sessions, so the gate should be easier to clear. If SPGI or JBL still reads < 0.3× on a normal Monday, suspect the measurement (proposal 1).
+- **Q4 earnings start mid-January.** Check each holding's 5-trading-day blackout from the 1/4 premarket (DHR, RTX, CL, KO, LIN likely late Jan/early Feb; CTAS reports late March, FY Q3).
+- **Risks to watch:** **CL 1.8% above S2 (92.35)**; midday cuts it at ≤ 92.35. KO 2.9% above its trail (90.50). LIN 3.7% above its trail.
+- **Watchlist priorities:** SPGI rank 1 (half size 5 sh; Q4 print early Feb). JBL fallback, but it's now under its 8 EMA and SMH is −8% under its 50d; the AI overlap with AVGO argues against adding it while semis slide. GE parked (RTX held). MU off (−10.6% under its 50d). The watchlist is 3 names plus AVGO held, well below the 8–15 target. Premarket should scan for adds now that normal volume is back.
+- **Regime:** SPY 723.41, −1.7% under its 50d (735.76), RSI 47.5; QQQ −1.0% under its 50d; SMH −8.0% under. The W52 reclaim of the 50d failed within a week.

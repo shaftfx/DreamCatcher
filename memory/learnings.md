@@ -22,6 +22,12 @@ Perplexity returned a stale guidance number for $TSLA — used the actual SEC fi
 
 -->
 
+## 2027-01-01 [ops] — weekly W53
+A gate reading you can't trust shouldn't count as a rejection. In W53 the open routine's 1.0× volume gate read JBL at **0.00×** (12/30) and SPGI and JBL at an identical **0.13×** (12/31, read at 09:36 with the 09:35 bar "still forming"), and SPGI missed by 0.01× (0.99×) on 12/30. A partial bar in today's window against a median of complete baseline windows biases the ratio low, and 0.00× on a liquid name means missing data, not zero interest. Going forward: compare completed 1-min bars only, with equal bar counts on both sides, and on a 0.00× or missing-bar reading re-read once (e.g. 09:40 over 09:30–09:39) before deciding. This isn't loosening the threshold; it's making the input honest. (The gate happened to save ≈ $44 at the 12/31 would-be fills in a −2.3% SPY week, which is why this is easy to miss.)
+
+## 2027-01-01 [ops] — weekly W53
+The branch-only push came back. The 12/30 open routine committed to `claude/brave-shannon-4cb0kf` (draft PR #75: "SPGI 0.99x, JBL 0.00x"), not `main`, six weeks after the W47 lesson. Premarket, midday and EOD then each carried "12/30" with a blank where the number should be. When a routine finds an upstream routine's log entry missing from `main`, it should check `origin/claude/*` (or open PRs) for it and copy the number in, not write the date with a blank. Then say in the recap that a push missed `main`.
+
 ## 2026-12-25 [entry] — weekly W52
 On thin sessions the 6-minute relative-volume gate selects by noise, not by rank. In the Christmas week it rejected 8 queued names across 3 sessions (GE 0.65/0.81/0.80×, SPGI 0.70/0.30×, RTX 0.26/0.69×, JBL 0.22×) and then admitted the fallback, RTX, at 1.37× on the 13:00 half day, while the rank-1 name (GE) never got in. The cost was near zero this time (GE +3.1% vs RTX +2.9% from the 12/21 close), but that was luck, not design. Treat volume-only rejections like stack-only ones: log a would-be fill (first 5-min VWAP) and report the P&L weekly, so the gate's cost is measured rather than assumed. The holiday baseline is still the user's call.
 
