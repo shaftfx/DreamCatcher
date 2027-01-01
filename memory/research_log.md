@@ -2702,3 +2702,8 @@ Week −0.09% vs SPY −0.10% (QQQ +0.58%) → +0.01% excess (≈ +0.08 pts cash
 - Trades: none. Open rejected SPGI/JBL (0.13× volume). Would-be fills marked to close: SPGI 5 @ 467.52 → 466.76 (−$3.80), JBL 8 @ 292.00 → 286.92 (−$40.64); the gate saved ~$44 today. 7/7 trails live, unchanged.
 - No rule violations. halt_today reset to NO. Recap: issue #77.
 - Next session Mon 1/4 (not D3; premarket to confirm December CPI date). C1 resets 0/3; C2 7/8. Watchlist carry: SPGI, JBL. Watch: CL −5.28% (1.9% above S2 92.35). Next D3: Fri 1/8 (NFP).
+
+## 2027-01-01 EOD (fired 21:15 UTC = 16:15 ET, Fri New Year's Day — market closed)
+- No session. Equity $99,232.97 (= last_equity; day 0.00%) vs SPY 0.00% → 0.00% excess. −$2.20 vs the 12/31 EOD log is Alpaca's re-mark to official closes, not a trade. D1 clear. Drawdown −1.24%; D5 clear. Week of 12/28 closed −0.28% at Thu 12/31 → D4 clear, weekly_defensive NO.
+- Trades: none. 7/7 GTC 10% trails live, unchanged. No rule violations. halt_today reset to NO. Recap: issue #78.
+- Next session Mon 1/4 (not D3). C1 resets 0/3; C2 7/8. Queue: SPGI rank 1 (half, 5 sh), JBL fallback. Watch: CL −5.28% (1.9% above S2 92.35). Next D3: Fri 1/8 (NFP).
